@@ -150,7 +150,14 @@
       "title",
       "authors",
       "abstract",
-      "keywords"
+      "keywords",
+      "title-en",
+      "author-en",
+      "supervisor",
+      "supervisor-en",
+      "department",
+      "major",
+      "major-en"
     ]
   },
   "bibliography": {
@@ -173,7 +180,49 @@
       "to": null
     }
   ],
-  "requirements": null,
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "paper": "a4",
+    "finalRequiredSections": [
+      "abstract",
+      "references",
+      "acknowledgments",
+      "resume"
+    ],
+    "sectionHeadings": {
+      "resume": [
+        "个人简历、在学期间完成的相关学术成果",
+        "个人简历"
+      ]
+    },
+    "stageVariants": {
+      "submission": [],
+      "final": [
+        "master",
+        "doctor"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.dhs.tsinghua.edu.cn/wp-content/uploads/2023/12/2024031107044595.pdf",
+        "title": "清华大学研究生院《研究生学位论文写作指南》（二〇二三年三月）",
+        "year": 2023
+      },
+      {
+        "url": "https://www.cs.tsinghua.edu.cn/__local/E/EB/A2/019E7159D4155439943C70AC572_6AF32F64_52C9D.pdf",
+        "title": "二〇二六年六月计算机系研究生毕业工作流程说明（匿名送审材料要求）",
+        "year": 2026
+      },
+      {
+        "url": "https://ctan.org/pkg/thuthesis",
+        "title": "ThuThesis v7.7.1 (2026-05-26) documentation — unofficial template, corroboration only",
+        "year": 2026
+      }
+    ]
+  },
   "visualTheme": {
     "fontFamily": "FandolSong",
     "baseSizePt": 12,

@@ -150,7 +150,50 @@
       "to": null
     }
   ],
-  "requirements": null,
+  "requirements": {
+    "pageLimit": 8,
+    "anonymous": true,
+    "finalPageLimit": 9,
+    "finalAnonymous": false,
+    "pageLimitExcludes": [
+      "references",
+      "impact-statement",
+      "appendix"
+    ],
+    "finalPageLimitExcludes": [
+      "references",
+      "impact-statement",
+      "appendix",
+      "acknowledgments"
+    ],
+    "paper": "letter",
+    "maxFileBytes": 52428800,
+    "finalMaxFileBytes": 20971520,
+    "requiredSections": [
+      "impact-statement"
+    ],
+    "stageVariants": {
+      "submission": [
+        "submission"
+      ],
+      "final": [
+        "accepted"
+      ]
+    },
+    "anonymizedBy": "variant",
+    "sources": [
+      {
+        "url": "https://icml.cc/Conferences/2026/CallForPapers",
+        "title": "ICML 2026 Call for Papers",
+        "year": 2026
+      },
+      {
+        "url": "https://icml.cc/Conferences/2026/AuthorInstructions",
+        "title": "ICML 2026 Author Instructions",
+        "year": 2026
+      }
+    ]
+  },
   "visualTheme": {
     "fontFamily": "Times",
     "baseSizePt": 10,

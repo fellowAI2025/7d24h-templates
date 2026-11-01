@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "springer-lncs",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "Springer LNCS Proceedings Paper",
   "nameZh": "Springer LNCS 会议论文",
   "category": "conference",
@@ -37,7 +37,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "a2c23c2dd795c6e22bcc99ebddfe92847da50f0569da9d1ab5111ca0d380123e",
+      "sha256": "9a845f6d59fad39399ad46b9bc8dee26527acf9d9410d98d5e3b55f04b29529f",
       "bytes": 1984
     },
     {
@@ -52,8 +52,8 @@
     },
     {
       "path": "typage.json",
-      "sha256": "3d60c7738295c962f06981fba4577c18e31d9db93b5604c622bca2519e3f9d61",
-      "bytes": 2655
+      "sha256": "d6ada1514c3e1a024d500b56239f0f0062896b5a05ed4efdb1cbd29aaea98570",
+      "bytes": 3611
     }
   ]
 }

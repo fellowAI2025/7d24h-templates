@@ -118,3 +118,14 @@ missing files and undefined references, compiles every variant, and with
 Visual projection and front-matter field counts (`verified.visualRaw`,
 `verified.fieldsDetected`) are filled in by the 7D24H repository's verify
 command.
+
+Before a release, and after changing a sample's title or author block or the
+`frontMatter` of `typage.json`, run the new-paper acceptance from the 7D24H
+repository: it creates a paper from every template with two author sets the
+way the app does, compiles it with the built-in Tectonic and reads the title
+and authors back from the PDF.
+
+```sh
+make typage-templates-e2e TYPAGE_TEMPLATES_DIR=<this checkout>
+# one template: TYPAGE_TEMPLATES_E2E_ONLY=acl,icml make typage-templates-e2e
+```

@@ -105,7 +105,66 @@
       "to": null
     }
   ],
-  "requirements": null,
+  "requirements": {
+    "pageLimit": 8,
+    "anonymous": true,
+    "finalPageLimit": 9,
+    "finalAnonymous": false,
+    "pageLimitExcludes": [
+      "references",
+      "limitations",
+      "ethics-statement",
+      "appendix"
+    ],
+    "finalPageLimitExcludes": [
+      "references",
+      "limitations",
+      "ethics-statement",
+      "appendix",
+      "acknowledgments"
+    ],
+    "paper": "a4",
+    "fontsEmbedded": true,
+    "requiredSections": [
+      "limitations"
+    ],
+    "stageVariants": {
+      "submission": [
+        "review"
+      ],
+      "final": [
+        "final"
+      ]
+    },
+    "anonymizedBy": "variant",
+    "sources": [
+      {
+        "url": "https://2026.aclweb.org/calls/main_conference_papers/",
+        "title": "ACL 2026 Call for Main Conference Papers",
+        "year": 2026
+      },
+      {
+        "url": "https://aclrollingreview.org/cfp",
+        "title": "ACL Rolling Review Call for Papers",
+        "year": 2026
+      },
+      {
+        "url": "https://acl-org.github.io/ACLPUB/formatting.html",
+        "title": "ACLPUB: Paper formatting guidelines",
+        "year": 2026
+      },
+      {
+        "url": "https://aclrollingreview.org/responsibleNLPresearch/",
+        "title": "ARR Responsible NLP Research checklist guidelines",
+        "year": 2025
+      },
+      {
+        "url": "https://aclrollingreview.org/responsible-nlp-checklist-appendices",
+        "title": "EMNLP 2025 to include Responsible NLP Checklists as paper appendices",
+        "year": 2025
+      }
+    ]
+  },
   "visualTheme": {
     "fontFamily": "Times",
     "baseSizePt": 11,

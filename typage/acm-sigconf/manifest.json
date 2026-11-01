@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "acm-sigconf",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "ACM Conference Paper (acmart sigconf)",
   "nameZh": "ACM 会议论文（acmart sigconf）",
   "category": "conference",
@@ -43,7 +43,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "aad34f890127b5ae8f83caae64bf9ff74c247211eb77c767f47ac4cd5301a35b",
+      "sha256": "2dc6689782b222a07922fa54462a621984f29b5c20f44e4e2ca101ce24a3c755",
       "bytes": 2538
     },
     {
@@ -53,8 +53,8 @@
     },
     {
       "path": "typage.json",
-      "sha256": "7e013dc24797847e263edfaaf5490c70b5fb7d03a47d86b803dcc140e34ed0ea",
-      "bytes": 3056
+      "sha256": "baf1a4c86b5d5378768c43cc29153ee536bc3ef2962b97a9f1828371b88d9d16",
+      "bytes": 3868
     }
   ]
 }

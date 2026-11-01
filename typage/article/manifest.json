@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "article",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "Article",
   "nameZh": "通用论文（article）",
   "category": "general",
@@ -32,7 +32,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "7101adae0d99d6f1237dbf443e5661f53c2c99078467aa2a0241356f182becf0",
+      "sha256": "69039357fef5380a5114af1ecb75d048d66c06dda0f0ed2cb4947571925755de",
       "bytes": 1602
     },
     {

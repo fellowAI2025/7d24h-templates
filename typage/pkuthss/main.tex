@@ -1,4 +1,4 @@
-% >>> typage-template pkuthss@2026.10.1 variant=standard
+% >>> typage-template pkuthss@2026.10.2 variant=standard
 \documentclass[UTF8,fontset=fandol]{pkuthss}
 \usepackage[backend=biber,style=caspervector,utf8,sorting=ecnyt]{biblatex}
 % Double-blind version: the "blind" variant adds \blindtrue below.
@@ -21,12 +21,15 @@
 }
 \addbibresource{refs.bib}
 \usepackage{booktabs}
+% Double-blind review: with \blindtrue (the "blind" variant) the title page,
+% the English abstract and the acknowledgements take their blind form.
+\usepackage{pkublind}
 
 \begin{document}
 
 \frontmatter
 \pagestyle{empty}
-\ifblind\makeblind\else\maketitle\fi
+\maketitle
 
 \cleardoublepage
 \input{chap/copy}
@@ -41,11 +44,11 @@
 不使用引用和未定义的缩写。
 \end{cabstract}
 
-\ifblind\begin{beabstract}\else\begin{eabstract}\fi
+\begin{eabstract}
   Summarize the problem, the method and the main results in one
 paragraph. The abstract stands on its own: no citations and no undefined
 abbreviations.
-\ifblind\end{beabstract}\else\end{eabstract}\fi
+\end{eabstract}
 
 \tableofcontents
 
@@ -101,10 +104,9 @@ abbreviations.
 
 \backmatter
 
-\ifblind\else
-\chapter{致谢}
+\begin{acknowledgements}
 感谢导师的指导，以及在研究和论文写作中给予帮助的老师与同学。
-\fi
+\end{acknowledgements}
 
 \input{chap/origin}
 

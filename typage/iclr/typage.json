@@ -98,7 +98,47 @@
       "to": null
     }
   ],
-  "requirements": null,
+  "requirements": {
+    "pageLimit": 9,
+    "anonymous": true,
+    "finalPageLimit": 10,
+    "finalAnonymous": false,
+    "pageLimitExcludes": [
+      "references",
+      "appendix",
+      "ai-use-statement",
+      "ethics-statement",
+      "reproducibility-statement",
+      "acknowledgments"
+    ],
+    "paper": "letter",
+    "stageVariants": {
+      "submission": [
+        "submission"
+      ],
+      "final": [
+        "final"
+      ]
+    },
+    "anonymizedBy": "variant",
+    "sources": [
+      {
+        "url": "https://www.iclr.cc/Conferences/2027/AuthorGuidelines",
+        "title": "ICLR 2027 Author Guidelines",
+        "year": 2027
+      },
+      {
+        "url": "https://raw.githubusercontent.com/ICLR/Master-Template/master/iclr2027/iclr2027_conference.tex",
+        "title": "ICLR 2027 official template (ICLR/Master-Template)",
+        "year": 2027
+      },
+      {
+        "url": "https://media.iclr.cc/Conferences/ICLR2027/iclr-2027-style-files.zip",
+        "title": "ICLR 2027 style files",
+        "year": 2027
+      }
+    ]
+  },
   "visualTheme": {
     "fontFamily": "Times",
     "baseSizePt": 10,

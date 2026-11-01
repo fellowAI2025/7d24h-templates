@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "neurips",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "NeurIPS 2026 Paper",
   "nameZh": "NeurIPS 2026 论文",
   "category": "conference",
@@ -37,7 +37,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "f10c86439fd9b9f18bf38ecf539696174992d8ff4d6364968e76d633e24ee6b4",
+      "sha256": "2a4489d13eb3e95ba95c8fd3abe2bdaf14aa2d6515d177b3d4711c55bc17bff7",
       "bytes": 2236
     },
     {
@@ -52,8 +52,8 @@
     },
     {
       "path": "typage.json",
-      "sha256": "60057adcb5f4449bae43baa256721198cd01450c20c15147f070ca593cba454d",
-      "bytes": 2879
+      "sha256": "8b0d6b2daaa75c2c02dcd2ec739b548754ecb67d827dca6d946af3bf789ace54",
+      "bytes": 4112
     }
   ]
 }

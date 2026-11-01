@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "thesis-en",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "Thesis (English, generic)",
   "nameZh": "英文学位论文（通用）",
   "category": "thesis",
@@ -32,7 +32,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "ce14616de4a723e6277761f5ba2446045f04c53fb9cb53cb6a110c5ec981457d",
+      "sha256": "baee7f5873c761fefa41d4f45e8a9de21e4a48e2a815be5507fb0d2558570b6f",
       "bytes": 2283
     },
     {

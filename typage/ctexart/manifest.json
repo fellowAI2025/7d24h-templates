@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "ctexart",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "Chinese Article (ctexart)",
   "nameZh": "中文论文（ctexart）",
   "category": "general",
@@ -32,7 +32,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "c59ad6193db55ea8bbd5a98137a5893f4628eee4c1180e36338921f44d16d275",
+      "sha256": "bd88fb90a135ae799a94ce9b6321589580717e3c146fb29499f0d01e10625510",
       "bytes": 1589
     },
     {

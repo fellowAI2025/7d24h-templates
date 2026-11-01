@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "physics-lab-report",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "Physics Lab Report (Chinese)",
   "nameZh": "物理实验报告",
   "category": "general",
@@ -34,7 +34,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "9d4670d40571595c4983baf0bb71ceadb8588ba69d273c91b40177d261c0b81b",
+      "sha256": "84c0eacab292508f590a2b01610e15b50659ae788bc6330fb27a5da1fc6634ce",
       "bytes": 5857
     },
     {

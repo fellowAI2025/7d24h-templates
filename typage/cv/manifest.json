@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "cv",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "Academic CV",
   "nameZh": "学术简历（CV）",
   "category": "slides-cv",
@@ -31,7 +31,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "8d8f7b7b7bc87d0e038f12e517dfdcd1c8f6428ac7296ad5de433057f894f110",
+      "sha256": "bd289737889f676366ed9ff5e4765264a2c7f77c77270d6eda42b8b4f813a88d",
       "bytes": 1390
     },
     {

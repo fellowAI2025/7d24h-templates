@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "icml",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "ICML 2026 Paper",
   "nameZh": "ICML 2026 论文",
   "category": "conference",
@@ -58,7 +58,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "92782641cc2c8a9b171325fbddcb9b73261e6ea02cb43cccced1ca3b60b62621",
+      "sha256": "c9647d9054587cdb3a9791887b5df4f20a86f9f58511106fd54bb4c06d2e951f",
       "bytes": 2304
     },
     {
@@ -68,8 +68,8 @@
     },
     {
       "path": "typage.json",
-      "sha256": "94e587e9ee62797a543feaa3be91e5d9761f4e8e1c07ebffdacabd5291a2e3d2",
-      "bytes": 4340
+      "sha256": "697ec3ec5ac87ef36b1c092b88f0899370a66d6ee845899d2d7636b1390af001",
+      "bytes": 5294
     }
   ]
 }

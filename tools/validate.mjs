@@ -13,6 +13,7 @@ import {
   MAX_TEMPLATE_FILES,
   RECOMMENDED_SPDX,
   REPO_ROOT,
+  compareVersions,
   hashTemplateFiles,
   listTemplateDirs,
   readJson,
@@ -21,7 +22,13 @@ import {
   spdxIds,
 } from './lib/common.mjs';
 import { applyVariant, classLine, packageLine, switchedBy } from './lib/region.mjs';
-import { CATEGORIES, MANIFEST, TYPAGE, validateShape } from './lib/schema.mjs';
+import {
+  CATEGORIES,
+  MANIFEST,
+  SHARED_SECTION_SLUGS,
+  TYPAGE,
+  validateShape,
+} from './lib/schema.mjs';
 
 const TEXT_FILE = /\.(?:tex|ltx|sty|cls|clo|def|cfg|fd|bst|bib|bbx|cbx|lbx|dbx|rtx|dtx|ins)$/i;
 const FORBIDDEN = [
@@ -57,7 +64,33 @@ function checkLicense(dir, manifest, warnings) {
       warnings.push(`license: ${id} may be copyleft, non-commercial or no-derivatives; check it before release`);
 }
 
+// What the app's parser refuses beyond the shape: it rejects the whole
+// typage.json when one of these is broken.
+function checkRequirements(requirements, variantIds, errors) {
+  if (!requirements) return;
+  const known = new Set([...SHARED_SECTION_SLUGS, ...Object.keys(requirements.sectionHeadings ?? {})]);
+  for (const key of ['pageLimitExcludes', 'finalPageLimitExcludes', 'requiredSections', 'finalRequiredSections']) {
+    const slugs = requirements[key] ?? [];
+    if (new Set(slugs).size !== slugs.length) errors.push(`requirements.${key}: a section is listed twice`);
+    for (const slug of slugs)
+      if (!known.has(slug)) errors.push(`requirements.${key}: ${slug} is neither a shared section nor in sectionHeadings`);
+  }
+  // One variant may serve both stages (LNCS has no separate review copy).
+  for (const stage of ['submission', 'final']) {
+    const ids = requirements.stageVariants?.[stage] ?? [];
+    if (new Set(ids).size !== ids.length) errors.push(`requirements.stageVariants.${stage}: a variant is listed twice`);
+    for (const id of ids)
+      if (!variantIds.has(id)) errors.push(`requirements.stageVariants.${stage}: ${id} is not a variant`);
+  }
+}
+
+// Owner 10-31. No released app before 0.0.981 has the template library, so
+// 0.0.980 only admits the dev builds that do; older apps cannot install.
+const TYPAGE_MIN_APP_VERSION = '0.0.980';
+
 function checkTypage(dir, manifest, fileHashes, errors, warnings) {
+  if (compareVersions(manifest.minAppVersion, TYPAGE_MIN_APP_VERSION) < 0)
+    errors.push(`minAppVersion ${manifest.minAppVersion}: Typage templates need ${TYPAGE_MIN_APP_VERSION} or newer`);
   const typagePath = path.join(dir, 'typage.json');
   if (!existsSync(typagePath)) return void errors.push('typage.json: missing');
   const typage = readJson(typagePath);
@@ -92,6 +125,7 @@ function checkTypage(dir, manifest, fileHashes, errors, warnings) {
   if (!typage.variants.length) errors.push('variants: at least one');
   const variantIds = new Set(typage.variants.map(variant => variant.id));
   if (variantIds.size !== typage.variants.length) errors.push('variants: duplicate id');
+  checkRequirements(typage.requirements, variantIds, errors);
 
   if (files.has(typage.entry)) {
     const text = readFileSync(path.join(dir, typage.entry), 'utf8');

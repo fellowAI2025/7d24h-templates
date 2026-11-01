@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "thuthesis",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "Tsinghua University Thesis (ThuThesis)",
   "nameZh": "清华大学学位论文（ThuThesis）",
   "category": "thesis",
@@ -34,7 +34,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "ae1f13cc67d7c0b45897ee1e4fce98e1daa713272a490f62ee9840be44a21e90",
+      "sha256": "e51c4e629155eacc5e85494b8a9a446ad3858ac6ad875bd54405cf87affaccc3",
       "bytes": 3064
     },
     {
@@ -109,8 +109,8 @@
     },
     {
       "path": "typage.json",
-      "sha256": "82e8e44dff03e28db9b4e09827854118879c3e72007c3c693214e5e7b3cb83df",
-      "bytes": 7107
+      "sha256": "14295b5ac62f649ea27e8381a1ad683e38ba29934356b6a01515433c5ae7fcd1",
+      "bytes": 8472
     }
   ]
 }

@@ -150,6 +150,32 @@ const FRONT_MATTER_FIELDS = [
   'ccs',
   'date',
   'thanks',
+  // Thesis cover facts (ctex-thesis), each written under every key the class
+  // reads it by.
+  'title-en',
+  'author-en',
+  'supervisor',
+  'supervisor-en',
+  'department',
+  'major',
+  'major-en',
+  'research-direction',
+  'student-id',
+];
+
+// Section slugs the app knows headings for (TYPAGE_TEMPLATE_SECTION_HEADINGS
+// in @agla/shared); a template names any other in requirements.sectionHeadings.
+export const SHARED_SECTION_SLUGS = [
+  'abstract',
+  'references',
+  'appendix',
+  'acknowledgments',
+  'limitations',
+  'impact-statement',
+  'ethics-statement',
+  'reproducibility-statement',
+  'ai-use-statement',
+  'neurips-paper-checklist',
 ];
 
 export const TYPAGE = object({
@@ -208,10 +234,39 @@ export const TYPAGE = object({
     object({ command: str(60, TEX_COMMAND), to: nullable(str(60, TEX_COMMAND)) }),
     60
   ),
+  // The venue's submission rules, checked against the compiled PDF before
+  // export. The app's parser is strict: the same shape, nothing more.
   requirements: nullable(
     object({
       pageLimit: nullable({ type: 'int', min: 1, max: 1000 }),
       anonymous: { type: 'boolean' },
+      finalPageLimit: optional(nullable({ type: 'int', min: 1, max: 1000 })),
+      finalAnonymous: optional({ type: 'boolean' }),
+      pageLimitExcludes: optional(arrayOf(str(40, ID), 16)),
+      finalPageLimitExcludes: optional(arrayOf(str(40, ID), 16)),
+      wordLimit: optional(nullable({ type: 'int', min: 1, max: 1000000 })),
+      paper: optional(nullable(oneOf(['a4', 'letter']))),
+      maxFileBytes: optional(nullable({ type: 'int', min: 1, max: 1073741824 })),
+      finalMaxFileBytes: optional(nullable({ type: 'int', min: 1, max: 1073741824 })),
+      fontsEmbedded: optional({ type: 'boolean' }),
+      noType3Fonts: optional({ type: 'boolean' }),
+      requiredSections: optional(arrayOf(str(40, ID), 24)),
+      finalRequiredSections: optional(arrayOf(str(40, ID), 24)),
+      sectionHeadings: optional(mapOf(str(40, ID), arrayOf(str(80), 8), 16)),
+      stageVariants: optional(
+        object({ submission: arrayOf(str(40, ID), 12), final: arrayOf(str(40, ID), 12) })
+      ),
+      anonymizedBy: optional(oneOf(['variant', 'author'])),
+      sources: optional(
+        arrayOf(
+          object({
+            url: str(400, URL),
+            title: str(200),
+            year: { type: 'int', min: 1990, max: 2100 },
+          }),
+          8
+        )
+      ),
     })
   ),
   visualTheme: nullable(

@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "revtex-aps",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "APS Physical Review Article (REVTeX 4.2)",
   "nameZh": "APS 物理期刊论文（REVTeX 4.2）",
   "category": "journal",
@@ -89,7 +89,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "da0044cee740ba0c6154c0f2b3028969cf3fcc6df7b012376a19d6110b1d2a68",
+      "sha256": "f93d8e1c087ed0bfb5e7d252bbe7bb988a46fd9c416325cdb3140279beb4cf39",
       "bytes": 1681
     },
     {
@@ -109,8 +109,8 @@
     },
     {
       "path": "typage.json",
-      "sha256": "25846393a696ce6c851f08f0d3b7c40a4f23b31d0770d290de5c925f7518b57c",
-      "bytes": 6954
+      "sha256": "f3ab4f02d945114f1f34c57cd9df51cbc2af6e3e79a1533d144f70fa13c83af0",
+      "bytes": 8133
     }
   ]
 }

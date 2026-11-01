@@ -276,10 +276,19 @@
               "keywords",
               "ccs",
               "date",
-              "thanks"
+              "thanks",
+              "title-en",
+              "author-en",
+              "supervisor",
+              "supervisor-en",
+              "department",
+              "major",
+              "major-en",
+              "research-direction",
+              "student-id"
             ]
           },
-          "maxItems": 10
+          "maxItems": 19
         }
       },
       "required": [
@@ -384,6 +393,180 @@
         },
         "anonymous": {
           "type": "boolean"
+        },
+        "finalPageLimit": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "finalAnonymous": {
+          "type": "boolean"
+        },
+        "pageLimitExcludes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40,
+            "pattern": "^[a-z][a-z0-9-]{1,62}$"
+          },
+          "maxItems": 16
+        },
+        "finalPageLimitExcludes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40,
+            "pattern": "^[a-z][a-z0-9-]{1,62}$"
+          },
+          "maxItems": 16
+        },
+        "wordLimit": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 1000000
+        },
+        "paper": {
+          "enum": [
+            "a4",
+            "letter",
+            null
+          ]
+        },
+        "maxFileBytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 1073741824
+        },
+        "finalMaxFileBytes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1,
+          "maximum": 1073741824
+        },
+        "fontsEmbedded": {
+          "type": "boolean"
+        },
+        "noType3Fonts": {
+          "type": "boolean"
+        },
+        "requiredSections": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40,
+            "pattern": "^[a-z][a-z0-9-]{1,62}$"
+          },
+          "maxItems": 24
+        },
+        "finalRequiredSections": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40,
+            "pattern": "^[a-z][a-z0-9-]{1,62}$"
+          },
+          "maxItems": 24
+        },
+        "sectionHeadings": {
+          "type": "object",
+          "propertyNames": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 40,
+            "pattern": "^[a-z][a-z0-9-]{1,62}$"
+          },
+          "additionalProperties": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            "maxItems": 8
+          },
+          "maxProperties": 16
+        },
+        "stageVariants": {
+          "type": "object",
+          "properties": {
+            "submission": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 40,
+                "pattern": "^[a-z][a-z0-9-]{1,62}$"
+              },
+              "maxItems": 12
+            },
+            "final": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 40,
+                "pattern": "^[a-z][a-z0-9-]{1,62}$"
+              },
+              "maxItems": 12
+            }
+          },
+          "required": [
+            "submission",
+            "final"
+          ],
+          "additionalProperties": false
+        },
+        "anonymizedBy": {
+          "enum": [
+            "variant",
+            "author"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "url": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 400,
+                "pattern": "^https:\\/\\/[^\\s]+$"
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "year": {
+                "type": "integer",
+                "minimum": 1990,
+                "maximum": 2100
+              }
+            },
+            "required": [
+              "url",
+              "title",
+              "year"
+            ],
+            "additionalProperties": false
+          },
+          "maxItems": 8
         }
       },
       "required": [

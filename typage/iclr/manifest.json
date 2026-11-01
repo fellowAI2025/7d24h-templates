@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "iclr",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "ICLR 2027 Conference Paper",
   "nameZh": "ICLR 2027 会议论文",
   "category": "conference",
@@ -47,7 +47,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "6dd67ce5098a7d69fa2119cefbaa8a16725cf901d70d1cd5fa307792dde59280",
+      "sha256": "781eea8de86c6482b8ccf197a67b0f5fb9a1445dc3ea9b86c741f02dbfd1f99a",
       "bytes": 1991
     },
     {
@@ -62,8 +62,8 @@
     },
     {
       "path": "typage.json",
-      "sha256": "719100ae5ba9a4a862e01c3cc01b66f1e4a47731e4a0fddfedfcf99d7ee3a2e6",
-      "bytes": 3369
+      "sha256": "d0cfd91b1ce47dca5dd5c56980079cd987abd40f9d18b10fc5eba7f7ff95a5fe",
+      "bytes": 4397
     }
   ]
 }

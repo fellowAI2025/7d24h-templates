@@ -88,7 +88,45 @@
       "to": null
     }
   ],
-  "requirements": null,
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "fontsEmbedded": true,
+    "stageVariants": {
+      "submission": [
+        "letter",
+        "a4"
+      ],
+      "final": [
+        "letter",
+        "a4"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://conferences.ieeeauthorcenter.ieee.org/write-your-paper/meet-ieee-xplore-requirements/",
+        "title": "IEEE Author Center (Conferences): Meet IEEE Xplore Requirements",
+        "year": 2026
+      },
+      {
+        "url": "https://conferences.ieeeauthorcenter.ieee.org/write-your-paper/authoring-tools-and-templates/",
+        "title": "IEEE Author Center (Conferences): Authoring Tools and Templates",
+        "year": 2026
+      },
+      {
+        "url": "https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/",
+        "title": "IEEE Submission and Peer Review Policies (AI-generated content)",
+        "year": 2026
+      },
+      {
+        "url": "https://ctan.org/pkg/ieeetran",
+        "title": "IEEEtran class V1.8b (official IEEE LaTeX class)",
+        "year": 2015
+      }
+    ]
+  },
   "visualTheme": {
     "fontFamily": "Times",
     "baseSizePt": 10,

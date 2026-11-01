@@ -100,7 +100,42 @@
       "to": null
     }
   ],
-  "requirements": null,
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "stageVariants": {
+      "submission": [
+        "runningheads",
+        "plain"
+      ],
+      "final": [
+        "runningheads",
+        "plain"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://ctan.org/tex-archive/macros/latex/contrib/llncs",
+        "title": "Springer llncs class v2.26 (2025-02-25) and llncsdoc.pdf",
+        "year": 2025
+      },
+      {
+        "url": "https://www.springer.com/gp/computer-science/lncs/conference-proceedings-guidelines",
+        "title": "Springer LNCS conference proceedings guidelines",
+        "year": 2026
+      },
+      {
+        "url": "https://www.springer.com/gp/computer-science/lncs/editor-guidelines-for-springer-proceedings",
+        "title": "Springer: Author & Editors Guidelines for LNCS",
+        "year": 2026
+      }
+    ]
+  },
   "visualTheme": {
     "fontFamily": "Computer Modern",
     "baseSizePt": 10,

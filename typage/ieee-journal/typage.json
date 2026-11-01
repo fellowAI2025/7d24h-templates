@@ -86,7 +86,54 @@
       "to": null
     }
   ],
-  "requirements": null,
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "paper": "letter",
+    "fontsEmbedded": true,
+    "requiredSections": [
+      "abstract"
+    ],
+    "stageVariants": {
+      "submission": [
+        "journal",
+        "draft"
+      ],
+      "final": [
+        "journal",
+        "draft"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/create-the-text-of-your-article/structure-your-article/",
+        "title": "IEEE Author Center (Journals): Structure Your Article",
+        "year": 2026
+      },
+      {
+        "url": "https://journals.ieeeauthorcenter.ieee.org/become-an-ieee-journal-author/publishing-ethics/guidelines-and-policies/submission-and-peer-review-policies/",
+        "title": "IEEE Submission and Peer Review Policies",
+        "year": 2026
+      },
+      {
+        "url": "https://journals.ieeeauthorcenter.ieee.org/create-your-ieee-journal-article/authoring-tools-and-templates/tools-for-ieee-authors/ieee-article-templates/",
+        "title": "IEEE Article Templates",
+        "year": 2026
+      },
+      {
+        "url": "https://cis.ieee.org/publications/t-neural-networks-and-learning-systems/tnnls-page-charges",
+        "title": "IEEE TNNLS page charges",
+        "year": 2025
+      },
+      {
+        "url": "https://ctan.org/pkg/ieeetran",
+        "title": "IEEEtran class V1.8b",
+        "year": 2015
+      }
+    ]
+  },
   "visualTheme": {
     "fontFamily": "Times",
     "baseSizePt": 10,

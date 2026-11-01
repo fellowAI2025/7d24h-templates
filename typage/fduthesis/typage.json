@@ -94,7 +94,13 @@
       "title",
       "authors",
       "abstract",
-      "keywords"
+      "keywords",
+      "title-en",
+      "author-en",
+      "supervisor",
+      "department",
+      "major",
+      "student-id"
     ]
   },
   "bibliography": {
@@ -109,7 +115,58 @@
       "to": null
     }
   ],
-  "requirements": null,
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": true,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "paper": "a4",
+    "finalRequiredSections": [
+      "abstract",
+      "introduction",
+      "references",
+      "acknowledgments"
+    ],
+    "sectionHeadings": {
+      "introduction": [
+        "引言",
+        "前言"
+      ],
+      "acknowledgments": [
+        "后记"
+      ]
+    },
+    "stageVariants": {
+      "submission": [],
+      "final": [
+        "doctor",
+        "master"
+      ]
+    },
+    "anonymizedBy": "author",
+    "sources": [
+      {
+        "url": "https://fit.fudan.edu.cn/assets/userfiles/sys_eb538c1c-65ff-4e82-8e6a-a1ef01127fed/files/remote/20170726/175342109-8828.doc",
+        "title": "复旦大学博士、硕士学位论文规范（2017年3月修订版）",
+        "year": 2017
+      },
+      {
+        "url": "https://gs.fudan.edu.cn/_upload/article/files/68/65/cd6f102c47d1a20aa9b352cfe037/7b9f6488-9b22-47fc-bb4f-c3807918e7d6.pdf",
+        "title": "复旦大学博士、硕士学位论文双盲评审办法（2020年5月13日修订）",
+        "year": 2020
+      },
+      {
+        "url": "https://mpa.fudan.edu.cn/48/be/c34556a739518/page.htm",
+        "title": "复旦大学MPA 2025年12月批次学位申请通知（第一阶段）",
+        "year": 2025
+      },
+      {
+        "url": "https://ctan.org/pkg/fduthesis",
+        "title": "fduthesis v0.9a (2023-05-27) — unofficial template",
+        "year": 2023
+      }
+    ]
+  },
   "visualTheme": {
     "fontFamily": "FandolSong",
     "baseSizePt": 12,

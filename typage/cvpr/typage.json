@@ -103,7 +103,48 @@
     "citeCommands": {}
   },
   "classCommands": [],
-  "requirements": null,
+  "requirements": {
+    "pageLimit": 8,
+    "anonymous": true,
+    "finalPageLimit": 8,
+    "finalAnonymous": false,
+    "pageLimitExcludes": [
+      "references",
+      "ai-use-statement"
+    ],
+    "paper": "letter",
+    "stageVariants": {
+      "submission": [
+        "review"
+      ],
+      "final": [
+        "final"
+      ]
+    },
+    "anonymizedBy": "variant",
+    "sources": [
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2027/AuthorGuidelines",
+        "title": "CVPR 2027 Author Guidelines",
+        "year": 2027
+      },
+      {
+        "url": "https://cvpr.thecvf.com/Conferences/2027/CallForPapers",
+        "title": "CVPR 2027 Call for Papers",
+        "year": 2027
+      },
+      {
+        "url": "https://media.eventhosts.cc/Conferences/CVPR2027/author-kit-CVPR2027-v1-latex.zip",
+        "title": "CVPR 2027 author kit (LaTeX), linked from the author guidelines",
+        "year": 2027
+      },
+      {
+        "url": "https://github.com/cvpr-org/author-kit",
+        "title": "Official CVPR/ICCV/3DV LaTeX template repository (updated for CVPR 2027)",
+        "year": 2026
+      }
+    ]
+  },
   "visualTheme": {
     "fontFamily": "Times",
     "baseSizePt": 10,

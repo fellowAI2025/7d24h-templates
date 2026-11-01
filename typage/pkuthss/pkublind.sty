@@ -1,0 +1,19 @@
+% Double-blind review for this template (written by 7D24H, CC0-1.0, see
+% LICENSE). The "blind" variant sets \blindtrue in main.tex; the switch is
+% made here rather than in the document body, so the body has no
+% conditionals and each part of it shows as itself in the Visual view: the
+% title page, the English abstract and the acknowledgements take their
+% blind form.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{pkublind}[2026/11/02 double-blind switch of the 7D24H pkuthss template]
+\@ifundefined{ifblind}{\newif\ifblind}{}
+\AtBeginDocument{\ifblind
+  \let\maketitle\makeblind
+  \let\eabstract\beabstract
+  \let\endeabstract\endbeabstract
+\fi}
+% Left out of the blind version: typeset into a box that is dropped.
+\newenvironment{acknowledgements}
+  {\ifblind\setbox0\vbox\bgroup\else\chapter{致谢}\fi}
+  {\ifblind\egroup\fi}
+\endinput

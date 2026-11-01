@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "ieee-conference",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "IEEE Conference Paper (IEEEtran)",
   "nameZh": "IEEE 会议论文（IEEEtran）",
   "category": "conference",
@@ -32,7 +32,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "3cecc5d45445ee47ab44d660be907e0ff178bb7dc7ddf453611f1afbf7d357d7",
+      "sha256": "700788089ee537fcf675835e9002fba67d2d13edd589f60e9ac5ad00febeaf9c",
       "bytes": 1881
     },
     {
@@ -42,8 +42,8 @@
     },
     {
       "path": "typage.json",
-      "sha256": "3be5028418c74fc76a8141484bcae85f4923189b88ef9bce81da074e2f36216d",
-      "bytes": 2434
+      "sha256": "d2cce724f37bb782b28244a306a1fbba6b487dafdc600025b953250c23d85b0f",
+      "bytes": 3651
     }
   ]
 }

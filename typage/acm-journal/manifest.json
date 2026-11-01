@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "acm-journal",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "ACM Journal Article (acmart acmsmall)",
   "nameZh": "ACM 期刊论文（acmart acmsmall）",
   "category": "journal",
@@ -43,7 +43,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "006c7a2e0608d136203257ab920495433650bc054a600feebaa2ee762363ff02",
+      "sha256": "cf5defbd433f17aee7e01bed445c67f88e1a51160d6aeab341c1cb72c7e14ac9",
       "bytes": 2505
     },
     {
@@ -53,8 +53,8 @@
     },
     {
       "path": "typage.json",
-      "sha256": "c7bb12f5a39894f44d142c5b5790b41833d6443a1ba40a7e93b6223466a98c63",
-      "bytes": 3009
+      "sha256": "8511b6db66d7dc89ea5cd1a160697770c7f6bf2b51960e8ea5f0126c9e533f61",
+      "bytes": 4055
     }
   ]
 }

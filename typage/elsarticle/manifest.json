@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "elsarticle",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "Elsevier Journal Article (elsarticle)",
   "nameZh": "Elsevier 期刊论文（elsarticle）",
   "category": "journal",
@@ -52,7 +52,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "64bedca76014031dc2b7b2c698aafbc70f73e22ec9ce4df3f699d6541fb04985",
+      "sha256": "823eb34aa428f19b7f808831a8f5ad642c64ee4f0da044327a6ee52b15d7b5dc",
       "bytes": 2304
     },
     {
@@ -62,8 +62,8 @@
     },
     {
       "path": "typage.json",
-      "sha256": "bb9a24a72ecdd9439a7c9bd50f1eec3b9069b69cebdebece990376b6f5adf05e",
-      "bytes": 4216
+      "sha256": "5768bf1c3ebc8b9a810974bf4ed966119b25b4447bd24d0060073ee93971cd66",
+      "bytes": 5389
     }
   ]
 }

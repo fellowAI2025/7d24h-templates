@@ -115,7 +115,41 @@
       "to": null
     }
   ],
-  "requirements": null,
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "paper": "letter",
+    "requiredSections": [
+      "abstract"
+    ],
+    "stageVariants": {
+      "submission": [
+        "review"
+      ],
+      "final": [
+        "final"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://ctan.org/pkg/acmart",
+        "title": "acmart class v2.20 (2026-08-16), official ACM class distribution",
+        "year": 2026
+      },
+      {
+        "url": "https://www.acm.org/publications/taps/latex-best-practices",
+        "title": "ACM TAPS LaTeX Best Practices",
+        "year": 2025
+      },
+      {
+        "url": "https://www.acm.org/publications/proceedings-template",
+        "title": "ACM Primary Article Template",
+        "year": 2025
+      }
+    ]
+  },
   "visualTheme": {
     "fontFamily": "Linux Libertine",
     "baseSizePt": 9,

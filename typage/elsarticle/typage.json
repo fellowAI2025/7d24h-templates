@@ -146,7 +146,48 @@
       "to": null
     }
   ],
-  "requirements": null,
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "stageVariants": {
+      "submission": [
+        "preprint",
+        "review"
+      ],
+      "final": [
+        "final-1p",
+        "final-3p",
+        "final-5p"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.elsevier.com/researcher/author/policies-and-guidelines/latex-instructions",
+        "title": "Elsevier LaTeX instructions",
+        "year": 2026
+      },
+      {
+        "url": "https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals",
+        "title": "Elsevier Generative AI policies for journals",
+        "year": 2026
+      },
+      {
+        "url": "https://www.elsevier.com/subject/next/guide-for-authors",
+        "title": "Elsevier Next journals Guide for Authors (Your Paper Your Way)",
+        "year": 2026
+      },
+      {
+        "url": "https://www.elsevier.com/journals/resources-policy/03014207/guide-for-authors",
+        "title": "Resources Policy Guide for Authors (example of highlights rule)",
+        "year": 2026
+      }
+    ]
+  },
   "visualTheme": {
     "fontFamily": "Computer Modern",
     "baseSizePt": 12,

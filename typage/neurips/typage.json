@@ -99,7 +99,56 @@
       "to": null
     }
   ],
-  "requirements": null,
+  "requirements": {
+    "pageLimit": 9,
+    "anonymous": true,
+    "finalPageLimit": 10,
+    "finalAnonymous": false,
+    "pageLimitExcludes": [
+      "references",
+      "neurips-paper-checklist",
+      "appendix"
+    ],
+    "finalPageLimitExcludes": [
+      "references",
+      "acknowledgments",
+      "neurips-paper-checklist",
+      "appendix"
+    ],
+    "paper": "letter",
+    "maxFileBytes": 52428800,
+    "fontsEmbedded": true,
+    "noType3Fonts": true,
+    "requiredSections": [
+      "neurips-paper-checklist"
+    ],
+    "stageVariants": {
+      "submission": [
+        "submission"
+      ],
+      "final": [
+        "final"
+      ]
+    },
+    "anonymizedBy": "variant",
+    "sources": [
+      {
+        "url": "https://neurips.cc/Conferences/2026/MainTrackHandbook",
+        "title": "NeurIPS 2026 Main Track Handbook",
+        "year": 2026
+      },
+      {
+        "url": "https://neurips.cc/Conferences/2026/CallForPapers",
+        "title": "NeurIPS 2026 Call for Papers",
+        "year": 2026
+      },
+      {
+        "url": "https://media.neurips.cc/Conferences/NeurIPS2026/Formatting_Instructions_For_NeurIPS_2026.zip",
+        "title": "Formatting Instructions For NeurIPS 2026 (official template)",
+        "year": 2026
+      }
+    ]
+  },
   "visualTheme": {
     "fontFamily": "Times",
     "baseSizePt": 10,

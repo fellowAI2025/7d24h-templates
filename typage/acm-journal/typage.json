@@ -113,7 +113,50 @@
       "to": null
     }
   ],
-  "requirements": null,
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "stageVariants": {
+      "submission": [
+        "review"
+      ],
+      "final": [
+        "final"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://ctan.org/pkg/acmart",
+        "title": "acmart class v2.20 (2026-08-16)",
+        "year": 2026
+      },
+      {
+        "url": "https://dl.acm.org/journal/tomm/author-guidelines",
+        "title": "ACM TOMM Author Guidelines",
+        "year": 2026
+      },
+      {
+        "url": "https://dl.acm.org/journal/tocs/author-guidelines",
+        "title": "ACM TOCS Author Guidelines",
+        "year": 2026
+      },
+      {
+        "url": "https://dl.acm.org/journal/tops/author-guidelines",
+        "title": "ACM TOPS Author Guidelines",
+        "year": 2026
+      },
+      {
+        "url": "https://dl.acm.org/journal/topml/author-guidelines",
+        "title": "ACM TOPML Author Guidelines",
+        "year": 2026
+      }
+    ]
+  },
   "visualTheme": {
     "fontFamily": "Linux Libertine",
     "baseSizePt": 10,

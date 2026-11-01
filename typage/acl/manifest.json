@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "acl",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "ACL / ARR Paper",
   "nameZh": "ACL / ARR 论文",
   "category": "conference",
@@ -45,7 +45,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "8467509a644abef49d5b1ee62531d88e7d77a193aa7358513450727b13dd7152",
+      "sha256": "f1a13ed30bfed4519fe547aa7fb7c5d9260ea612365f5f1df8321f94d07e8b7e",
       "bytes": 1961
     },
     {
@@ -55,8 +55,8 @@
     },
     {
       "path": "typage.json",
-      "sha256": "05dcef8d54c2f684d7685d3c28f92dd8446894172c3f2ca701198fdac0d11118",
-      "bytes": 2893
+      "sha256": "a904d100985211b8b1623380dc78a925e47d628308bb105bff6f7575eb3d99fd",
+      "bytes": 4394
     }
   ]
 }

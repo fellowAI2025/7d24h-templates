@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "ieee-journal",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "IEEE Journal Article (IEEEtran)",
   "nameZh": "IEEE 期刊论文（IEEEtran）",
   "category": "journal",
@@ -32,7 +32,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "fc8e43279c0e38977f5c7a56381d7c03d9c389591ded59886a736a278d7b514e",
+      "sha256": "36e06c15f9e06ff148d6c31387d690750681c41881b8d18ed7d9982125a23d49",
       "bytes": 2145
     },
     {
@@ -42,8 +42,8 @@
     },
     {
       "path": "typage.json",
-      "sha256": "e7723ffcffbe750e061a922d9dd10ad6c9ae6b4bb86ddce8fc8215ea77d75fd8",
-      "bytes": 2405
+      "sha256": "ed81fbfe40f743c87a4160343b0a163cd1a9868986741ba70c684cb36ed02442",
+      "bytes": 3890
     }
   ]
 }

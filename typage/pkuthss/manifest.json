@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "pkuthss",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "Peking University Thesis (pkuthss)",
   "nameZh": "北京大学学位论文（pkuthss）",
   "category": "thesis",
@@ -30,8 +30,8 @@
   "files": [
     {
       "path": "LICENSE",
-      "sha256": "9fc48b019ccfa87600e7eab88871356159d5ad6c338e8f811410120f016c2913",
-      "bytes": 1570
+      "sha256": "81f74f1f191f3274e28ac889246b20a071a1cc0c5793e973ca67e276f5a682bf",
+      "bytes": 1584
     },
     {
       "path": "chap/copy.tex",
@@ -45,8 +45,13 @@
     },
     {
       "path": "main.tex",
-      "sha256": "43ca2f932d334964c95965f1a2470ca27ff9b559ea6cccfa086ed6102ec62f58",
-      "bytes": 3128
+      "sha256": "5fd3c7febc109266419948719fc5045f8023900250f3828796ec568c872a8dcc",
+      "bytes": 3219
+    },
+    {
+      "path": "pkublind.sty",
+      "sha256": "f67f0b1c0eec98d331a377b6aec1da05c29d491a9b618b3db7ea4a5fa487ee27",
+      "bytes": 840
     },
     {
       "path": "pkulogo.pdf",
@@ -80,8 +85,8 @@
     },
     {
       "path": "typage.json",
-      "sha256": "7b128cf53bfdbdc44a72c9c77a66cc44960d7ac41fe21586a0f6eac0dcf5e79d",
-      "bytes": 4720
+      "sha256": "17f30a7c182a54d4cf5efe1502e94fe60e04e150d4d56f823e8c88022996752c",
+      "bytes": 6579
     }
   ]
 }

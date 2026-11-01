@@ -2,7 +2,7 @@ Peking University Thesis (pkuthss) (typage/pkuthss) - license
 
 This template contains files from two sources.
 
-  main.tex, refs.bib, manifest.json, typage.json, LICENSE
+  main.tex, pkublind.sty, refs.bib, manifest.json, typage.json, LICENSE
       Written by 7D24H. CC0-1.0: dedicated to the public domain; documents
       written from this template need no attribution.
       https://creativecommons.org/publicdomain/zero/1.0/legalcode

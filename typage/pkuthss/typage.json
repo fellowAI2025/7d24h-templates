@@ -113,7 +113,16 @@
       "title",
       "authors",
       "abstract",
-      "keywords"
+      "keywords",
+      "title-en",
+      "author-en",
+      "supervisor",
+      "supervisor-en",
+      "department",
+      "major",
+      "major-en",
+      "research-direction",
+      "student-id"
     ]
   },
   "bibliography": {
@@ -140,7 +149,63 @@
       "to": null
     }
   ],
-  "requirements": null,
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "paper": "a4",
+    "requiredSections": [
+      "references"
+    ],
+    "finalRequiredSections": [
+      "copyright-statement",
+      "references",
+      "acknowledgments",
+      "originality-statement"
+    ],
+    "sectionHeadings": {
+      "copyright-statement": [
+        "版权声明"
+      ],
+      "originality-statement": [
+        "学位论文原创性声明和授权使用说明",
+        "北京大学学位论文原创性声明和使用授权说明",
+        "原创性声明"
+      ]
+    },
+    "stageVariants": {
+      "submission": [
+        "blind"
+      ],
+      "final": [
+        "standard",
+        "ugly"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://grs.pku.edu.cn/docs/2019-09/20190911111739293567.pdf",
+        "title": "北京大学学位办公室《研究生学位论文写作指南》（二〇一四年五月）",
+        "year": 2014
+      },
+      {
+        "url": "https://grs.pku.edu.cn/docs/2021-03/20210329161312082284.pdf",
+        "title": "北京大学研究生院：研究生提交抽评学位论文相关注意事项（双盲匿名评审格式）",
+        "year": 2021
+      },
+      {
+        "url": "https://grs.pku.edu.cn/docs/2020-09/20200903131637163676.doc",
+        "title": "北京大学学位论文原创性声明和使用授权说明",
+        "year": 2020
+      },
+      {
+        "url": "https://ctan.org/pkg/pkuthss",
+        "title": "pkuthss v1.9.4 documentation — unofficial template; cites 写作指南 Ver. 2.0 (2015-06-11) and the 2024-02-28 cover notice",
+        "year": 2024
+      }
+    ]
+  },
   "visualTheme": {
     "fontFamily": "FandolSong",
     "baseSizePt": 12,

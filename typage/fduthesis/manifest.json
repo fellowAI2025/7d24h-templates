@@ -1,9 +1,9 @@
 {
   "schema": "7d24h-template/v1",
   "id": "fduthesis",
-  "version": "2026.10.1",
+  "version": "2026.10.2",
   "docFormat": "typage",
-  "minAppVersion": "0.0.99",
+  "minAppVersion": "0.0.980",
   "name": "Fudan University Thesis (fduthesis)",
   "nameZh": "复旦大学学位论文（fduthesis）",
   "category": "thesis",
@@ -64,7 +64,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "f0e866bb4706cb3a07516c27456d067cbd8b23fb3e699734988c0f09cbb6eb20",
+      "sha256": "f3391bf00a44cc8d043743b52cd93ea1bb9adddce9e7c7dcd1405c36b68446a2",
       "bytes": 2564
     },
     {
@@ -74,8 +74,8 @@
     },
     {
       "path": "typage.json",
-      "sha256": "52f2c8912d3f7a903a525b9dfbd0e9c654d62fabbdbcff6827266fb780fa8cad",
-      "bytes": 3981
+      "sha256": "835c39f75629f57d9828d07db192e00c84c193a59f3185cfc984366fb620ce0a",
+      "bytes": 5573
     }
   ]
 }

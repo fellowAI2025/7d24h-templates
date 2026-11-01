@@ -184,7 +184,51 @@
       "to": null
     }
   ],
-  "requirements": null,
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "stageVariants": {
+      "submission": [
+        "prl",
+        "prb",
+        "preprint"
+      ],
+      "final": [
+        "prl",
+        "prb",
+        "preprint"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://journals.aps.org/authors/length-guide",
+        "title": "APS: Length Limits and Guidelines for Physical Review Article Types",
+        "year": 2026
+      },
+      {
+        "url": "https://journals.aps.org/prl/authors",
+        "title": "Physical Review Letters: Information for Authors",
+        "year": 2026
+      },
+      {
+        "url": "https://journals.aps.org/prl/info/infoL.html",
+        "title": "PRL Information for Contributors",
+        "year": 2026
+      },
+      {
+        "url": "https://journals.aps.org/prb/authors",
+        "title": "Physical Review B: Information for Authors",
+        "year": 2026
+      },
+      {
+        "url": "https://journals.aps.org/edannounce/APS-Releases-Data-Availability-Policy-for-the-Journals",
+        "title": "APS refreshed Data Availability Policy",
+        "year": 2024
+      }
+    ]
+  },
   "visualTheme": {
     "fontFamily": "Computer Modern",
     "baseSizePt": 10,
