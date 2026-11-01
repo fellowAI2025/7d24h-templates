@@ -1,7 +1,7 @@
 {
   "schema": "7d24h-template/v1",
   "id": "pkuthss",
-  "version": "2026.10.2",
+  "version": "2026.11.1",
   "docFormat": "typage",
   "minAppVersion": "0.0.980",
   "name": "Peking University Thesis (pkuthss)",
@@ -45,7 +45,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "5fd3c7febc109266419948719fc5045f8023900250f3828796ec568c872a8dcc",
+      "sha256": "b075133c75fbcf5263905e77f96b69480cd9d1b5e5e63fd3da8512c1ebb37eda",
       "bytes": 3219
     },
     {
