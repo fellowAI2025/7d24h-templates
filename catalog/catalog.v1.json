@@ -1,6 +1,6 @@
 {
   "schema": "7d24h-template-catalog/v1",
-  "generatedAt": "2026-10-30T13:14:00Z",
+  "generatedAt": "2026-12-05T02:52:29Z",
   "categories": {
     "spage": [
       {
@@ -108,7 +108,7 @@
     {
       "docFormat": "typage",
       "id": "acl",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "ACL / ARR Paper",
       "nameZh": "ACL / ARR 论文",
       "category": "conference",
@@ -123,20 +123,20 @@
       "description": "Paper for ACL Rolling Review and the *ACL conferences (ACL, EMNLP, NAACL, EACL, ...) with the official acl.sty and acl_natbib.bst from acl-org/acl-style-files, unmodified. Variants: review (anonymous, line numbers), final, preprint.",
       "descriptionZh": "用于 ACL Rolling Review 与 *ACL 系列会议（ACL、EMNLP、NAACL、EACL 等）的论文，使用 acl-org/acl-style-files 中的官方 acl.sty 与 acl_natbib.bst，未改动。变体：评审版（匿名、行号）、终稿、预印本。",
       "license": "CC0-1.0 AND LicenseRef-Official-Venue-Files",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "e248577cb9589c266c32b91e60e5f4c8750d85ddc5960da9003c2cd0ded4b054",
+      "contentSha256": "57d69147e69c86af2d55b28bf5d99ffffacca7b61e89ec0685dbd60d81a56381",
       "licenseSha256": "cf7c4363a77dae2c2940686ddfa68c4cb2472d60c5aba48d919f5ee3e5d10bfb",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 7,
-      "bytes": 19517,
-      "sha256": "254c628fa394437b748895dec4be77b3adcd8a8124a7ab28a053dd603034832d",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-acl@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-acl@2026.10.1.zip",
+      "bytes": 19910,
+      "sha256": "506c5c61519a48ce1fe1eaa323e55d9e228f9940f580b3234a461417dce8d04b",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-acl@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-acl@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-acl@2026.10.1.thumb.webp",
+        "thumb": "typage-acl@2026.10.2.thumb.webp",
         "pages": [
-          "typage-acl@2026.10.1.page-1.webp"
+          "typage-acl@2026.10.2.page-1.webp"
         ]
       },
       "typage": {
@@ -174,7 +174,7 @@
     {
       "docFormat": "typage",
       "id": "acm-sigconf",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "ACM Conference Paper (acmart sigconf)",
       "nameZh": "ACM 会议论文（acmart sigconf）",
       "category": "conference",
@@ -187,20 +187,20 @@
       "description": "ACM conference paper in the sigconf format with the official acmart 2.20 class and ACM-Reference-Format.bst, unmodified. Variants: anonymous review, final, author draft.",
       "descriptionZh": "ACM 会议论文（sigconf 格式），使用官方 acmart 2.20 类与 ACM-Reference-Format.bst，未改动。变体：匿名评审、终稿、作者稿。",
       "license": "CC0-1.0 AND LPPL-1.3c AND LicenseRef-Public-Domain",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "6b8a91f7c4d2e6d7ef4b2ad2e0dd03e5a104d9997aab2666b1a4bf4a8a01d627",
+      "contentSha256": "978b6113d6a8318337bde86a09e2413e6487f865eb1678b88ab299cb024d6694",
       "licenseSha256": "b006fa36975093d5e6a38cb817c6b3138b3a6a0d2276f31061581f4c21cc4d56",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 7,
-      "bytes": 50544,
-      "sha256": "61774a5a1ba5af5280176f56c007372ad2a5470dd080a1cb0aac5f923a84e105",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-acm-sigconf@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-acm-sigconf@2026.10.1.zip",
+      "bytes": 50772,
+      "sha256": "ac6cf1bd5a4afb04b990da017db2e2fcec94e644f4aa34a21155a355a9277655",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-acm-sigconf@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-acm-sigconf@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-acm-sigconf@2026.10.1.thumb.webp",
+        "thumb": "typage-acm-sigconf@2026.10.2.thumb.webp",
         "pages": [
-          "typage-acm-sigconf@2026.10.1.page-1.webp"
+          "typage-acm-sigconf@2026.10.2.page-1.webp"
         ]
       },
       "typage": {
@@ -238,7 +238,7 @@
     {
       "docFormat": "typage",
       "id": "cvpr",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "CVPR 2027 Paper",
       "nameZh": "CVPR 2027 论文",
       "category": "conference",
@@ -251,20 +251,20 @@
       "description": "CVPR 2027 paper with the official cvpr.sty and ieeenat_fullname.bst from the cvpr-org author kit (release CVPR2027-v1), unmodified. Variants: review (anonymous, line numbers), camera-ready, arXiv (page numbers).",
       "descriptionZh": "CVPR 2027 论文，使用 cvpr-org 作者工具包（发布 CVPR2027-v1）中的官方 cvpr.sty 与 ieeenat_fullname.bst，未改动。变体：评审版（匿名、行号）、终稿、arXiv（带页码）。",
       "license": "CC0-1.0 AND LicenseRef-Official-Venue-Files",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "28c8f6b48785e8020a3ee653dfae911779297d0a394fab4bafdb235be67c7ecc",
+      "contentSha256": "d3fb2a41117a0bacbb4061c2d71b7f88c2f21f1e859045978d5e523938a7edbc",
       "licenseSha256": "d5134a4706ed779aac50cf7c8991d7b9ffff4aa008a5c6c63ce3f7abbe0fd119",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 7,
-      "bytes": 15799,
-      "sha256": "291ed00a894976a467850c79059fdd822da95d6ceed61c48117d55e4955276fd",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-cvpr@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-cvpr@2026.10.1.zip",
+      "bytes": 16112,
+      "sha256": "80fee6b0ad1ba5fa975a2c84c5acb26493022d5d275237dd910e42dc472e195e",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-cvpr@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-cvpr@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-cvpr@2026.10.1.thumb.webp",
+        "thumb": "typage-cvpr@2026.10.2.thumb.webp",
         "pages": [
-          "typage-cvpr@2026.10.1.page-1.webp"
+          "typage-cvpr@2026.10.2.page-1.webp"
         ]
       },
       "typage": {
@@ -302,7 +302,7 @@
     {
       "docFormat": "typage",
       "id": "iclr",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "ICLR 2027 Conference Paper",
       "nameZh": "ICLR 2027 会议论文",
       "category": "conference",
@@ -314,20 +314,20 @@
       "description": "ICLR 2027 conference paper with the official iclr2027_conference.sty and .bst and math_commands.tex from ICLR/Master-Template, unmodified. Variants: anonymous submission and camera-ready (\\iclrfinalcopy).",
       "descriptionZh": "ICLR 2027 会议论文，使用 ICLR/Master-Template 中的官方 iclr2027_conference.sty、.bst 与 math_commands.tex，未改动。变体：匿名投稿、终稿（\\iclrfinalcopy）。",
       "license": "CC0-1.0 AND LicenseRef-Official-Venue-Files",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "74b5e13d19e2a44dfa152750b1c9d1aefa032d96c950aa05673dfedf4a8811a0",
+      "contentSha256": "c8afa5d3275f00e52a0a688646cc8ce96fda2f33141c70ad7e7f31739a6c53b5",
       "licenseSha256": "628c538cf7e08f84dca164fadad835efdac7eb8500145007121e1efb07acec44",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 9,
-      "bytes": 24228,
-      "sha256": "f6de3eddb03de19caa3e915323e6ab342e8451e60616d365ac4237d80eb3ae32",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-iclr@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-iclr@2026.10.1.zip",
+      "bytes": 24488,
+      "sha256": "f8443872aed3198a38f37bc5a4c682a9412d335da6f15b2411ec76237e8c048e",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-iclr@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-iclr@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-iclr@2026.10.1.thumb.webp",
+        "thumb": "typage-iclr@2026.10.2.thumb.webp",
         "pages": [
-          "typage-iclr@2026.10.1.page-1.webp"
+          "typage-iclr@2026.10.2.page-1.webp"
         ]
       },
       "typage": {
@@ -360,7 +360,7 @@
     {
       "docFormat": "typage",
       "id": "icml",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "ICML 2026 Paper",
       "nameZh": "ICML 2026 论文",
       "category": "conference",
@@ -373,20 +373,20 @@
       "description": "ICML 2026 paper with the official icml2026.sty (2025/10/29 v2.0), icml2026.bst and the support files of the official style kit, all unmodified. Variants: anonymous submission, accepted (camera-ready), preprint.",
       "descriptionZh": "ICML 2026 论文，使用官方 icml2026.sty（2025/10/29 v2.0）、icml2026.bst 及官方样式包附带的支持文件，均未改动。变体：匿名投稿、录用终稿、预印本。",
       "license": "CC0-1.0 AND LicenseRef-Official-Venue-Files",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "31a35f36b6ccf5e005d9b6c62e3a02a83c601a65e104c742e8fd6abf7327b83e",
+      "contentSha256": "8648c8c5f075718f39308d4d8a6a015bcc770587f402be6f5e59b4d626b3697d",
       "licenseSha256": "b4a7cc657b64e6c425370797dbe5725e308ea2844b7e4040bb51102e37106473",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 10,
-      "bytes": 29532,
-      "sha256": "5c6db648c0a335ded96b3fa8efa3aa34fbf2ab112cb7672715c0565db0ce3099",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-icml@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-icml@2026.10.1.zip",
+      "bytes": 29783,
+      "sha256": "b49238759376a287749d1a53f5095d755fa431705bfef25401a68d2d5bd551b9",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-icml@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-icml@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-icml@2026.10.1.thumb.webp",
+        "thumb": "typage-icml@2026.10.2.thumb.webp",
         "pages": [
-          "typage-icml@2026.10.1.page-1.webp"
+          "typage-icml@2026.10.2.page-1.webp"
         ]
       },
       "typage": {
@@ -424,7 +424,7 @@
     {
       "docFormat": "typage",
       "id": "ieee-conference",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "IEEE Conference Paper (IEEEtran)",
       "nameZh": "IEEE 会议论文（IEEEtran）",
       "category": "conference",
@@ -436,20 +436,20 @@
       "description": "IEEE conference paper with the official IEEEtran class and IEEEtran.bst 1.8b / 1.14, used unmodified from the built-in bundle.",
       "descriptionZh": "IEEE 会议论文，使用官方 IEEEtran 类与 IEEEtran.bst（1.8b / 1.14），取自内置 bundle，未改动。",
       "license": "CC0-1.0",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "d4d973e2d306f01364448e5fbfb6a0af5990134ec9f3ab2b4111ddebff83f0a2",
+      "contentSha256": "c73b22719d8c814b86648f59ebf8f9167f4dd876249ab19e16cb11981fd6a7d5",
       "licenseSha256": "304253fb743798a048aa8f8bd90d26df9eb005b6ad55793894c8f3d0107d5234",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 5,
-      "bytes": 3886,
-      "sha256": "7e3b3b83b67a60cd700d7222d04dc44a08425c48b71f849fbe0f9fb97322a961",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-ieee-conference@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-ieee-conference@2026.10.1.zip",
+      "bytes": 4228,
+      "sha256": "1cd2e4386573ffa7a8909a4a865012571c70e92c2295c9c462624c0acdc4dcb1",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-ieee-conference@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-ieee-conference@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-ieee-conference@2026.10.1.thumb.webp",
+        "thumb": "typage-ieee-conference@2026.10.2.thumb.webp",
         "pages": [
-          "typage-ieee-conference@2026.10.1.page-1.webp"
+          "typage-ieee-conference@2026.10.2.page-1.webp"
         ]
       },
       "typage": {
@@ -482,7 +482,7 @@
     {
       "docFormat": "typage",
       "id": "neurips",
-      "version": "2026.10.1",
+      "version": "2026.12.1",
       "name": "NeurIPS 2026 Paper",
       "nameZh": "NeurIPS 2026 论文",
       "category": "conference",
@@ -494,22 +494,22 @@
       "description": "NeurIPS 2026 paper with the official neurips_2026.sty (2026-01-29) and the NeurIPS paper checklist, both unmodified from the official formatting-instructions zip. Variants: anonymous submission, camera-ready, preprint.",
       "descriptionZh": "NeurIPS 2026 论文，使用官方 neurips_2026.sty（2026-01-29）与 NeurIPS 论文自查表，均取自官方格式说明 zip，未改动。变体：匿名投稿、终稿、预印本。",
       "license": "CC0-1.0 AND LicenseRef-Official-Venue-Files",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "b2d2efa903b65e76d3e15c68ec96f6fead04446e777936532c3aaffa5c4d1c83",
+      "contentSha256": "4b67eb9668950cbfa89c439c706aff18f2055b380b06f0adee2eaf2939cf0a2c",
       "licenseSha256": "aaf23d638f6d7299a57c23926a2c29651f2fb33e32224aef7dcf649eb0ed15d2",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 7,
-      "bytes": 15734,
-      "sha256": "e07f11db6bdc98a0249ea7078ca52e4627d70473f661592dfbfa551ba81e72f1",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-neurips@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-neurips@2026.10.1.zip",
+      "bytes": 15998,
+      "sha256": "e1c541bbaf20a23d85804aa8ef0b5b34869c8bd12670175a35e7d5da625e11b0",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-neurips@2026.12.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-neurips@2026.12.1.zip",
       "previews": {
-        "thumb": "typage-neurips@2026.10.1.thumb.webp",
+        "thumb": "typage-neurips@2026.12.1.thumb.webp",
         "pages": [
-          "typage-neurips@2026.10.1.page-1.webp",
-          "typage-neurips@2026.10.1.page-2.webp",
-          "typage-neurips@2026.10.1.page-3.webp"
+          "typage-neurips@2026.12.1.page-1.webp",
+          "typage-neurips@2026.12.1.page-2.webp",
+          "typage-neurips@2026.12.1.page-3.webp"
         ]
       },
       "typage": {
@@ -547,7 +547,7 @@
     {
       "docFormat": "typage",
       "id": "springer-lncs",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "Springer LNCS Proceedings Paper",
       "nameZh": "Springer LNCS 会议论文",
       "category": "conference",
@@ -559,21 +559,21 @@
       "description": "Springer Lecture Notes in Computer Science paper with the official llncs.cls 2.26 and splncs04.bst, shipped unmodified.",
       "descriptionZh": "Springer LNCS 会议论文，随模板附带官方 llncs.cls 2.26 与 splncs04.bst，未改动。",
       "license": "CC0-1.0 AND CC-BY-4.0 AND LPPL-1.3c",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "6f2b30b9b0982e1597aca0deb112cf893c47d490796e49ac788ffbb8df5540c3",
+      "contentSha256": "af7bdaa4e22dd0e7f065c8f357fdc4f4443e0203a4dfc8bee894562312a5d89f",
       "licenseSha256": "94ef994a49ee538e79684c8f0cf19a6cdf60135ae98d2608486bf9b613884280",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 7,
-      "bytes": 22066,
-      "sha256": "6e47e721bf758acd25d9e0d4d15e97a896dff7db043d7242edfa13231e7919c7",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-springer-lncs@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-springer-lncs@2026.10.1.zip",
+      "bytes": 22315,
+      "sha256": "d3b7885b3c09bac6160888dbb9f142403d66e54915be4a68716bdafe641f7768",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-springer-lncs@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-springer-lncs@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-springer-lncs@2026.10.1.thumb.webp",
+        "thumb": "typage-springer-lncs@2026.10.2.thumb.webp",
         "pages": [
-          "typage-springer-lncs@2026.10.1.page-1.webp",
-          "typage-springer-lncs@2026.10.1.page-2.webp"
+          "typage-springer-lncs@2026.10.2.page-1.webp",
+          "typage-springer-lncs@2026.10.2.page-2.webp"
         ]
       },
       "typage": {
@@ -606,7 +606,7 @@
     {
       "docFormat": "typage",
       "id": "acm-journal",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "ACM Journal Article (acmart acmsmall)",
       "nameZh": "ACM 期刊论文（acmart acmsmall）",
       "category": "journal",
@@ -619,21 +619,21 @@
       "description": "ACM journal article in the acmsmall format with the official acmart 2.20 class and ACM-Reference-Format.bst, unmodified. Variants: anonymous review, final.",
       "descriptionZh": "ACM 期刊论文（acmsmall 格式），使用官方 acmart 2.20 类与 ACM-Reference-Format.bst，未改动。变体：匿名评审、终稿。",
       "license": "CC0-1.0 AND LPPL-1.3c AND LicenseRef-Public-Domain",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "dcea3d8d7c87d42ac0316e26ed5b1a42234136fff4993d5f85e58450e55dbe26",
+      "contentSha256": "9e0a68bf4bd66ae6d252e74b0489023347c5875d5815efa0760871d37abc8078",
       "licenseSha256": "dcb0038953e33924ee2708a9e655b27611f54b14cba902424cf2a446c9533707",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 7,
-      "bytes": 50488,
-      "sha256": "b532179ef2b8ae398083161e91d260b94651cc488c4cef84608fa4687efae341",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-acm-journal@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-acm-journal@2026.10.1.zip",
+      "bytes": 50675,
+      "sha256": "339b73f5913bcb2d0a892ba4732be8a037086863e1dd3e8e1150ddb9c426dc30",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-acm-journal@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-acm-journal@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-acm-journal@2026.10.1.thumb.webp",
+        "thumb": "typage-acm-journal@2026.10.2.thumb.webp",
         "pages": [
-          "typage-acm-journal@2026.10.1.page-1.webp",
-          "typage-acm-journal@2026.10.1.page-2.webp"
+          "typage-acm-journal@2026.10.2.page-1.webp",
+          "typage-acm-journal@2026.10.2.page-2.webp"
         ]
       },
       "typage": {
@@ -666,7 +666,7 @@
     {
       "docFormat": "typage",
       "id": "elsarticle",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "Elsevier Journal Article (elsarticle)",
       "nameZh": "Elsevier 期刊论文（elsarticle）",
       "category": "journal",
@@ -678,22 +678,22 @@
       "description": "Article for Elsevier journals with the official elsarticle 3.5 class and its numeric and author-year BibTeX styles, unmodified. Variants: preprint, review (double-spaced), final 1p, 3p and 5p layouts.",
       "descriptionZh": "Elsevier 期刊论文，使用官方 elsarticle 3.5 类及其数字与作者-年份 BibTeX 样式，未改动。变体：预印本、评审稿（双倍行距）、终稿 1p / 3p / 5p 版式。",
       "license": "CC0-1.0 AND LPPL-1.3c",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "3b724669cd5f705303465311b712def654874ca84976cfdf8fab7b05a4c2bffb",
+      "contentSha256": "519bd58f9ed2687e0bea39b2b220c6c6d0b663a3dce02c95b788383a84dcb4b0",
       "licenseSha256": "06fea7eb2d531d11d7975e8abd25f405a44515bcee3cc3d0ba21fb83c6f28694",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 9,
-      "bytes": 33560,
-      "sha256": "16cdbabcf2ec57f16cafa9f0f34ecbdac4ed25fd772c371a08dfb32977719d08",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-elsarticle@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-elsarticle@2026.10.1.zip",
+      "bytes": 33884,
+      "sha256": "2fe893d126a4cad1e7b83e955d03208c2c2ec3e9dac7cca89fa44acd2e3845a7",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-elsarticle@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-elsarticle@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-elsarticle@2026.10.1.thumb.webp",
+        "thumb": "typage-elsarticle@2026.10.2.thumb.webp",
         "pages": [
-          "typage-elsarticle@2026.10.1.page-1.webp",
-          "typage-elsarticle@2026.10.1.page-2.webp",
-          "typage-elsarticle@2026.10.1.page-3.webp"
+          "typage-elsarticle@2026.10.2.page-1.webp",
+          "typage-elsarticle@2026.10.2.page-2.webp",
+          "typage-elsarticle@2026.10.2.page-3.webp"
         ]
       },
       "typage": {
@@ -741,7 +741,7 @@
     {
       "docFormat": "typage",
       "id": "ieee-journal",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "IEEE Journal Article (IEEEtran)",
       "nameZh": "IEEE 期刊论文（IEEEtran）",
       "category": "journal",
@@ -753,20 +753,20 @@
       "description": "IEEE journal / transactions article with the official IEEEtran class and IEEEtran.bst 1.8b / 1.14, used unmodified from the built-in bundle.",
       "descriptionZh": "IEEE 期刊论文，使用官方 IEEEtran 类与 IEEEtran.bst（1.8b / 1.14），取自内置 bundle，未改动。",
       "license": "CC0-1.0",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "7bf7fcaee5a9be2fcdd259c322d81562c9533fcbcb23eed646525f3c6223a7d0",
+      "contentSha256": "b4253ce1e0463161708491ff8c983dd89b2374fbb859996ef3f02f2cf3aaed16",
       "licenseSha256": "b72887728caf2231a4f7eacc861a7e284be3d7dcff98c0acb96afd02f6885b50",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 5,
-      "bytes": 4047,
-      "sha256": "b7fd8c20b6847bf07edc77f2455ae76c809205658b1970d43b3396f805073979",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-ieee-journal@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-ieee-journal@2026.10.1.zip",
+      "bytes": 4445,
+      "sha256": "b1ddf322d57c7e5a9988535c598547d851d14c072e91ebf71b81e206995ab3c9",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-ieee-journal@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-ieee-journal@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-ieee-journal@2026.10.1.thumb.webp",
+        "thumb": "typage-ieee-journal@2026.10.2.thumb.webp",
         "pages": [
-          "typage-ieee-journal@2026.10.1.page-1.webp"
+          "typage-ieee-journal@2026.10.2.page-1.webp"
         ]
       },
       "typage": {
@@ -799,7 +799,7 @@
     {
       "docFormat": "typage",
       "id": "revtex-aps",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "APS Physical Review Article (REVTeX 4.2)",
       "nameZh": "APS 物理期刊论文（REVTeX 4.2）",
       "category": "journal",
@@ -813,20 +813,20 @@
       "description": "Article for the American Physical Society journals (Physical Review Letters, Physical Review A-E, ...) with the official REVTeX 4.2f class files and apsrev4-2.bst, unmodified. Variants: PRL and PRB reprint layouts, single-column preprint.",
       "descriptionZh": "美国物理学会（APS）期刊论文（Physical Review Letters、Physical Review A–E 等），使用官方 REVTeX 4.2f 类文件与 apsrev4-2.bst，未改动。变体：PRL 与 PRB 排版样式、单栏预印本。",
       "license": "CC0-1.0 AND LPPL-1.3c",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "1a149c97ea5c3dd5ac56adad8b4a295de72183fcc5eefb26d328c2bbbffe17d6",
+      "contentSha256": "aadab32f3743c4182a1bdec9d7db4ea433094ec22dc59b1749dd8f87a10cec1c",
       "licenseSha256": "b48b08d1a638bc9422f2dfe75f4224875d3e5e0cdb5d9d3c81eb3c453a5a99c2",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 18,
-      "bytes": 136993,
-      "sha256": "98c8094a93676fe978e08c22b1fa07e2d930ff86acd09d3016a89e8a5e6b940f",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-revtex-aps@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-revtex-aps@2026.10.1.zip",
+      "bytes": 137293,
+      "sha256": "977bc6cf258503e7b386fc495cd129b5b0d86fe7557d147fa5a672782d183c58",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-revtex-aps@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-revtex-aps@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-revtex-aps@2026.10.1.thumb.webp",
+        "thumb": "typage-revtex-aps@2026.10.2.thumb.webp",
         "pages": [
-          "typage-revtex-aps@2026.10.1.page-1.webp"
+          "typage-revtex-aps@2026.10.2.page-1.webp"
         ]
       },
       "typage": {
@@ -864,7 +864,7 @@
     {
       "docFormat": "typage",
       "id": "fduthesis",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "Fudan University Thesis (fduthesis)",
       "nameZh": "复旦大学学位论文（fduthesis）",
       "category": "thesis",
@@ -878,22 +878,22 @@
       "description": "Fudan University bachelor, master and doctoral thesis with the official fduthesis 0.9a class, configuration and logos, unmodified, using the Fandol and XITS fonts of the built-in bundle. Variants: doctor, master, bachelor.",
       "descriptionZh": "复旦大学本科、硕士、博士学位论文，使用官方 fduthesis 0.9a 文档类、配置与校徽文件，未改动；字体使用内置 bundle 的 Fandol 与 XITS。变体：博士、硕士、本科。",
       "license": "CC0-1.0 AND LPPL-1.3c",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "c6939bd9ca255d023a72310e390dfcb63b2b5a194fd31318ef64adb82bc90a48",
+      "contentSha256": "186e754b57f52ea9679b237368929979359ef1f5b66e86c33aeed70229190040",
       "licenseSha256": "dbd5b15b45b2b887ae5624cdc91849bc6fbe423443092deaf9f57f09d88b91d8",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 11,
-      "bytes": 67762,
-      "sha256": "75acc8b5fdbb002783bbedd516da08910a0ced0f0e53ba904ce2e182c7e007c9",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-fduthesis@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-fduthesis@2026.10.1.zip",
+      "bytes": 68406,
+      "sha256": "53ceb54a7c0fd196099646962b1747a0fc48f7023be463bd1341517087ee88bb",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-fduthesis@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-fduthesis@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-fduthesis@2026.10.1.thumb.webp",
+        "thumb": "typage-fduthesis@2026.10.2.thumb.webp",
         "pages": [
-          "typage-fduthesis@2026.10.1.page-1.webp",
-          "typage-fduthesis@2026.10.1.page-2.webp",
-          "typage-fduthesis@2026.10.1.page-3.webp"
+          "typage-fduthesis@2026.10.2.page-1.webp",
+          "typage-fduthesis@2026.10.2.page-2.webp",
+          "typage-fduthesis@2026.10.2.page-3.webp"
         ]
       },
       "typage": {
@@ -931,7 +931,7 @@
     {
       "docFormat": "typage",
       "id": "pkuthss",
-      "version": "2026.10.1",
+      "version": "2026.11.1",
       "name": "Peking University Thesis (pkuthss)",
       "nameZh": "北京大学学位论文（pkuthss）",
       "category": "thesis",
@@ -946,22 +946,22 @@
       "description": "Peking University dissertation with the official pkuthss 1.9.4 class and logos and the copyright and originality statement pages of its example, unmodified; references with biblatex-caspervector. Variants: standard, strict school format (ugly), double-blind.",
       "descriptionZh": "北京大学学位论文，使用官方 pkuthss 1.9.4 文档类与校徽文件，以及其示例中的版权声明和原创性声明页，均未改动；参考文献使用 biblatex-caspervector。变体：标准、严格校规格式（ugly）、双盲评审版。",
       "license": "CC0-1.0 AND LPPL-1.3c AND BSD-3-Clause",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "c3c83f16259145837a08be6bff54a096d2cf052155a6c38d1cd5458729053bdd",
-      "licenseSha256": "e5b778d29d9e98999c33e535bdbc06f48205e6dcf582612b25d75e7871ed0b3c",
-      "releaseTag": "templates-2026.10.30",
-      "files": 12,
-      "bytes": 26049,
-      "sha256": "c85bdd7878eb27253123ecb07e42e9fec628976635c4b3bb234ee0b10e586e12",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-pkuthss@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-pkuthss@2026.10.1.zip",
+      "contentSha256": "24ec7fb52990e597b42a5dba43a8374e5f0f1eee61ff0fae277e0d9fc9236e8a",
+      "licenseSha256": "c31f5a787c131691d5307d57ceec8c640e1a2eee6c494e73b6f7a200936b0173",
+      "releaseTag": "templates-2026.12.05",
+      "files": 13,
+      "bytes": 27405,
+      "sha256": "64629b22a04669e15c1eaabf6a2df53d38124e6a2b85eedca54480c2356b89f5",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-pkuthss@2026.11.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-pkuthss@2026.11.1.zip",
       "previews": {
-        "thumb": "typage-pkuthss@2026.10.1.thumb.webp",
+        "thumb": "typage-pkuthss@2026.11.1.thumb.webp",
         "pages": [
-          "typage-pkuthss@2026.10.1.page-1.webp",
-          "typage-pkuthss@2026.10.1.page-2.webp",
-          "typage-pkuthss@2026.10.1.page-3.webp"
+          "typage-pkuthss@2026.11.1.page-1.webp",
+          "typage-pkuthss@2026.11.1.page-2.webp",
+          "typage-pkuthss@2026.11.1.page-3.webp"
         ]
       },
       "typage": {
@@ -999,7 +999,7 @@
     {
       "docFormat": "typage",
       "id": "thesis-en",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "Thesis (English, generic)",
       "nameZh": "英文学位论文（通用）",
       "category": "thesis",
@@ -1011,22 +1011,22 @@
       "description": "A generic English thesis on the book class: title page, abstract, acknowledgements, contents, chapters, appendix and references; one- or two-sided.",
       "descriptionZh": "基于 book 类的通用英文学位论文：标题页、摘要、致谢、目录、章节、附录与参考文献；单面或双面。",
       "license": "CC0-1.0",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "82185c7484f68505eba8dcac977d2cccc2f51080a36ba5273e6edc2ec829a11a",
+      "contentSha256": "f0728cf147ec5686af4d65eafc0406109dd6c0f075fa3a48cbce2a68a6abdaaf",
       "licenseSha256": "ea54471fe49ed26fe777b9f1f47ef3b0b9e31b97d512e5ae002ceaeccd381e41",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 5,
       "bytes": 3916,
-      "sha256": "98021c2ef6a4f9f31e20733b76508a0a91c524be8889a2a97158556dca9647b2",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-thesis-en@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-thesis-en@2026.10.1.zip",
+      "sha256": "3bdebbfd1b971c1f44a7c8e7ff0bac4474128a0a2e9d5812b6c79dc818a1a618",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-thesis-en@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-thesis-en@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-thesis-en@2026.10.1.thumb.webp",
+        "thumb": "typage-thesis-en@2026.10.2.thumb.webp",
         "pages": [
-          "typage-thesis-en@2026.10.1.page-1.webp",
-          "typage-thesis-en@2026.10.1.page-2.webp",
-          "typage-thesis-en@2026.10.1.page-3.webp"
+          "typage-thesis-en@2026.10.2.page-1.webp",
+          "typage-thesis-en@2026.10.2.page-2.webp",
+          "typage-thesis-en@2026.10.2.page-3.webp"
         ]
       },
       "typage": {
@@ -1060,7 +1060,7 @@
     {
       "docFormat": "typage",
       "id": "thuthesis",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "Tsinghua University Thesis (ThuThesis)",
       "nameZh": "清华大学学位论文（ThuThesis）",
       "category": "thesis",
@@ -1074,22 +1074,22 @@
       "description": "Tsinghua University bachelor, master and doctoral thesis with the official ThuThesis 7.7.1 class, bibliography styles and logos, unmodified, using the Fandol fonts of the built-in bundle. Variants: master, doctor, bachelor.",
       "descriptionZh": "清华大学本科、硕士、博士学位论文，使用官方 ThuThesis 7.7.1 文档类、参考文献样式与校徽文件，未改动；字体使用内置 bundle 的 Fandol。变体：硕士、博士、本科。",
       "license": "CC0-1.0 AND LPPL-1.3c",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "d82f54391478e4a8c60bc6e02ed820400886a6551e5727adf332fa36dc4cf7b7",
+      "contentSha256": "6efb0973a36040cf0f3b561ce276ad9360cad01b6f0c2d4e366439570e02a9fa",
       "licenseSha256": "fe11b63ca1840810b1293b9637d20f82d6dc4de1129322a61a8bb9b3571c0a0c",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 18,
-      "bytes": 193354,
-      "sha256": "9a08c79b761b0f23a83586b0fb741357d273e72a467d0e3519c2840615c23367",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-thuthesis@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-thuthesis@2026.10.1.zip",
+      "bytes": 193987,
+      "sha256": "ca2507b1f0327bf7c715d5eaec26f2f993550b620c9573ee7d045f619cf2e7cf",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-thuthesis@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-thuthesis@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-thuthesis@2026.10.1.thumb.webp",
+        "thumb": "typage-thuthesis@2026.10.2.thumb.webp",
         "pages": [
-          "typage-thuthesis@2026.10.1.page-1.webp",
-          "typage-thuthesis@2026.10.1.page-2.webp",
-          "typage-thuthesis@2026.10.1.page-3.webp"
+          "typage-thuthesis@2026.10.2.page-1.webp",
+          "typage-thuthesis@2026.10.2.page-2.webp",
+          "typage-thuthesis@2026.10.2.page-3.webp"
         ]
       },
       "typage": {
@@ -1127,7 +1127,7 @@
     {
       "docFormat": "typage",
       "id": "article",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "Article",
       "nameZh": "通用论文（article）",
       "category": "general",
@@ -1139,21 +1139,21 @@
       "description": "A general-purpose article: title, authors, abstract, sections, an equation, a table and BibTeX references.",
       "descriptionZh": "通用论文：标题、作者、摘要、章节、公式、表格与 BibTeX 参考文献。",
       "license": "CC0-1.0",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "adb3d002a87c4b3ed2a64ef8ef4989fca4226a29c11486ee8d719d1c808b7d2c",
+      "contentSha256": "4815b6e1a6d10e066ba7710169cb8ea1566dafeca8010f72623e1e4101d54940",
       "licenseSha256": "158e54a7434b2778007a5d8a2f3add51b67cdd3413053d96cd791df0d342273e",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 5,
-      "bytes": 3442,
-      "sha256": "224e03cac65cdae0b9da5352536eabfab74c0cdf89cffc60b0e6b849fafe4179",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-article@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-article@2026.10.1.zip",
+      "bytes": 3443,
+      "sha256": "3b5bf696df7ce093f6355e7b9a16f6e5b951ba1869a972a0a3e7194cb3388dea",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-article@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-article@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-article@2026.10.1.thumb.webp",
+        "thumb": "typage-article@2026.10.2.thumb.webp",
         "pages": [
-          "typage-article@2026.10.1.page-1.webp",
-          "typage-article@2026.10.1.page-2.webp"
+          "typage-article@2026.10.2.page-1.webp",
+          "typage-article@2026.10.2.page-2.webp"
         ]
       },
       "typage": {
@@ -1187,7 +1187,7 @@
     {
       "docFormat": "typage",
       "id": "ctexart",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "Chinese Article (ctexart)",
       "nameZh": "中文论文（ctexart）",
       "category": "general",
@@ -1199,21 +1199,21 @@
       "description": "A Chinese article with ctexart and the Fandol fonts from the built-in bundle (same result on macOS, Windows and Linux), GB/T 7714 numeric references.",
       "descriptionZh": "ctexart 中文论文，使用内置 bundle 的 Fandol 字体（三个平台结果一致），参考文献为 GB/T 7714 顺序编码制。",
       "license": "CC0-1.0",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "7a092caf4bdc130e0a6d107c065fa6edcf2bcb36557fd8233f30b06629049962",
+      "contentSha256": "c0f6329ab6d79cc47cbf26c9f34b82bd09e811f67ab64754455ed82a14e13700",
       "licenseSha256": "7aaf9167d21ab5b152fbd47dbf316255132e329890f3e872b8b4836e04e52faf",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 5,
-      "bytes": 3849,
-      "sha256": "d79d259aa678c9a8c2105856e0b8949732d66f90c1d8f4210633f7f7db6e9c60",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-ctexart@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-ctexart@2026.10.1.zip",
+      "bytes": 3848,
+      "sha256": "8a01b5c73add508d455250a8b2177957864ae2262e83d9e7ded29113ab9b7f34",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-ctexart@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-ctexart@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-ctexart@2026.10.1.thumb.webp",
+        "thumb": "typage-ctexart@2026.10.2.thumb.webp",
         "pages": [
-          "typage-ctexart@2026.10.1.page-1.webp",
-          "typage-ctexart@2026.10.1.page-2.webp"
+          "typage-ctexart@2026.10.2.page-1.webp",
+          "typage-ctexart@2026.10.2.page-2.webp"
         ]
       },
       "typage": {
@@ -1242,7 +1242,7 @@
     {
       "docFormat": "typage",
       "id": "physics-lab-report",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "Physics Lab Report (Chinese)",
       "nameZh": "物理实验报告",
       "category": "general",
@@ -1256,22 +1256,22 @@
       "description": "Chinese physics lab report laid out like the university paper form: school name and report title, student and lab fields, a framed body with experiment name and number. The sample (Hall effect) shows a data table, uncertainty propagation with siunitx and a pgfplots linear fit.",
       "descriptionZh": "按高校纸质物理实验报告版式排版：校名与“物理实验报告”标题、学生与实验信息栏、加框正文（实验名称、实验编号）。示例（霍尔效应）含数据表、用 siunitx 写的不确定度计算和 pgfplots 线性拟合图。",
       "license": "CC0-1.0",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "0d2a8c4716c98474c1b76a0db7e74bf5022a31bf3ae12c2a5610061eb0253c2b",
+      "contentSha256": "96451b3e7001b4098d984dc6f359276b2256eb5cabab520ab688833d16efb47c",
       "licenseSha256": "2efe7b98cbcb5a35d00353066fb6e6e9c2f9ec2092b26d9e924f7c92fe497702",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 5,
-      "bytes": 7542,
-      "sha256": "aee5cc050e59959007ab7f8cc040834b8f414af23c94b72f0d5bc47334799b0f",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-physics-lab-report@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-physics-lab-report@2026.10.1.zip",
+      "bytes": 7543,
+      "sha256": "02f0bb7f09543e283df8ac0acda432c22a04d5e038b178337bc30dc0a74d706d",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-physics-lab-report@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-physics-lab-report@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-physics-lab-report@2026.10.1.thumb.webp",
+        "thumb": "typage-physics-lab-report@2026.10.2.thumb.webp",
         "pages": [
-          "typage-physics-lab-report@2026.10.1.page-1.webp",
-          "typage-physics-lab-report@2026.10.1.page-2.webp",
-          "typage-physics-lab-report@2026.10.1.page-3.webp"
+          "typage-physics-lab-report@2026.10.2.page-1.webp",
+          "typage-physics-lab-report@2026.10.2.page-2.webp",
+          "typage-physics-lab-report@2026.10.2.page-3.webp"
         ]
       },
       "typage": {
@@ -1305,7 +1305,7 @@
     {
       "docFormat": "typage",
       "id": "beamer",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "Academic Slides (beamer)",
       "nameZh": "学术报告幻灯片（beamer）",
       "category": "slides-cv",
@@ -1317,22 +1317,22 @@
       "description": "A talk with title page, outline, itemized frames, a block, an equation and a results table; widescreen or 4:3.",
       "descriptionZh": "学术报告幻灯片：标题页、目录、要点页、提示框、公式与结果表；宽屏或 4:3。",
       "license": "CC0-1.0",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "ff415cc851616cbd57e741b501a332077abb9be95ebb275e21f79dadf16bed5e",
+      "contentSha256": "d7f8ef4e980d90ea49a7257460f2f5c5bff3b7437268c8bb89b5392d848226b3",
       "licenseSha256": "f396354bb3cac7ca07319c8e7b4f80730ad5ee55c713f3893160386804ccc285",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 4,
-      "bytes": 2772,
-      "sha256": "6e0107b7ad9191fc69f9b247b0f202daafbf40117d9d770bb676f23d6cee8f0e",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-beamer@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-beamer@2026.10.1.zip",
+      "bytes": 2773,
+      "sha256": "f3fe6e9f4c0bf8b474292413598b93d9e6d5be90476fa4a15e0fa2dfa6517f2d",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-beamer@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-beamer@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-beamer@2026.10.1.thumb.webp",
+        "thumb": "typage-beamer@2026.10.2.thumb.webp",
         "pages": [
-          "typage-beamer@2026.10.1.page-1.webp",
-          "typage-beamer@2026.10.1.page-2.webp",
-          "typage-beamer@2026.10.1.page-3.webp"
+          "typage-beamer@2026.10.2.page-1.webp",
+          "typage-beamer@2026.10.2.page-2.webp",
+          "typage-beamer@2026.10.2.page-3.webp"
         ]
       },
       "typage": {
@@ -1361,7 +1361,7 @@
     {
       "docFormat": "typage",
       "id": "cv",
-      "version": "2026.10.1",
+      "version": "2026.10.2",
       "name": "Academic CV",
       "nameZh": "学术简历（CV）",
       "category": "slides-cv",
@@ -1372,20 +1372,20 @@
       "description": "A one-column academic CV: contact line, research interests, education, positions, publications, teaching, awards and service.",
       "descriptionZh": "单栏学术简历：联系方式、研究方向、教育经历、工作经历、论文、教学、奖项与学术服务。",
       "license": "CC0-1.0",
-      "minAppVersion": "0.0.99",
+      "minAppVersion": "0.0.980",
       "withdrawn": false,
-      "contentSha256": "f5c30915870ec4b788236c4d59b9adecb705e20ab6438197f5a0333cbf5a947b",
+      "contentSha256": "ce6f263d0c8745fb1e2da40eddc0db9e193a5541f778dcc4e3193ca4f8f95d9b",
       "licenseSha256": "17f3417d29909cfdb96872613846a6c806c3a0bdb6f170303933be1cb95351c0",
-      "releaseTag": "templates-2026.10.30",
+      "releaseTag": "templates-2026.12.05",
       "files": 4,
-      "bytes": 2870,
-      "sha256": "07bb8442daf7e39d583ed9f4caccd5e6a9efcb10894fbd80f5ad7d4c531670f1",
-      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.10.30/typage-cv@2026.10.1.zip",
-      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.10.30/typage-cv@2026.10.1.zip",
+      "bytes": 2873,
+      "sha256": "a28129104151d540125b11110a18170f53f55e1d1b55bf90659b2687a195ba20",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.05/typage-cv@2026.10.2.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.05/typage-cv@2026.10.2.zip",
       "previews": {
-        "thumb": "typage-cv@2026.10.1.thumb.webp",
+        "thumb": "typage-cv@2026.10.2.thumb.webp",
         "pages": [
-          "typage-cv@2026.10.1.page-1.webp"
+          "typage-cv@2026.10.2.page-1.webp"
         ]
       },
       "typage": {
