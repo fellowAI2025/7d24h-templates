@@ -1,7 +1,7 @@
 {
   "schema": "7d24h-template/v1",
   "id": "neurips",
-  "version": "2026.10.2",
+  "version": "2026.12.1",
   "docFormat": "typage",
   "minAppVersion": "0.0.980",
   "name": "NeurIPS 2026 Paper",
@@ -37,7 +37,7 @@
     },
     {
       "path": "main.tex",
-      "sha256": "2a4489d13eb3e95ba95c8fd3abe2bdaf14aa2d6515d177b3d4711c55bc17bff7",
+      "sha256": "3f5503f470dc6672e3f4739fe46dd9f7471593d7f04cbc3c485293bf202166a5",
       "bytes": 2236
     },
     {
@@ -52,8 +52,8 @@
     },
     {
       "path": "typage.json",
-      "sha256": "8b0d6b2daaa75c2c02dcd2ec739b548754ecb67d827dca6d946af3bf789ace54",
-      "bytes": 4112
+      "sha256": "7c19de7afe3ed8ad7f2d677748abf97d7e7862c44702737f3f0ca53b03b78901",
+      "bytes": 4059
     }
   ]
 }

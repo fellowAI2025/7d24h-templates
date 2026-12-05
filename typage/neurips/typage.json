@@ -117,8 +117,6 @@
     ],
     "paper": "letter",
     "maxFileBytes": 52428800,
-    "fontsEmbedded": true,
-    "noType3Fonts": true,
     "requiredSections": [
       "neurips-paper-checklist"
     ],
