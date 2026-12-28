@@ -16,7 +16,7 @@
   "mpage": [
     { "id": "general", "label": "General long document", "labelZh": "通用长文档" },
     { "id": "bid", "label": "Bid", "labelZh": "投标书" },
-    { "id": "company", "label": "Company master", "labelZh": "公司母版" },
+    { "id": "company", "label": "Company documents", "labelZh": "公司资料" },
     { "id": "tender", "label": "Tender", "labelZh": "招标书" },
     { "id": "legal", "label": "Legal document", "labelZh": "法律文书" },
     { "id": "report", "label": "Professional report", "labelZh": "专业报告" },
