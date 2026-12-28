@@ -1,0 +1,40 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "bid",
+  "version": "2026.12.1",
+  "docFormat": "mpage",
+  "minAppVersion": "0.0.991",
+  "name": "Bid",
+  "nameZh": "投标书",
+  "category": "bid",
+  "tags": [
+    "投标",
+    "标书",
+    "chapters:19",
+    "writing-plan"
+  ],
+  "description": "A general bid in three volumes (commercial, qualification, technical) with blank letters and tables and a writing plan. When the tender gives its own forms, theirs are used. Written in Chinese.",
+  "descriptionZh": "通用的投标文件骨架，分商务、资格、技术三卷，带常见函件和表格的空白格式。招标文件自带格式的，以它的格式为准；报价和日期留空，等你填。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "43f1944e74d57f0058ecca5c0fb551989e35d86faddeb71f2a4e44d94f238aa3",
+      "bytes": 525
+    },
+    {
+      "path": "template.mpage",
+      "sha256": "868c2c269e270960914463b596f08d2699d85517b3f2fb2f838187b34fecb520",
+      "bytes": 41890
+    }
+  ]
+}
