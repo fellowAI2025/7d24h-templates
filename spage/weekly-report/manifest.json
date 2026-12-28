@@ -1,0 +1,37 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "weekly-report",
+  "version": "2026.12.1",
+  "docFormat": "spage",
+  "minAppVersion": "0.0.991",
+  "name": "Weekly report",
+  "nameZh": "周报",
+  "category": "plan",
+  "tags": [
+    "周报"
+  ],
+  "description": "This week's results, next week's work, and where help is needed. Written in Chinese.",
+  "descriptionZh": "这周做成了什么、下周做什么、哪里需要帮忙。先写结果，再写过程。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "b96408eb91531598ca362cfba3adba6b6378055c4b867982b06c8a946be8109d",
+      "bytes": 545
+    },
+    {
+      "path": "template.spage",
+      "sha256": "49c7315f68abf486ce9911eef468ee60e803ef2fc7a61d2d13897ff6da41c7f8",
+      "bytes": 3022
+    }
+  ]
+}

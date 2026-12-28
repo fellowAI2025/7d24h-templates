@@ -1,0 +1,37 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "meeting-minutes",
+  "version": "2026.12.1",
+  "docFormat": "spage",
+  "minAppVersion": "0.0.991",
+  "name": "Meeting minutes",
+  "nameZh": "会议纪要",
+  "category": "meeting",
+  "tags": [
+    "会议"
+  ],
+  "description": "Who met, what was decided, and who does what by when. Written in Chinese.",
+  "descriptionZh": "记下谁参加、定了什么、谁在什么时候做完什么。结论放在最前面，没参加的人先看这一段就够。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "9faccc3799bdf764ceb51b84e5564e74585103876a2f45add7557aa402da4fa6",
+      "bytes": 549
+    },
+    {
+      "path": "template.spage",
+      "sha256": "e7da9bd5ab1ef04fd14b3048b046956729aeee154d71c4d9b153d713ff33a1c8",
+      "bytes": 2852
+    }
+  ]
+}

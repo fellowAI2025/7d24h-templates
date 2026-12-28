@@ -1,0 +1,40 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "report",
+  "version": "2026.12.1",
+  "docFormat": "mpage",
+  "minAppVersion": "0.0.991",
+  "name": "Report",
+  "nameZh": "报告",
+  "category": "report",
+  "tags": [
+    "报告",
+    "分析",
+    "chapters:7",
+    "writing-plan"
+  ],
+  "description": "A research or analysis report with summary, method, findings, conclusions and advice, and its writing plan. Written in Chinese.",
+  "descriptionZh": "研究、分析、评估类的报告：摘要、背景、方法、发现、结论和建议。每个结论都要指得出依据。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "d684fc962b9b36b74a3dcacadb5be32b342b12fbcf463771ee6e3a934ec85542",
+      "bytes": 531
+    },
+    {
+      "path": "template.mpage",
+      "sha256": "66222ad9671ee55bcb673d8fa4d1e1d1e9103fcf8b347e3d72959c4482058a3e",
+      "bytes": 17505
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "manual",
+  "version": "2026.12.1",
+  "docFormat": "mpage",
+  "minAppVersion": "0.0.991",
+  "name": "Manual",
+  "nameZh": "手册",
+  "category": "manual",
+  "tags": [
+    "手册",
+    "说明书",
+    "chapters:8",
+    "writing-plan"
+  ],
+  "description": "A user or operating manual from first use to troubleshooting, with its writing plan. Written in Chinese.",
+  "descriptionZh": "产品使用手册或岗位操作手册：开始使用、日常操作、维护、故障处理。一步写一个动作，照着就能做。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "aee641a67cab2329681fb6f29f4001107548f6486bc45bf72e04be935bdd9360",
+      "bytes": 531
+    },
+    {
+      "path": "template.mpage",
+      "sha256": "1f75c800cd3ce135196961f528c4456d97bd123d711c6b2454854ff256c93440",
+      "bytes": 23808
+    }
+  ]
+}

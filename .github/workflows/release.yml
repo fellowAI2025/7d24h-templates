@@ -70,6 +70,7 @@ jobs:
         if: steps.pack.outputs.any == 'true'
         run: |
           mkdir -p dist/pdf
+          shopt -s nullglob # a release may hold only SPage and MPage templates
           for zip in dist/typage-*.zip; do
             name=$(basename "$zip" .zip)      # typage-<id>@<version>
             id=${name#typage-}; id=${id%@*}
@@ -104,6 +105,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           tag="${{ steps.catalog.outputs.tag }}"
+          shopt -s nullglob # only Typage templates have previews
           gh release create "$tag" --title "$tag" --notes "System templates released by $GITHUB_SHA." \
             dist/*.zip dist/*.webp catalog/catalog.v1.json catalog/catalog.v1.json.sig
           git config user.name "github-actions[bot]"

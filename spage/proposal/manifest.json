@@ -1,0 +1,37 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "proposal",
+  "version": "2026.12.1",
+  "docFormat": "spage",
+  "minAppVersion": "0.0.991",
+  "name": "Proposal",
+  "nameZh": "方案",
+  "category": "proposal",
+  "tags": [
+    "方案"
+  ],
+  "description": "A problem, the options compared, the one recommended, and what is needed to start. Written in Chinese.",
+  "descriptionZh": "说清一个问题、比较几种做法、推荐一种，并列出开始之前需要点头的事。适合几页纸的内部方案。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "cc583eac8e1af3986e39ece93901aedc0d83097d27cd7167f210d00581d5c236",
+      "bytes": 535
+    },
+    {
+      "path": "template.spage",
+      "sha256": "8f2ce2cf38ffd8485e6c3206e9f96277a761b2106ff27753404d99cb25de0f75",
+      "bytes": 3623
+    }
+  ]
+}

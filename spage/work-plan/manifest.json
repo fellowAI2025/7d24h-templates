@@ -1,0 +1,37 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "work-plan",
+  "version": "2026.12.1",
+  "docFormat": "spage",
+  "minAppVersion": "0.0.991",
+  "name": "Work plan",
+  "nameZh": "工作计划",
+  "category": "plan",
+  "tags": [
+    "计划"
+  ],
+  "description": "Goal, stages, people, risks and how progress is checked. Written in Chinese.",
+  "descriptionZh": "目标、阶段、分工、风险和检查办法放在一页里，适合一个月到一年的工作。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "9f8c338b4c3704ef19b8ba957e7f23da4b5d05c822e1dc1cf1ba67f067e9d12f",
+      "bytes": 537
+    },
+    {
+      "path": "template.spage",
+      "sha256": "726b1dd3e6e36d57bb8b85213243608267b76dddd05a24b403ff259467d9b1c6",
+      "bytes": 3725
+    }
+  ]
+}

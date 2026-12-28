@@ -1,19 +1,20 @@
 # 7d24h-templates
 
 System templates for the 7D24H desktop app: **Typage** (LaTeX papers, theses,
-slides, CVs), and later **SPage** and **MPage** document skeletons. The app
+slides, CVs), and **SPage** and **MPage** documents to start from. The app
 reads the signed catalog, downloads a template zip and creates documents from
 it. Templates are shown only in the desktop app.
 
-7D24H 桌面端的系统模板仓库：Typage（LaTeX 论文、学位论文、幻灯片、简历），以后加入
-SPage / MPage 的文档骨架。桌面端读取签名的目录文件、下载模板 zip 并据此新建文档；模板只在
+7D24H 桌面端的系统模板仓库：Typage（LaTeX 论文、学位论文、幻灯片、简历），以及
+SPage / MPage 的起始文档。桌面端读取签名的目录文件、下载模板 zip 并据此新建文档；模板只在
 桌面端展示。
 
 ## Layout
 
 ```
 typage/<id>/        a Typage template: manifest.json, typage.json, LICENSE, sample and files
-spage/, mpage/      reserved (see their README)
+spage/<id>/         an SPage template: manifest.json, template.spage, LICENSE
+mpage/<id>/         an MPage template: manifest.json, template.mpage, LICENSE
 categories.json     categories per document type, in display order
 schemas/            JSON Schemas for editors (generated from tools/lib/schema.mjs)
 catalog/            catalog.v1.json + .sig, written by the release workflow only

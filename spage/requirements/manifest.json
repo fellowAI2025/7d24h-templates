@@ -1,0 +1,37 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "requirements",
+  "version": "2026.12.1",
+  "docFormat": "spage",
+  "minAppVersion": "0.0.991",
+  "name": "Requirements",
+  "nameZh": "需求说明",
+  "category": "proposal",
+  "tags": [
+    "需求"
+  ],
+  "description": "Who needs what and why, what is in and out, and how each item is accepted. Written in Chinese.",
+  "descriptionZh": "写清谁在什么情况下需要什么、这次做哪些不做哪些、每一条怎样算做好。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "51ac7e125128c55d5b646b1494d34bbfaa06276f28395b862b28a29b7c30e0e4",
+      "bytes": 543
+    },
+    {
+      "path": "template.spage",
+      "sha256": "b1b0637cddfaca07600f2607eecfca0c44fe22228c6ae98e0d940bb2caf6970c",
+      "bytes": 3847
+    }
+  ]
+}

@@ -15,6 +15,7 @@ import {
   REPO_ROOT,
   compareVersions,
   hashTemplateFiles,
+  isLicensePath,
   listTemplateDirs,
   readJson,
   rel,
@@ -171,6 +172,25 @@ function checkTypage(dir, manifest, fileHashes, errors, warnings) {
   else if (typage.verified.systemTex !== false) errors.push('verified.systemTex: must be false');
 }
 
+// The first development build whose template page lists them.
+const DOCUMENT_MIN_APP_VERSION = '0.0.991';
+
+/**
+ * An SPage or MPage template is one packed document, written by
+ * scripts/system-templates in the 7d24h repository, which reads it back with
+ * the app's importer. Its text is reviewed there.
+ */
+function checkDocument(dir, manifest, files, errors) {
+  if (compareVersions(manifest.minAppVersion, DOCUMENT_MIN_APP_VERSION) < 0)
+    errors.push(`minAppVersion ${manifest.minAppVersion}: ${manifest.docFormat} templates need ${DOCUMENT_MIN_APP_VERSION} or newer`);
+  const name = `template.${manifest.docFormat}`;
+  const packed = files.filter(file => !isLicensePath(manifest, file.path));
+  if (packed.length !== 1 || packed[0].path !== name)
+    return void errors.push(`files: exactly ${name} besides the license`);
+  if (readFileSync(path.join(dir, name)).subarray(0, 4).toString('latin1') !== 'PK\x03\x04')
+    errors.push(`${name}: not a packed document`);
+}
+
 function validateTemplate(dir, categories) {
   const errors = [];
   const warnings = [];
@@ -199,7 +219,7 @@ function validateTemplate(dir, categories) {
   if (total > cap) errors.push(`size ${total} bytes exceeds ${cap}`);
 
   if (manifest.docFormat === 'typage') checkTypage(dir, manifest, files, errors, warnings);
-  else errors.push(`${manifest.docFormat} templates are reserved; their schema is not defined yet`);
+  else checkDocument(dir, manifest, files, errors);
   return { errors, warnings };
 }
 

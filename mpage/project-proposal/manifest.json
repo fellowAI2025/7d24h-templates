@@ -1,0 +1,40 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "project-proposal",
+  "version": "2026.12.1",
+  "docFormat": "mpage",
+  "minAppVersion": "0.0.991",
+  "name": "Project proposal",
+  "nameZh": "项目方案",
+  "category": "general",
+  "tags": [
+    "方案",
+    "项目",
+    "chapters:9",
+    "writing-plan"
+  ],
+  "description": "A full proposal for a client or for approval, from the present state to acceptance, with its writing plan. Written in Chinese.",
+  "descriptionZh": "写给客户或上级审批的完整方案，从现状、目标、做法一直写到费用、风险和验收。费用和人员留空，等你填。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "70099b724e2e82ce160865feb22cdf264661c2dd79d02747d17215030f51d03a",
+      "bytes": 551
+    },
+    {
+      "path": "template.mpage",
+      "sha256": "610134df5cd9e6e2f92a1796ceb5dae2fcb5ffcd22481d88e11403f18f9ee0e4",
+      "bytes": 27462
+    }
+  ]
+}

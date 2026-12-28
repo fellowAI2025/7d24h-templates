@@ -1,0 +1,40 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "contract",
+  "version": "2026.12.1",
+  "docFormat": "mpage",
+  "minAppVersion": "0.0.991",
+  "name": "Service contract",
+  "nameZh": "合同",
+  "category": "legal",
+  "tags": [
+    "合同",
+    "服务",
+    "chapters:13",
+    "writing-plan"
+  ],
+  "description": "A general service contract. Standard clauses keep their words; subject, price and dates are left blank. Written in Chinese.",
+  "descriptionZh": "通用的服务合同。标准条款用模板原文，AI 不改；服务内容、价款、时间留空，等你填。签字前请让法务看一遍。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "9c00550f36d4af5021c1fe5cce106ffa744fed04453cf96485f5a402291fee4f",
+      "bytes": 543
+    },
+    {
+      "path": "template.mpage",
+      "sha256": "e8ee727f9a725c76fb49905784bb0c03ef47276c96afb401d51bb1361619612e",
+      "bytes": 29028
+    }
+  ]
+}

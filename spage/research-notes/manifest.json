@@ -1,0 +1,37 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "research-notes",
+  "version": "2026.12.1",
+  "docFormat": "spage",
+  "minAppVersion": "0.0.991",
+  "name": "Research notes",
+  "nameZh": "调研记录",
+  "category": "notes",
+  "tags": [
+    "调研"
+  ],
+  "description": "The question, what was found and where, what it means, and what is still open. Written in Chinese.",
+  "descriptionZh": "带着问题去查，把查到的事实和自己的判断分开写，每条事实都留下出处，方便别人核对。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "7c5beaf068704ff3ee855eaa4fa21ca15f89c32dca6544750c276a50320a22aa",
+      "bytes": 547
+    },
+    {
+      "path": "template.spage",
+      "sha256": "a46cc864ddf2e9f1f82ced0e99211abce84ca245f4b300711ca054f0fd5b581a",
+      "bytes": 3217
+    }
+  ]
+}
