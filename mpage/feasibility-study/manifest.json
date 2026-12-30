@@ -1,0 +1,41 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "feasibility-study",
+  "version": "2026.12.2",
+  "docFormat": "mpage",
+  "minAppVersion": "0.0.991",
+  "name": "Feasibility study",
+  "nameZh": "可行性研究报告",
+  "category": "report",
+  "tags": [
+    "可行性研究",
+    "报告",
+    "chapters:11",
+    "writing-plan",
+    "lang:zh"
+  ],
+  "description": "A study of whether a project is needed, can be done and pays off, with its writing plan. Written in Chinese.",
+  "descriptionZh": "判断一个项目该不该做、能不能做、值不值得做：必要性、方案、投资、效益和风险。金额和测算留空，等你填。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "063e0be10ba9080c3783c179158c0fb3efa617c88b886fda5039b320a4e7a3a7",
+      "bytes": 553
+    },
+    {
+      "path": "template.mpage",
+      "sha256": "d892eeb7d7d40394363b146b5694f797520f7c9e6bb563f2973c3a900259674b",
+      "bytes": 32863
+    }
+  ]
+}

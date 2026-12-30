@@ -1,0 +1,42 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "research-application",
+  "version": "2026.12.2",
+  "docFormat": "mpage",
+  "minAppVersion": "0.0.991",
+  "name": "Research grant application",
+  "nameZh": "科研项目申请书",
+  "category": "paper",
+  "tags": [
+    "科研",
+    "基金",
+    "申请书",
+    "chapters:11",
+    "writing-plan",
+    "lang:zh"
+  ],
+  "description": "Why the research matters, the questions, the plan, the groundwork and the budget, with its writing plan. Written in Chinese.",
+  "descriptionZh": "申请科研经费用：立项依据、研究内容、研究方案、创新点、计划、基础和经费。格式和字数以申报通知为准。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "a28022e1231438e5c222e35e1129f706758dce0aca892c36501a8facfcddf1b1",
+      "bytes": 565
+    },
+    {
+      "path": "template.mpage",
+      "sha256": "0bd25e58ec480fa112ef982eea740b094793bd2ad0ba1d004effba31fb344268",
+      "bytes": 26264
+    }
+  ]
+}

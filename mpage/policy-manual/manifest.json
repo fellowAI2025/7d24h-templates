@@ -1,0 +1,41 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "policy-manual",
+  "version": "2026.12.2",
+  "docFormat": "mpage",
+  "minAppVersion": "0.0.991",
+  "name": "Company policies",
+  "nameZh": "管理制度汇编",
+  "category": "company",
+  "tags": [
+    "制度",
+    "管理",
+    "chapters:9",
+    "writing-plan",
+    "lang:zh"
+  ],
+  "description": "The rules of a company or team in one book, saying who each applies to, what to do and who approves, with its writing plan. Written in Chinese.",
+  "descriptionZh": "把单位的管理制度放进一本：职责、考勤、费用、合同、信息安全、奖惩。具体标准留空，涉及员工权益的先请人审核。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "737d0c62fd516f0ace203605306d797440f7e6950a2c051072c492612eee3e2c",
+      "bytes": 548
+    },
+    {
+      "path": "template.mpage",
+      "sha256": "923f17035a9a93e8ff76c9b04032d9a93c1b51abc2166e47281f8e52af3ab7be",
+      "bytes": 24132
+    }
+  ]
+}

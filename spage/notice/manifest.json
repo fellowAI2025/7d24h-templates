@@ -1,0 +1,39 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "notice",
+  "version": "2026.12.2",
+  "docFormat": "spage",
+  "minAppVersion": "0.0.991",
+  "name": "Notice",
+  "nameZh": "通知",
+  "category": "plan",
+  "tags": [
+    "通知",
+    "公文",
+    "lang:zh"
+  ],
+  "description": "What is happening, who it concerns, what they must do and by when. Written in Chinese.",
+  "descriptionZh": "告诉大家一件事：什么事、和谁有关、要做什么、哪天之前做完。读的人看完第一段就知道和自己有没有关系。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "da91087b063090cc71eb7ca562b7f425e4b2a1573dcaf26e49e7a58394da294b",
+      "bytes": 531
+    },
+    {
+      "path": "template.spage",
+      "sha256": "6a72e12241dc814cdccdf98e1348191d60ee2d3f4999912297bb1ef62ccea97d",
+      "bytes": 2687
+    }
+  ]
+}

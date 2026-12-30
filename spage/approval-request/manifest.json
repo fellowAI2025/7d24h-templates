@@ -1,0 +1,39 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "approval-request",
+  "version": "2026.12.2",
+  "docFormat": "spage",
+  "minAppVersion": "0.0.991",
+  "name": "Request for approval",
+  "nameZh": "请示",
+  "category": "proposal",
+  "tags": [
+    "请示",
+    "公文",
+    "lang:zh"
+  ],
+  "description": "One matter for one decision maker, with the reason, the options and the exact approval asked for. Written in Chinese.",
+  "descriptionZh": "向上级请求批准一件事。只写给一个单位或一位负责人，只说一件事，最后写明请对方批准什么。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "b07a1b4305490391b1c800b89603ceef78fdc56fa437533a891253f1626fb74c",
+      "bytes": 555
+    },
+    {
+      "path": "template.spage",
+      "sha256": "ad31c218287faebd60a55e82ea561fc47afa36d22cbe3cfd25ad03e95843535f",
+      "bytes": 3671
+    }
+  ]
+}

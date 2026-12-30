@@ -1,0 +1,38 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "decision-record",
+  "version": "2026.12.2",
+  "docFormat": "spage",
+  "minAppVersion": "0.0.991",
+  "name": "Decision record",
+  "nameZh": "决策记录",
+  "category": "meeting",
+  "tags": [
+    "决策",
+    "lang:zh"
+  ],
+  "description": "What was decided, by whom and why, the options turned down, and when to look at it again. Written in Chinese.",
+  "descriptionZh": "一个重要决定写一份：定了什么、谁定的、为什么、放弃了哪些做法、什么情况下要重新考虑。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "f626eeb4362a256fab5925922c2b547be91b7e75a7549d7168f51e4124a004c2",
+      "bytes": 549
+    },
+    {
+      "path": "template.spage",
+      "sha256": "f0afc64f73b79a0f84586a813d0a19b785060b8ab0db8339a6600ed74758afe6",
+      "bytes": 3471
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "interview-notes",
+  "version": "2026.12.2",
+  "docFormat": "spage",
+  "minAppVersion": "0.0.991",
+  "name": "Interview notes",
+  "nameZh": "访谈记录",
+  "category": "notes",
+  "tags": [
+    "访谈",
+    "调研",
+    "lang:zh"
+  ],
+  "description": "Who was asked and why, the answers in their own words, and what you make of them, kept apart. Written in Chinese.",
+  "descriptionZh": "记下问了谁、问了什么、对方原话怎么说。原话和自己的理解分开写，方便以后核对。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "4f554df6561ba6adb6f89ff71b81f620fc94f32d1a96931ffd1cd575376e4c02",
+      "bytes": 549
+    },
+    {
+      "path": "template.spage",
+      "sha256": "e057852ebe32b8c01d4fe0459ed88a510e18c85984d9eab87bb9691d6374d49b",
+      "bytes": 3224
+    }
+  ]
+}

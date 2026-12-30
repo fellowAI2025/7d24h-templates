@@ -1,0 +1,41 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "training-course",
+  "version": "2026.12.2",
+  "docFormat": "mpage",
+  "minAppVersion": "0.0.991",
+  "name": "Training course",
+  "nameZh": "培训教材",
+  "category": "book",
+  "tags": [
+    "培训",
+    "教材",
+    "chapters:8",
+    "writing-plan",
+    "lang:zh"
+  ],
+  "description": "A course with goals, three units, exercises, an assessment and answers, with its writing plan. Written in Chinese.",
+  "descriptionZh": "一门课的教材：学什么、分几个单元、怎样练习、怎样考核。每个单元都是先例子、再讲解、再练习。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "c82192e0abf92c061aaea140bacddbe3eac442105cf0c38c3549c04076404855",
+      "bytes": 549
+    },
+    {
+      "path": "template.mpage",
+      "sha256": "efb1043de8e6aeff28e935e2e09e306f4d836a6ff7aa0c392af56958e807b7a5",
+      "bytes": 19829
+    }
+  ]
+}

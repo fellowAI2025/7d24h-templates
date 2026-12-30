@@ -1,0 +1,39 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "competitor-analysis",
+  "version": "2026.12.2",
+  "docFormat": "spage",
+  "minAppVersion": "0.0.991",
+  "name": "Competitor analysis",
+  "nameZh": "竞品分析",
+  "category": "notes",
+  "tags": [
+    "竞品",
+    "调研",
+    "lang:zh"
+  ],
+  "description": "The products compared on the same points, each fact with its source and date, and what it means for you. Written in Chinese.",
+  "descriptionZh": "用同一套标准比较几个产品，每条事实都写出处和查到的日期，最后落到自己该做什么。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "0b08eccb1d8e7380ce4237a14407cd3b698c3eb5af280069b4550b4d0a52ea1f",
+      "bytes": 557
+    },
+    {
+      "path": "template.spage",
+      "sha256": "cb0d89aa8f69b8292e2602a91fd1f157ade8e9ff0cb444809c0118089aad53ae",
+      "bytes": 5500
+    }
+  ]
+}

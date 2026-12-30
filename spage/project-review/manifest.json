@@ -1,0 +1,39 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "project-review",
+  "version": "2026.12.2",
+  "docFormat": "spage",
+  "minAppVersion": "0.0.991",
+  "name": "Project review",
+  "nameZh": "项目复盘",
+  "category": "plan",
+  "tags": [
+    "复盘",
+    "项目",
+    "lang:zh"
+  ],
+  "description": "Goal against result, what worked, what did not and why, and what changes next time. Written in Chinese.",
+  "descriptionZh": "项目结束或到一个阶段以后，对照当初的目标看结果，找出原因，定下以后要改的事。只谈事情，不追究个人。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "366b1553425b02a1d3eba4e91abe92aef624d5a343e9ba385c1f97b3568d89f2",
+      "bytes": 547
+    },
+    {
+      "path": "template.spage",
+      "sha256": "f68b09fc6ca3bd935c3d1d07fcc86821de09096455038067106059e3914ba41f",
+      "bytes": 4513
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "system-design",
+  "version": "2026.12.2",
+  "docFormat": "mpage",
+  "minAppVersion": "0.0.991",
+  "name": "System design",
+  "nameZh": "系统设计说明书",
+  "category": "manual",
+  "tags": [
+    "系统设计",
+    "软件",
+    "chapters:10",
+    "writing-plan",
+    "lang:zh"
+  ],
+  "description": "Scope, architecture, modules, data, interfaces, security, deployment and open questions, with its writing plan. Written in Chinese.",
+  "descriptionZh": "软件或信息系统的设计文档：范围、架构、模块、数据、接口、安全、部署。每个重要选择都写明为什么。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "16755b5acce6d3ffb096fec43388717253dec6e4cae620572425919ced735ff2",
+      "bytes": 545
+    },
+    {
+      "path": "template.mpage",
+      "sha256": "faa63c3bb5792564bf5f0efb7d95794230c0cde238700087b4842e5a2c0a8ff1",
+      "bytes": 26026
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "business-plan",
+  "version": "2026.12.2",
+  "docFormat": "mpage",
+  "minAppVersion": "0.0.991",
+  "name": "Business plan",
+  "nameZh": "商业计划书",
+  "category": "general",
+  "tags": [
+    "商业计划",
+    "融资",
+    "chapters:11",
+    "writing-plan",
+    "lang:zh"
+  ],
+  "description": "Problem, product, market, business model, team, finances and what is asked for, with its writing plan. Written in Chinese.",
+  "descriptionZh": "写给投资人或合作伙伴：解决什么问题、怎么赚钱、谁来做、需要多少钱。财务数字和团队资料留空，等你填。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "921b9e2a846db4fdb2795d0f77c23224c65ecedb5ead89e0ff655e61b637e78f",
+      "bytes": 545
+    },
+    {
+      "path": "template.mpage",
+      "sha256": "c0bc3c1267663540fc0f88e151182a6665cfa399cf7e40ba6642fa3898763374",
+      "bytes": 28391
+    }
+  ]
+}

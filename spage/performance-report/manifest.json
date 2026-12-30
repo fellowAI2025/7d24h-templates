@@ -1,0 +1,39 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "performance-report",
+  "version": "2026.12.2",
+  "docFormat": "spage",
+  "minAppVersion": "0.0.991",
+  "name": "Performance report",
+  "nameZh": "述职报告",
+  "category": "plan",
+  "tags": [
+    "述职",
+    "总结",
+    "lang:zh"
+  ],
+  "description": "What you were responsible for, what you achieved with evidence, what fell short, and the plan for the next period. Written in Chinese.",
+  "descriptionZh": "向上级和同事说明这段时间负责什么、做成了什么、哪些没做好、下一步怎么做。每项成绩都写出依据。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "ac35312b71afe8ff1c8a001191d508f32775da53bc9f3e1e949a693673f6f7ef",
+      "bytes": 555
+    },
+    {
+      "path": "template.spage",
+      "sha256": "c41755313a0d20db4a14a1539d79452c8e298edd1610898f772ac6f77244d83c",
+      "bytes": 3886
+    }
+  ]
+}

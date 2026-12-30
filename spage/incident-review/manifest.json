@@ -1,0 +1,39 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "incident-review",
+  "version": "2026.12.2",
+  "docFormat": "spage",
+  "minAppVersion": "0.0.991",
+  "name": "Incident review",
+  "nameZh": "故障复盘",
+  "category": "meeting",
+  "tags": [
+    "故障",
+    "复盘",
+    "lang:zh"
+  ],
+  "description": "What broke and for whom, the timeline, the cause as far as it is proven, and the fixes that keep it from coming back. Written in Chinese.",
+  "descriptionZh": "故障处理完以后写：影响了谁、按时间发生了什么、原因是什么、怎样不再发生。写事实，不追究个人。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "7d24h",
+    "url": null,
+    "version": null,
+    "retrievedAt": null
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "fd3734a8a9fc35da58f716e799b44f47cf3509a99c0c44005bdb77fbe6db0799",
+      "bytes": 549
+    },
+    {
+      "path": "template.spage",
+      "sha256": "4018845e79c1d1b74f4e7843c04b3f7915e2f406166c8856859c6d28ed88bb3d",
+      "bytes": 4670
+    }
+  ]
+}
