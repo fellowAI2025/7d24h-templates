@@ -1,6 +1,6 @@
 {
   "schema": "7d24h-template-catalog/v1",
-  "generatedAt": "2026-12-05T02:52:29Z",
+  "generatedAt": "2026-12-30T03:20:42Z",
   "categories": {
     "spage": [
       {
@@ -64,8 +64,8 @@
       },
       {
         "id": "company",
-        "label": "Company master",
-        "labelZh": "公司母版"
+        "label": "Company documents",
+        "labelZh": "公司资料"
       },
       {
         "id": "tender",
@@ -105,6 +105,156 @@
     ]
   },
   "templates": [
+    {
+      "docFormat": "spage",
+      "id": "research-notes",
+      "version": "2026.12.1",
+      "name": "Research notes",
+      "nameZh": "调研记录",
+      "category": "notes",
+      "tags": [
+        "调研"
+      ],
+      "description": "The question, what was found and where, what it means, and what is still open. Written in Chinese.",
+      "descriptionZh": "带着问题去查，把查到的事实和自己的判断分开写，每条事实都留下出处，方便别人核对。",
+      "license": "CC0-1.0",
+      "minAppVersion": "0.0.991",
+      "withdrawn": false,
+      "contentSha256": "6c1e629ede8e0c942ffc2884460f5e31006bc7040152cd11cb0a41d4260e1c09",
+      "licenseSha256": "3aa738341d05aa2bf3c22f7bfb243bba90bcfa7b8c0e699cf2bb64d636114360",
+      "releaseTag": "templates-2026.12.30",
+      "files": 3,
+      "bytes": 4438,
+      "sha256": "6b3809d5506a8ed4b5d8cdaf64897a68dfede42cf4f44ba88ff0eb001f1a77e5",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.30/spage-research-notes@2026.12.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.30/spage-research-notes@2026.12.1.zip",
+      "previews": null
+    },
+    {
+      "docFormat": "spage",
+      "id": "meeting-minutes",
+      "version": "2026.12.1",
+      "name": "Meeting minutes",
+      "nameZh": "会议纪要",
+      "category": "meeting",
+      "tags": [
+        "会议"
+      ],
+      "description": "Who met, what was decided, and who does what by when. Written in Chinese.",
+      "descriptionZh": "记下谁参加、定了什么、谁在什么时候做完什么。结论放在最前面，没参加的人先看这一段就够。",
+      "license": "CC0-1.0",
+      "minAppVersion": "0.0.991",
+      "withdrawn": false,
+      "contentSha256": "b11e78d036fba4071c3e67427418249fe2695c25e4f6bc27a2dc86de5528ff56",
+      "licenseSha256": "a34f8f198e494758ecf1b27bcc595a7451b06946a7ab3ce41db684d0416463f8",
+      "releaseTag": "templates-2026.12.30",
+      "files": 3,
+      "bytes": 4042,
+      "sha256": "ea96996662cb5e163c762361228f3f2c70fa21f9d5ef85d7c886156540c0af81",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.30/spage-meeting-minutes@2026.12.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.30/spage-meeting-minutes@2026.12.1.zip",
+      "previews": null
+    },
+    {
+      "docFormat": "spage",
+      "id": "weekly-report",
+      "version": "2026.12.1",
+      "name": "Weekly report",
+      "nameZh": "周报",
+      "category": "plan",
+      "tags": [
+        "周报"
+      ],
+      "description": "This week's results, next week's work, and where help is needed. Written in Chinese.",
+      "descriptionZh": "这周做成了什么、下周做什么、哪里需要帮忙。先写结果，再写过程。",
+      "license": "CC0-1.0",
+      "minAppVersion": "0.0.991",
+      "withdrawn": false,
+      "contentSha256": "511e9181bb971c4001e4b929bea2fae0a46a06f2734ad729e76c36bd8d2df83b",
+      "licenseSha256": "d83bae74169f031189be248b14196a06a344459e84679c64025362161f4452fa",
+      "releaseTag": "templates-2026.12.30",
+      "files": 3,
+      "bytes": 4201,
+      "sha256": "f72d32bf0badfc648cfb71d405ab00bb63850edea06a74b99d3414b5c8122276",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.30/spage-weekly-report@2026.12.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.30/spage-weekly-report@2026.12.1.zip",
+      "previews": null
+    },
+    {
+      "docFormat": "spage",
+      "id": "work-plan",
+      "version": "2026.12.1",
+      "name": "Work plan",
+      "nameZh": "工作计划",
+      "category": "plan",
+      "tags": [
+        "计划"
+      ],
+      "description": "Goal, stages, people, risks and how progress is checked. Written in Chinese.",
+      "descriptionZh": "目标、阶段、分工、风险和检查办法放在一页里，适合一个月到一年的工作。",
+      "license": "CC0-1.0",
+      "minAppVersion": "0.0.991",
+      "withdrawn": false,
+      "contentSha256": "31717e9b2a13c6e79b9dd5a58cc03b95380fff44758ba33df2d8d28e7f3e9590",
+      "licenseSha256": "a1fcdf8ce791d5426ab11291b702af0a6823602496b1d4e2c9844a5d777b367d",
+      "releaseTag": "templates-2026.12.30",
+      "files": 3,
+      "bytes": 4901,
+      "sha256": "d493cf46cae24375c6bcb92b25058bb26b45d3a6cd86a2c8e1c25b10c277a3cc",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.30/spage-work-plan@2026.12.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.30/spage-work-plan@2026.12.1.zip",
+      "previews": null
+    },
+    {
+      "docFormat": "spage",
+      "id": "proposal",
+      "version": "2026.12.1",
+      "name": "Proposal",
+      "nameZh": "方案",
+      "category": "proposal",
+      "tags": [
+        "方案"
+      ],
+      "description": "A problem, the options compared, the one recommended, and what is needed to start. Written in Chinese.",
+      "descriptionZh": "说清一个问题、比较几种做法、推荐一种，并列出开始之前需要点头的事。适合几页纸的内部方案。",
+      "license": "CC0-1.0",
+      "minAppVersion": "0.0.991",
+      "withdrawn": false,
+      "contentSha256": "7e24eec82bda8d9536dfd26948a871acb14ba72425651b9caf3fe29945cb3d4e",
+      "licenseSha256": "7ae7121aba05d4744fb55b29d5212634a36dda29c9ea732d750e25673d6ecf49",
+      "releaseTag": "templates-2026.12.30",
+      "files": 3,
+      "bytes": 4842,
+      "sha256": "59d2dc47d7723d5a0e58d6b6f4160baf97b1a86b475f800af02f10c535e484ff",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.30/spage-proposal@2026.12.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.30/spage-proposal@2026.12.1.zip",
+      "previews": null
+    },
+    {
+      "docFormat": "spage",
+      "id": "requirements",
+      "version": "2026.12.1",
+      "name": "Requirements",
+      "nameZh": "需求说明",
+      "category": "proposal",
+      "tags": [
+        "需求"
+      ],
+      "description": "Who needs what and why, what is in and out, and how each item is accepted. Written in Chinese.",
+      "descriptionZh": "写清谁在什么情况下需要什么、这次做哪些不做哪些、每一条怎样算做好。",
+      "license": "CC0-1.0",
+      "minAppVersion": "0.0.991",
+      "withdrawn": false,
+      "contentSha256": "2a39f7b3910de763e572a2841a6bd46a46cc9749d2c99dec38a05bd7222b23e6",
+      "licenseSha256": "703f201cf7ec7c4109c1de7d50a8df273e8a98ed17891f8b44804794be864f70",
+      "releaseTag": "templates-2026.12.30",
+      "files": 3,
+      "bytes": 4996,
+      "sha256": "2c5630caeacee807776ced5d4a3bcdfe4699fd631295a87bf34776127ecf5bc6",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.30/spage-requirements@2026.12.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.30/spage-requirements@2026.12.1.zip",
+      "previews": null
+    },
     {
       "docFormat": "typage",
       "id": "acl",
@@ -1410,6 +1560,146 @@
         "visualRaw": null,
         "officialFilesUnchanged": null
       }
+    },
+    {
+      "docFormat": "mpage",
+      "id": "project-proposal",
+      "version": "2026.12.1",
+      "name": "Project proposal",
+      "nameZh": "项目方案",
+      "category": "general",
+      "tags": [
+        "方案",
+        "项目",
+        "chapters:9",
+        "writing-plan"
+      ],
+      "description": "A full proposal for a client or for approval, from the present state to acceptance, with its writing plan. Written in Chinese.",
+      "descriptionZh": "写给客户或上级审批的完整方案，从现状、目标、做法一直写到费用、风险和验收。费用和人员留空，等你填。",
+      "license": "CC0-1.0",
+      "minAppVersion": "0.0.991",
+      "withdrawn": false,
+      "contentSha256": "56f1920c43d325fdb06cd83e86da883c440c97b61f7b3f67a61495f00f2b31f7",
+      "licenseSha256": "870f033c3785d9d9837870ebc609b3720bda8c1ebc9eab9307a5ab79fa6b070c",
+      "releaseTag": "templates-2026.12.30",
+      "files": 3,
+      "bytes": 26429,
+      "sha256": "1abff347fc7f5fce15cc168829e491149740e50826d6971c409c7da622516f72",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.30/mpage-project-proposal@2026.12.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.30/mpage-project-proposal@2026.12.1.zip",
+      "previews": null
+    },
+    {
+      "docFormat": "mpage",
+      "id": "bid",
+      "version": "2026.12.1",
+      "name": "Bid",
+      "nameZh": "投标书",
+      "category": "bid",
+      "tags": [
+        "投标",
+        "标书",
+        "chapters:19",
+        "writing-plan"
+      ],
+      "description": "A general bid in three volumes (commercial, qualification, technical) with blank letters and tables and a writing plan. When the tender gives its own forms, theirs are used. Written in Chinese.",
+      "descriptionZh": "通用的投标文件骨架，分商务、资格、技术三卷，带常见函件和表格的空白格式。招标文件自带格式的，以它的格式为准；报价和日期留空，等你填。",
+      "license": "CC0-1.0",
+      "minAppVersion": "0.0.991",
+      "withdrawn": false,
+      "contentSha256": "a4ce8ac1fffebe1c735eefb249204a1901c1665e1112c516b3ba783dae9d409b",
+      "licenseSha256": "5d7c844c8de2eb02918173552487749e2659c005f83cbec4f5b4d0bde9a145b5",
+      "releaseTag": "templates-2026.12.30",
+      "files": 3,
+      "bytes": 39619,
+      "sha256": "7f8e27d9a58b01dfff10bc7555dac7af0c25a96a4f184f956331b9edf6252166",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.30/mpage-bid@2026.12.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.30/mpage-bid@2026.12.1.zip",
+      "previews": null
+    },
+    {
+      "docFormat": "mpage",
+      "id": "contract",
+      "version": "2026.12.1",
+      "name": "Service contract",
+      "nameZh": "合同",
+      "category": "legal",
+      "tags": [
+        "合同",
+        "服务",
+        "chapters:13",
+        "writing-plan"
+      ],
+      "description": "A general service contract. Standard clauses keep their words; subject, price and dates are left blank. Written in Chinese.",
+      "descriptionZh": "通用的服务合同。标准条款用模板原文，AI 不改；服务内容、价款、时间留空，等你填。签字前请让法务看一遍。",
+      "license": "CC0-1.0",
+      "minAppVersion": "0.0.991",
+      "withdrawn": false,
+      "contentSha256": "5d8fee712e8b5ca2e80a515849ac0a55d52f68ebdf1cf234f128dd951c865056",
+      "licenseSha256": "80005cbcb4ff805bf350f85f7d1a2efe5ee853d58f16d35be9ac36817c960ca3",
+      "releaseTag": "templates-2026.12.30",
+      "files": 3,
+      "bytes": 28182,
+      "sha256": "e470700d0451ec714d0250bd4b546c31a972072f3adba434178afbb9c3832f74",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.30/mpage-contract@2026.12.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.30/mpage-contract@2026.12.1.zip",
+      "previews": null
+    },
+    {
+      "docFormat": "mpage",
+      "id": "report",
+      "version": "2026.12.1",
+      "name": "Report",
+      "nameZh": "报告",
+      "category": "report",
+      "tags": [
+        "报告",
+        "分析",
+        "chapters:7",
+        "writing-plan"
+      ],
+      "description": "A research or analysis report with summary, method, findings, conclusions and advice, and its writing plan. Written in Chinese.",
+      "descriptionZh": "研究、分析、评估类的报告：摘要、背景、方法、发现、结论和建议。每个结论都要指得出依据。",
+      "license": "CC0-1.0",
+      "minAppVersion": "0.0.991",
+      "withdrawn": false,
+      "contentSha256": "0f8e1a40cdf8e21fe09872e56c7cb44518c22e1cf7c9963af05d05fc4294974f",
+      "licenseSha256": "93eb6e3819f2840bbf8d5e186b65e349271b7f3002458ed5e100a19a29427cda",
+      "releaseTag": "templates-2026.12.30",
+      "files": 3,
+      "bytes": 17027,
+      "sha256": "b79830503f745b9a94e2e61ea2062c8ac0c19e0f26ada834d208567c268e5d9b",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.30/mpage-report@2026.12.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.30/mpage-report@2026.12.1.zip",
+      "previews": null
+    },
+    {
+      "docFormat": "mpage",
+      "id": "manual",
+      "version": "2026.12.1",
+      "name": "Manual",
+      "nameZh": "手册",
+      "category": "manual",
+      "tags": [
+        "手册",
+        "说明书",
+        "chapters:8",
+        "writing-plan"
+      ],
+      "description": "A user or operating manual from first use to troubleshooting, with its writing plan. Written in Chinese.",
+      "descriptionZh": "产品使用手册或岗位操作手册：开始使用、日常操作、维护、故障处理。一步写一个动作，照着就能做。",
+      "license": "CC0-1.0",
+      "minAppVersion": "0.0.991",
+      "withdrawn": false,
+      "contentSha256": "bef8f21187ed06f2ac021563824d3bb882a1f92b75fddfc95b3a055fcb9793f1",
+      "licenseSha256": "181be64b632d27a3b71c6304a24f2ff2fc4e7538e018132089de41b75137189f",
+      "releaseTag": "templates-2026.12.30",
+      "files": 3,
+      "bytes": 23147,
+      "sha256": "532c16ffb5ab4a311fef46dd38ae172e2b998358e06c606a639803b9308d6a71",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2026.12.30/mpage-manual@2026.12.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2026.12.30/mpage-manual@2026.12.1.zip",
+      "previews": null
     }
   ]
 }
