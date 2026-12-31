@@ -70,6 +70,24 @@ The desktop app reads:
 - zips and previews: the release, or `https://www.7d24h.work/downloads/templates/<release tag>/`
   (static files only, no web pages, no directory listing)
 
+### Layout-data templates
+
+`catalog/typage-formats.v1.json` names several thousand journals, conferences
+and schools whose layout was measured and written as ordinary LaTeX (not
+official files). The templates themselves are not in this repository: one pack
+file per category holds them, and the desktop app reads only the byte range of
+the template the user opens.
+
+```sh
+# 1. packs and names, from the finished packages
+node tools/formats.mjs --segments <dir> --records <records.jsonl> --release-tag templates-YYYY.MM.DD
+node tools/formats.mjs --check --packs dist
+# 2. the packs marked "(upload)", in a release of their own that is not the latest
+gh release create templates-YYYY.MM.DD dist/typage-formats-*.pack --latest=false --title "..." --notes "..."
+# 3. commit catalog/typage-formats.v1.json: release.yml checks that the packs
+#    are there, signs the names and publishes them; mirror.yml copies both
+```
+
 ### Release setup (once)
 
 Repository secrets:

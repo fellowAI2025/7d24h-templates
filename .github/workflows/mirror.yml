@@ -81,11 +81,25 @@ jobs:
           ssh_cmd="ssh -i $HOME/.ssh/mirror -o BatchMode=yes -o StrictHostKeyChecking=yes -o ServerAliveInterval=30"
           # Paths are relative to ~/downloads/templates (the key's only directory).
           rsync -rtp --chmod=D755,F644 -e "$ssh_cmd" "$RUNNER_TEMP/release/" "$MIRROR_SSH_HOST:$TAG/"
+          # The packs of the layout-data templates are in releases of their own;
+          # the ones the mirror lacks go there before the names do.
+          names="$RUNNER_TEMP/release/typage-formats.v1.json"
+          if [ -f "$names" ]; then
+            jq -r '.packs[] | [.releaseTag, .file, .bytes] | @tsv' "$names" > "$RUNNER_TEMP/packs.tsv"
+            while IFS=$'\t' read -r tag file bytes; do
+              have=$(curl -fsSLI --retry 3 "$MIRROR_URL/$tag/$file" 2>/dev/null | tr -d '\r' | awk 'tolower($1) == "content-length:" {n = $2} END {print n}' || true)
+              if [ "$have" = "$bytes" ]; then continue; fi
+              mkdir -p "$RUNNER_TEMP/packs/$tag"
+              gh release download "$tag" --pattern "$file" --dir "$RUNNER_TEMP/packs/$tag" --clobber < /dev/null
+              node tools/formats.mjs --check --packs "$RUNNER_TEMP/packs/$tag" < /dev/null
+              rsync -rtp --chmod=D755,F644 -e "$ssh_cmd" "$RUNNER_TEMP/packs/$tag/" "$MIRROR_SSH_HOST:$tag/" < /dev/null
+            done < "$RUNNER_TEMP/packs.tsv"
+          fi
           latest=$(gh release view --json tagName --jq .tagName)
           if [ "$latest" = "$TAG" ]; then
             # Both files are put in place together at the end of the transfer.
             rsync -tp --chmod=F644 --delay-updates -e "$ssh_cmd" \
-              "$RUNNER_TEMP/release/catalog.v1.json" "$RUNNER_TEMP/release/catalog.v1.json.sig" "$MIRROR_SSH_HOST:./"
+              "$RUNNER_TEMP"/release/*.v1.json "$RUNNER_TEMP"/release/*.v1.json.sig "$MIRROR_SSH_HOST:./"
           else
             echo "$TAG is not the newest release ($latest); the top-level catalog is left as it is"
           fi
@@ -94,6 +108,13 @@ jobs:
         if: steps.creds.outputs.ready == 'true'
         run: |
           cd "$RUNNER_TEMP/release"
+          range() { curl -fsSL --retry 3 -r 0-1023 "$1" | sha256sum | cut -d' ' -f1; }
+          if [ -f "$RUNNER_TEMP/packs.tsv" ]; then
+            while IFS=$'\t' read -r tag file bytes; do
+              [ "$(range "$MIRROR_URL/$tag/$file")" = "$(range "https://github.com/$GITHUB_REPOSITORY/releases/download/$tag/$file")" ] ||
+                { echo "::error::$MIRROR_URL/$tag/$file does not serve the same byte range"; exit 1; }
+            done < "$RUNNER_TEMP/packs.tsv"
+          fi
           for file in *; do
             remote=$(curl -fsSL --retry 3 "$MIRROR_URL/$TAG/$file" | sha256sum | cut -d' ' -f1)
             [ "$remote" = "$(sha256sum "$file" | cut -d' ' -f1)" ] || { echo "::error::$MIRROR_URL/$TAG/$file differs"; exit 1; }

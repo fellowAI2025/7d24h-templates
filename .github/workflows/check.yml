@@ -34,6 +34,8 @@ jobs:
         run: node tools/schemas.mjs --check
       - name: Validate (schema, files, hashes, official files, markers, content)
         run: node tools/validate.mjs
+      - name: The names of the layout-data templates are consistent
+        run: if [ -f catalog/typage-formats.v1.json ]; then node tools/formats.mjs --check; fi
       - name: Released versions are unchanged
         run: node tools/catalog.mjs --check
 
