@@ -1,6 +1,6 @@
 {
   "schema": "7d24h-template-catalog/v1",
-  "generatedAt": "2026-12-30T06:35:27Z",
+  "generatedAt": "2027-01-02T00:52:29Z",
   "categories": {
     "spage": [
       {
@@ -602,6 +602,116 @@
     },
     {
       "docFormat": "typage",
+      "id": "acml",
+      "version": "2027.1.1",
+      "name": "Asian Conference on Machine Learning (ACML)",
+      "nameZh": "亚洲机器学习会议（ACML）论文",
+      "category": "conference",
+      "tags": [
+        "ACML",
+        "PMLR",
+        "machine learning",
+        "conference"
+      ],
+      "description": "Paper for the Asian Conference on Machine Learning with the class of the official ACML 2026 template, unmodified.",
+      "descriptionZh": "亚洲机器学习会议（ACML）论文，使用 ACML 2026 官方模板的类文件，未改动。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "466aa424e2faf7f7ef6382f80e355939f1f255f24e6a67b7bf6d851b3f977314",
+      "licenseSha256": "0c0d94d4e6ce8c674cac7ac8320826268558c48c54773ac88a81423aa60a4b9b",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 7,
+      "bytes": 17405,
+      "sha256": "734c527e749704858a545ad4af53caa94b134f1de940b25a512769b2bc0a1d88",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-acml@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-acml@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-acml@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-acml@2027.1.1.page-1.webp",
+          "typage-acml@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "Asian Conference on Machine Learning (ACML)",
+          "labelZh": "亚洲机器学习会议（ACML）论文"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "paper",
+            "label": "Paper",
+            "labelZh": "论文"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "ceur-ws",
+      "version": "2027.1.1",
+      "name": "CEUR Workshop Proceedings Paper (ceurart)",
+      "nameZh": "CEUR-WS 研讨会论文集论文（ceurart）",
+      "category": "conference",
+      "tags": [
+        "CEUR-WS",
+        "workshop",
+        "computer science",
+        "conference"
+      ],
+      "description": "Paper for the CEUR Workshop Proceedings with the official ceurart class, unmodified.",
+      "descriptionZh": "CEUR-WS 研讨会论文集论文，使用官方 ceurart 类，未改动。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "1d2be4be6e00ff7f2869d1ab46b1b4cb264bf4a6a329d27629ad0c0f05ca7abb",
+      "licenseSha256": "692e407f2f983d9280c3bbe37d92a32cc0d662481139bf8a5d8ae8f82247176b",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 8,
+      "bytes": 72960,
+      "sha256": "ac02061018c4abb05308b666f21e10a6242936aa12b78fc3fa15a2b67ac95283",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-ceur-ws@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-ceur-ws@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-ceur-ws@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-ceur-ws@2027.1.1.page-1.webp",
+          "typage-ceur-ws@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "CEUR-WS",
+          "labelZh": "CEUR-WS"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "one-column",
+            "label": "One column",
+            "labelZh": "单栏"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
       "id": "cvpr",
       "version": "2026.10.2",
       "name": "CVPR 2027 Paper",
@@ -656,6 +766,178 @@
             "id": "arxiv",
             "label": "arXiv (page numbers)",
             "labelZh": "arXiv（带页码）"
+          }
+        ],
+        "pages": 1,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "eccv",
+      "version": "2027.1.1",
+      "name": "European Conference on Computer Vision (ECCV 2026)",
+      "nameZh": "欧洲计算机视觉会议（ECCV 2026）论文",
+      "category": "conference",
+      "tags": [
+        "ECCV",
+        "computer vision",
+        "conference"
+      ],
+      "description": "Paper for ECCV 2026 with the official style files and the Springer LNCS class, unmodified. Variants: anonymous submission, camera-ready.",
+      "descriptionZh": "ECCV 2026 论文，使用官方样式文件和 Springer LNCS 类，未改动。变体：匿名投稿、定稿。",
+      "license": "CC0-1.0 AND MIT AND CC-BY-4.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "0f910bbfbe2bd22ec8e3f25d37ea27ddd64aea369f0b31ccbb8e931adebc3429",
+      "licenseSha256": "617b4bf6405eb2c1eecb75579dc3722c2bcbfc32817f0b416c3fb371f979727c",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 10,
+      "bytes": 27346,
+      "sha256": "ad16be8fe22c869d9f2d385fdf8aa26123382abfa9d500a28da02eb160959433",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-eccv@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-eccv@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-eccv@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-eccv@2027.1.1.page-1.webp",
+          "typage-eccv@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "ECCV 2026",
+          "labelZh": "ECCV 2026"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "review",
+            "label": "Submission (anonymous)",
+            "labelZh": "投稿（匿名）"
+          },
+          {
+            "id": "final",
+            "label": "Camera-ready",
+            "labelZh": "定稿"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "gi-lni",
+      "version": "2027.1.1",
+      "name": "GI Lecture Notes in Informatics Paper (lni)",
+      "nameZh": "德国信息学会 LNI 论文（lni）",
+      "category": "conference",
+      "tags": [
+        "GI",
+        "LNI",
+        "computer science",
+        "conference"
+      ],
+      "description": "Paper for the Lecture Notes in Informatics of the Gesellschaft fuer Informatik with the official lni class, unmodified.",
+      "descriptionZh": "德国信息学会 Lecture Notes in Informatics 论文，使用官方 lni 类，未改动。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "b48ef4751f9c293b9442d2b3787ad6dab2b9b997e3e07a4357d6ef52bd155019",
+      "licenseSha256": "d441536256b65dca1e015ea7a9fae703bd0b1dfa132ebd36c138e94a74f7ae0d",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 6,
+      "bytes": 11944,
+      "sha256": "3d658d9d79563d45449896634badc898367f58e9730b750a5b80f9af14b089cb",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-gi-lni@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-gi-lni@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-gi-lni@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-gi-lni@2027.1.1.page-1.webp",
+          "typage-gi-lni@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "GI Lecture Notes in Informatics",
+          "labelZh": "德国信息学会 LNI"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "german",
+            "label": "German",
+            "labelZh": "德语"
+          },
+          {
+            "id": "english",
+            "label": "English",
+            "labelZh": "英语"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "iccp",
+      "version": "2027.1.1",
+      "name": "International Conference on Computational Photography (ICCP)",
+      "nameZh": "ICCP 计算摄影会议论文",
+      "category": "conference",
+      "tags": [
+        "ICCP",
+        "computational photography",
+        "conference"
+      ],
+      "description": "Paper for the IEEE International Conference on Computational Photography: IEEEtran in the Computer Society form, anonymous with line numbers for the review.",
+      "descriptionZh": "IEEE 计算摄影会议（ICCP）论文：使用 IEEEtran 的 Computer Society 版式，评审时匿名并带行号。",
+      "license": "CC0-1.0",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "e0e8f182695bdbb3617ebef260cd54a8b4fa1ce5fa748b9c8fd7ee076fcfb673",
+      "licenseSha256": "ed4f675af0c17a756b28d29100421c6f24d497bc22c89c34d92a0bc40231a23c",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 5,
+      "bytes": 4212,
+      "sha256": "00e743ad5d0efac6a4e1a01b7e86354e4b7fb6baceba57b89db2798bd77c882a",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-iccp@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-iccp@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-iccp@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-iccp@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "ICCP",
+          "labelZh": "ICCP"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "paper",
+            "label": "Paper",
+            "labelZh": "论文"
           }
         ],
         "pages": 1,
@@ -846,6 +1128,227 @@
     },
     {
       "docFormat": "typage",
+      "id": "ieee-ras-conference",
+      "version": "2027.1.1",
+      "name": "IEEE Robotics and Control Conference (ieeeconf: ICRA, IROS, CDC, ACC)",
+      "nameZh": "IEEE 机器人与控制会议论文（ieeeconf：ICRA、IROS、CDC、ACC）",
+      "category": "conference",
+      "tags": [
+        "ICRA",
+        "IROS",
+        "CDC",
+        "robotics",
+        "control",
+        "conference"
+      ],
+      "description": "Paper for the IEEE conferences run on PaperPlaza (ICRA, IROS, CDC, ACC and others) with the official ieeeconf class, unmodified. Variants: US letter, A4.",
+      "descriptionZh": "在 PaperPlaza 上投稿的 IEEE 会议（ICRA、IROS、CDC、ACC 等）论文，使用官方 ieeeconf 类，未改动。变体：US Letter、A4。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "3433671e054d8daac05d93fe7f7f3065ff2cb6f02ce71843be9b3b304a3dfbcf",
+      "licenseSha256": "d6e1e28fd80dc0ac857ede8152d679163453001cec08954945501587c08d68b2",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 6,
+      "bytes": 58976,
+      "sha256": "dbc5d88d45bbdf631fe1a6bd860be6b974881a95ad15f3f882f2bb4fe833b86c",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-ieee-ras-conference@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-ieee-ras-conference@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-ieee-ras-conference@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-ieee-ras-conference@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "IEEE RAS / CSS conference",
+          "labelZh": "IEEE 机器人与控制会议"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "letter",
+            "label": "US letter",
+            "labelZh": "US Letter"
+          },
+          {
+            "id": "a4",
+            "label": "A4",
+            "labelZh": "A4"
+          }
+        ],
+        "pages": 1,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "iop-conference-series",
+      "version": "2027.1.1",
+      "name": "IOP Conference Series Paper (iopconfser)",
+      "nameZh": "IOP 会议论文集论文（iopconfser）",
+      "category": "conference",
+      "tags": [
+        "IOP",
+        "Journal of Physics Conference Series",
+        "conference"
+      ],
+      "description": "Paper for the proceedings in the IOP Conference Series (Journal of Physics, Earth and Environmental Science, Materials Science and Engineering) with the official iopconfser class, unmodified.",
+      "descriptionZh": "IOP 会议论文集（Journal of Physics、Earth and Environmental Science、Materials Science and Engineering）论文，使用官方 iopconfser 类，未改动。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "25148d2c5645fcffbb97586e12ecd091dba8f04b56467090b673f1350316fb61",
+      "licenseSha256": "56ad729a06316688d8c60e461d8be09be8b2499a55489f92d50cabf859671a89",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 6,
+      "bytes": 5606,
+      "sha256": "dfd360364d2f0454407ac5cd6d7ce03155c5adaeb438d7a4e6fb5f686e2bc644",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-iop-conference-series@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-iop-conference-series@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-iop-conference-series@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-iop-conference-series@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "IOP Conference Series",
+          "labelZh": "IOP 会议论文集"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "paper",
+            "label": "Paper",
+            "labelZh": "论文"
+          }
+        ],
+        "pages": 1,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "jacow",
+      "version": "2027.1.1",
+      "name": "JACoW Accelerator Conference Paper (jacow)",
+      "nameZh": "JACoW 加速器会议论文（jacow）",
+      "category": "conference",
+      "tags": [
+        "JACoW",
+        "IPAC",
+        "accelerator",
+        "conference"
+      ],
+      "description": "Paper for the accelerator conferences of JACoW (IPAC, LINAC, FEL, IBIC and others) with the official jacow class, unmodified.",
+      "descriptionZh": "JACoW 加速器会议（IPAC、LINAC、FEL、IBIC 等）论文，使用官方 jacow 类，未改动。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "302a53e81d8961c9144af60ad2c2359672ad234b270872bdf51c8dee5694f32b",
+      "licenseSha256": "4e45f6d3b89a506357042cd785d81aa194f58e332c693d7aab3654ccdcaf66d0",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 11,
+      "bytes": 23915,
+      "sha256": "a4392214af067f81d7628589e721db2cef5511323fc6e97464dc616155b8a9bb",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-jacow@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-jacow@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-jacow@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-jacow@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "JACoW",
+          "labelZh": "JACoW"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "paper",
+            "label": "Paper",
+            "labelZh": "论文"
+          }
+        ],
+        "pages": 1,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "ndss",
+      "version": "2027.1.1",
+      "name": "NDSS Symposium Paper (IEEEtran)",
+      "nameZh": "NDSS 会议论文（IEEEtran）",
+      "category": "conference",
+      "tags": [
+        "NDSS",
+        "security",
+        "conference"
+      ],
+      "description": "Paper for the Network and Distributed System Security Symposium: IEEEtran as in the official NDSS 2027 example, with the notice of the symposium.",
+      "descriptionZh": "NDSS 网络与分布式系统安全会议论文：按 NDSS 2027 官方示例使用 IEEEtran，带会议标注。",
+      "license": "CC0-1.0",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "740048e5cfac37f83194ee9e1979a35de0fd6579906ec024505571e55ba7a259",
+      "licenseSha256": "759f1ee3d23ce2f983183b0d64eeaadb7195a0518c420357ba7a33cbad5abff7",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 5,
+      "bytes": 4206,
+      "sha256": "901279bb79f46fe8c555277bf24f20fb82eb99a33441948f27b7a064554650b8",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-ndss@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-ndss@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-ndss@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-ndss@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "NDSS",
+          "labelZh": "NDSS"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "paper",
+            "label": "Paper",
+            "labelZh": "论文"
+          }
+        ],
+        "pages": 1,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
       "id": "neurips",
       "version": "2026.12.1",
       "name": "NeurIPS 2026 Paper",
@@ -904,6 +1407,172 @@
           }
         ],
         "pages": 9,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "pmlr",
+      "version": "2027.1.1",
+      "name": "Proceedings of Machine Learning Research (PMLR)",
+      "nameZh": "机器学习研究论文集（PMLR）论文",
+      "category": "conference",
+      "tags": [
+        "PMLR",
+        "JMLR",
+        "machine learning",
+        "conference"
+      ],
+      "description": "Paper for the conferences and workshops that publish in the Proceedings of Machine Learning Research (AISTATS, COLT, UAI, CoRL, MIDL and others), with the official jmlr class, unmodified.",
+      "descriptionZh": "在 PMLR 论文集发表的会议和研讨会（AISTATS、COLT、UAI、CoRL、MIDL 等）论文，使用官方 jmlr 类，未改动。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "22e4bd41bb0e9831da5078d72d6fc0a2c25e2af373d3f6be504029d60f26e4bf",
+      "licenseSha256": "3fcfb85eec56cb9a0699dd58b10a5b3a3c23a6dbcbf3548af11ec8114b11338b",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 7,
+      "bytes": 17483,
+      "sha256": "a735e3156fd2019622a6e84616cf801f29443e0d4619eaedb239d7952a78024a",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-pmlr@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-pmlr@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-pmlr@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-pmlr@2027.1.1.page-1.webp",
+          "typage-pmlr@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "Proceedings of Machine Learning Research (PMLR)",
+          "labelZh": "机器学习研究论文集（PMLR）论文"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "paper",
+            "label": "Paper",
+            "labelZh": "论文"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "rss",
+      "version": "2027.1.1",
+      "name": "Robotics: Science and Systems Paper (RSS)",
+      "nameZh": "RSS 机器人会议论文",
+      "category": "conference",
+      "tags": [
+        "RSS",
+        "robotics",
+        "conference"
+      ],
+      "description": "Paper for Robotics: Science and Systems with the files of the official template, unmodified.",
+      "descriptionZh": "RSS 机器人会议论文，使用官方模板的文件，未改动。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "1d5e60f174c881f3e2adb40050475f8e06c7329ef3aec3709e0162f2378dfc96",
+      "licenseSha256": "0ba917c94338fb66a1bef95dbb42bd42f226a7af034f00b35debe5739220b9e9",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 6,
+      "bytes": 55587,
+      "sha256": "c8dcd41e4a59216992f6fde0a805dbb66769944c982e4a112804f31ad5953a50",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-rss@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-rss@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-rss@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-rss@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "Robotics: Science and Systems",
+          "labelZh": "RSS 机器人会议"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "paper",
+            "label": "Paper",
+            "labelZh": "论文"
+          }
+        ],
+        "pages": 1,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "spie",
+      "version": "2027.1.1",
+      "name": "SPIE Proceedings Paper (spie)",
+      "nameZh": "SPIE 会议论文集论文（spie）",
+      "category": "conference",
+      "tags": [
+        "SPIE",
+        "optics",
+        "conference"
+      ],
+      "description": "Paper for the Proceedings of SPIE with the spie class and BibTeX style, unmodified. Variants: US letter, A4.",
+      "descriptionZh": "SPIE 会议论文集论文，使用 spie 类和 BibTeX 样式，未改动。变体：US Letter、A4。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "a220777b311b32f5816667120ebb9df7cb7ac3d209aaf37ed6ce61b740b9e512",
+      "licenseSha256": "c44ae81912f449992ffcbffb8b5801af2c04621860e56ebb71037ac0c0d1ca84",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 7,
+      "bytes": 13869,
+      "sha256": "95eda0239d057aaf171a02977353024f3abcaeb1df88f286cab77264f64275bc",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-spie@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-spie@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-spie@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-spie@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "SPIE Proceedings",
+          "labelZh": "SPIE 会议论文集"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "letter",
+            "label": "US letter",
+            "labelZh": "US Letter"
+          },
+          {
+            "id": "a4",
+            "label": "A4",
+            "labelZh": "A4"
+          }
+        ],
+        "pages": 1,
         "fields": null,
         "visualRaw": null,
         "officialFilesUnchanged": true
@@ -1030,6 +1699,585 @@
     },
     {
       "docFormat": "typage",
+      "id": "ametsoc-journal",
+      "version": "2027.1.1",
+      "name": "American Meteorological Society Journal Article (ametsocV6.2)",
+      "nameZh": "美国气象学会期刊论文（ametsocV6.2）",
+      "category": "journal",
+      "tags": [
+        "American Meteorological Society",
+        "AMetSoc",
+        "atmospheric science",
+        "journal"
+      ],
+      "description": "Article for the journals of the American Meteorological Society with the official ametsocV6.2 class and BibTeX style, unmodified. Variants: manuscript for submission, two-column layout for your own use.",
+      "descriptionZh": "美国气象学会期刊论文，使用官方 ametsocV6.2 类和 BibTeX 样式，未改动。变体：投稿稿件、双栏版面（自用）。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "8a332533ce6da8af5e65fff2da89cf15fcc2928877e9b269a7a876a23c52e2a0",
+      "licenseSha256": "cbd0f6cd858982e364347000bf02953e5f1f7bfcca131958f531cf1aa75e90aa",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 8,
+      "bytes": 21993,
+      "sha256": "6721452b1f96a8521a74915220f19d434544eebd7dfe54349312098ff3361ad8",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-ametsoc-journal@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-ametsoc-journal@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-ametsoc-journal@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-ametsoc-journal@2027.1.1.page-1.webp",
+          "typage-ametsoc-journal@2027.1.1.page-2.webp",
+          "typage-ametsoc-journal@2027.1.1.page-3.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "American Meteorological Society journal",
+          "labelZh": "美国气象学会期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "manuscript",
+            "label": "Manuscript (for submission)",
+            "labelZh": "投稿稿件"
+          },
+          {
+            "id": "two-column",
+            "label": "Two-column layout (own use)",
+            "labelZh": "双栏版面（自用）"
+          }
+        ],
+        "pages": 4,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "ams-article",
+      "version": "2027.1.1",
+      "name": "American Mathematical Society Article (amsart)",
+      "nameZh": "美国数学会（AMS）期刊论文（amsart）",
+      "category": "journal",
+      "tags": [
+        "AMS",
+        "American Mathematical Society",
+        "mathematics",
+        "journal"
+      ],
+      "description": "Article for the journals of the American Mathematical Society with the official amsart class and the amsplain BibTeX style. Variants: standard size, 12 pt.",
+      "descriptionZh": "美国数学会期刊论文，使用官方 amsart 类和 amsplain BibTeX 样式。变体：标准字号、12 pt。",
+      "license": "CC0-1.0",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "bc2ec328420c76fd46f337059787c39dc110ef238cd2c23365f31069b7de1a2d",
+      "licenseSha256": "6d4aec030c1eb214bb33458d8c81fee0d93216c688b5a41b09fc86fe90830d7c",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 5,
+      "bytes": 4169,
+      "sha256": "5aa6f951bb1331f71eca99f4ffa77f49b5c841e7478a605a190081d5b7525861",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-ams-article@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-ams-article@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-ams-article@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-ams-article@2027.1.1.page-1.webp",
+          "typage-ams-article@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "AMS journal",
+          "labelZh": "美国数学会期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "article",
+            "label": "Article",
+            "labelZh": "论文"
+          },
+          {
+            "id": "large-print",
+            "label": "12 pt",
+            "labelZh": "12 pt 大字"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "asme-journal",
+      "version": "2027.1.1",
+      "name": "ASME Journal Article (asmejour)",
+      "nameZh": "美国机械工程师学会（ASME）期刊论文（asmejour）",
+      "category": "journal",
+      "tags": [
+        "ASME",
+        "mechanical engineering",
+        "journal"
+      ],
+      "description": "Article in the layout of the ASME journals with the asmejour 1.29 class and BibTeX style, unmodified. Variants: paper, paper with line numbers.",
+      "descriptionZh": "ASME 各期刊版式的论文，使用 asmejour 1.29 类和 BibTeX 样式，未改动。变体：论文、带行号。",
+      "license": "CC0-1.0 AND MIT",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "7e299f560f2f266c1faf51080202bee41def16cfa46d4b87f86a8ad0eb1f2ab8",
+      "licenseSha256": "bfa9f1514d727de8b1b17e511f4f7226e10bf3201a502c8e33f9e7c0209f655b",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 7,
+      "bytes": 36999,
+      "sha256": "4b3311f95bd536ba6ac1e8423315367d1722337ee0b797d9ede0f920c3be2a59",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-asme-journal@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-asme-journal@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-asme-journal@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-asme-journal@2027.1.1.page-1.webp",
+          "typage-asme-journal@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "ASME journal",
+          "labelZh": "ASME 期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "paper",
+            "label": "Paper",
+            "labelZh": "论文"
+          },
+          {
+            "id": "review",
+            "label": "With line numbers",
+            "labelZh": "带行号"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "astrophysics-space-science",
+      "version": "2027.1.1",
+      "name": "Astrophysics and Space Science Article (VTeX)",
+      "nameZh": "Astrophysics and Space Science 期刊论文（VTeX）",
+      "category": "journal",
+      "tags": [
+        "Astrophysics and Space Science",
+        "astronomy",
+        "journal"
+      ],
+      "description": "Article for Astrophysics and Space Science with the official support files by VTeX, unmodified.",
+      "descriptionZh": "Astrophysics and Space Science 期刊论文，使用 VTeX 制作的官方文件，未改动。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "3e6bc744e8c325d18ec2f37b7e82a1e03c4e561a707452e6764eb80e1baae6fa",
+      "licenseSha256": "9704b0643021af823441e222ed84d7d8644e4feffde3d73b72a59a5955b83f64",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 8,
+      "bytes": 42617,
+      "sha256": "e2162b8edcdbc22ee8052b396d776119a13ebc8fa2c1101dd055815241b49601",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-astrophysics-space-science@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-astrophysics-space-science@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-astrophysics-space-science@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-astrophysics-space-science@2027.1.1.page-1.webp",
+          "typage-astrophysics-space-science@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "Astrophysics and Space Science",
+          "labelZh": "Astrophysics and Space Science"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "article",
+            "label": "Article",
+            "labelZh": "论文"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "bayesian-analysis",
+      "version": "2027.1.1",
+      "name": "Bayesian Analysis Article (imsart)",
+      "nameZh": "Bayesian Analysis 期刊论文（imsart）",
+      "category": "journal",
+      "tags": [
+        "ISBA",
+        "Bayesian",
+        "statistics",
+        "journal"
+      ],
+      "description": "Article for Bayesian Analysis, the journal of the International Society for Bayesian Analysis, with the official imsart class by VTeX, unmodified, and author-year references.",
+      "descriptionZh": "国际贝叶斯分析学会期刊 Bayesian Analysis 论文，使用 VTeX 制作的官方 imsart 类，未改动，作者年份引用。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "1572602ad4b76c9a0677387dbfebcf99b4d021e5a273c001af7fef3ecb911326",
+      "licenseSha256": "9da52f80edc30b725879bc4bb109c08d818b3f7e72d59ecc2e7491125c636d54",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 8,
+      "bytes": 47011,
+      "sha256": "2f0324d1ade13d43277ba3389c05aad68d547950d3a5ff635dc053673cac5879",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-bayesian-analysis@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-bayesian-analysis@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-bayesian-analysis@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-bayesian-analysis@2027.1.1.page-1.webp",
+          "typage-bayesian-analysis@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "Bayesian Analysis",
+          "labelZh": "Bayesian Analysis"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "article",
+            "label": "Article",
+            "labelZh": "论文"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "beilstein-nanotechnology",
+      "version": "2027.1.1",
+      "name": "Beilstein Journal of Nanotechnology Article (beilstein)",
+      "nameZh": "Beilstein 纳米技术期刊论文（beilstein）",
+      "category": "journal",
+      "tags": [
+        "Beilstein",
+        "nanotechnology",
+        "journal"
+      ],
+      "description": "Article for the Beilstein Journal of Nanotechnology with the official beilstein class and BibTeX style, unmodified. Variants: full research paper, letter, review.",
+      "descriptionZh": "Beilstein 纳米技术期刊论文，使用官方 beilstein 类和 BibTeX 样式，未改动。变体：研究论文、快报、综述。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "0ff3fae467823ef387cbbc1a8ce4355510c4f3726b239aa85ace54c3fdf5b8ec",
+      "licenseSha256": "3682cf1a731fecd46948463a4be075f13a6c71b9f498bd558038e3f8aca1e48f",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 7,
+      "bytes": 19042,
+      "sha256": "89d7af6beb2a7209f3dfb491fdad81ad2b18475cf79ddf636bd9f228ca216999",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-beilstein-nanotechnology@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-beilstein-nanotechnology@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-beilstein-nanotechnology@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-beilstein-nanotechnology@2027.1.1.page-1.webp",
+          "typage-beilstein-nanotechnology@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "Beilstein Journal of Nanotechnology",
+          "labelZh": "Beilstein 纳米技术期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "fullpaper",
+            "label": "Full Research Paper",
+            "labelZh": "研究论文"
+          },
+          {
+            "id": "letter",
+            "label": "Letter",
+            "labelZh": "快报"
+          },
+          {
+            "id": "review",
+            "label": "Review",
+            "labelZh": "综述"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "cambridge-dce",
+      "version": "2027.1.1",
+      "name": "Cambridge Data-Centric Engineering Article (CUP-JNL-DCE)",
+      "nameZh": "剑桥 Data-Centric Engineering 期刊论文（CUP-JNL-DCE）",
+      "category": "journal",
+      "tags": [
+        "Cambridge University Press",
+        "Data-Centric Engineering",
+        "journal"
+      ],
+      "description": "Article for Data-Centric Engineering (Cambridge University Press) with the official class, unmodified.",
+      "descriptionZh": "剑桥大学出版社 Data-Centric Engineering 期刊论文，使用官方类文件，未改动。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "7356a1f8d17bdac91bf9c678084611c71082f7acfe6ee4940fbc7dbea20f5446",
+      "licenseSha256": "503c39d5060b17e49894ddb9edc1a0af63723ca38ed5502edad94cac982531e5",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 13,
+      "bytes": 976047,
+      "sha256": "c538b76ef8c35804d752d50ae679a4d669f114cda2246b1431ff36885bd33006",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-cambridge-dce@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-cambridge-dce@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-cambridge-dce@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-cambridge-dce@2027.1.1.page-1.webp",
+          "typage-cambridge-dce@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "Data-Centric Engineering",
+          "labelZh": "Data-Centric Engineering"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "article",
+            "label": "Article",
+            "labelZh": "论文"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "canadian-journal-statistics",
+      "version": "2027.1.1",
+      "name": "Canadian Journal of Statistics Article (cjs-rcs-article)",
+      "nameZh": "加拿大统计学期刊论文（cjs-rcs-article）",
+      "category": "journal",
+      "tags": [
+        "CJS",
+        "statistics",
+        "journal"
+      ],
+      "description": "Article for The Canadian Journal of Statistics with the official cjs-rcs-article class and BibTeX styles, unmodified.",
+      "descriptionZh": "加拿大统计学期刊论文，使用官方 cjs-rcs-article 类和 BibTeX 样式，未改动。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "fc7e3e2cc9df6b607818cce5e481153bdd4af26ba85bba4d462d67a4ce6ff01c",
+      "licenseSha256": "f43797ffbb62d9754778904222c2140553c95691c222053515e83677f0512210",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 8,
+      "bytes": 26624,
+      "sha256": "0dc42ffb3946acc5362c12e552003b218454d9e998b71e2a4b372d0af17c08e4",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-canadian-journal-statistics@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-canadian-journal-statistics@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-canadian-journal-statistics@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-canadian-journal-statistics@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "The Canadian Journal of Statistics",
+          "labelZh": "加拿大统计学期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "review",
+            "label": "For review",
+            "labelZh": "审稿版"
+          },
+          {
+            "id": "article",
+            "label": "Article",
+            "labelZh": "论文"
+          }
+        ],
+        "pages": 1,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "computational-complexity",
+      "version": "2027.1.1",
+      "name": "computational complexity Article (cc)",
+      "nameZh": "computational complexity 期刊论文（cc）",
+      "category": "journal",
+      "tags": [
+        "computational complexity",
+        "theory",
+        "journal"
+      ],
+      "description": "Article for the journal computational complexity with the official cc class and BibTeX style, unmodified.",
+      "descriptionZh": "computational complexity 期刊论文，使用官方 cc 类和 BibTeX 样式，未改动。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "e81013a64524ce4bdc6065cd87e476c9bc7b0611e9fce0a3da40a16bb4c30cd2",
+      "licenseSha256": "05866591df9111e759270c4e7b09b7f6dd97b8644248dcf5444a417d10449855",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 16,
+      "bytes": 38590,
+      "sha256": "b0880f610d3c8d2d6c41b328567a802a927a75922fe2ed1eacdb3bdcf7c1493e",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-computational-complexity@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-computational-complexity@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-computational-complexity@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-computational-complexity@2027.1.1.page-1.webp",
+          "typage-computational-complexity@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "computational complexity",
+          "labelZh": "computational complexity"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "article",
+            "label": "Article",
+            "labelZh": "论文"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "ejp-ecp",
+      "version": "2027.1.1",
+      "name": "Electronic Journal of Probability and Electronic Communications in Probability (ejpecp)",
+      "nameZh": "Electronic Journal of Probability（EJP）/ Electronic Communications in Probability（ECP）论文（ejpecp）",
+      "category": "journal",
+      "tags": [
+        "EJP",
+        "ECP",
+        "probability",
+        "journal"
+      ],
+      "description": "Article for the Electronic Journal of Probability and Electronic Communications in Probability with the official ejpecp class, unmodified.",
+      "descriptionZh": "Electronic Journal of Probability 和 Electronic Communications in Probability 论文，使用官方 ejpecp 类，未改动。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "2b72abf4cbc6621a136245fe59562a8e15e40e878bdafedd6527c5ca5f55a36d",
+      "licenseSha256": "42ac2329a2b763ed6236aa1033b5abb2bfbc0d2e39de621ad176151878f01ed0",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 6,
+      "bytes": 11021,
+      "sha256": "0ebe8a11d2cbb4f17d63b161931440a0efbbe01c3547b6949a2a1b8378ee381b",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-ejp-ecp@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-ejp-ecp@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-ejp-ecp@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-ejp-ecp@2027.1.1.page-1.webp",
+          "typage-ejp-ecp@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "EJP / ECP",
+          "labelZh": "EJP / ECP"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "ejp",
+            "label": "Electronic Journal of Probability",
+            "labelZh": "Electronic Journal of Probability"
+          },
+          {
+            "id": "ecp",
+            "label": "Electronic Communications in Probability",
+            "labelZh": "Electronic Communications in Probability"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
       "id": "elsarticle",
       "version": "2026.10.2",
       "name": "Elsevier Journal Article (elsarticle)",
@@ -1105,6 +2353,286 @@
     },
     {
       "docFormat": "typage",
+      "id": "elsevier-cas-dc",
+      "version": "2027.1.1",
+      "name": "Elsevier CAS Journal Article, double-column (cas-dc)",
+      "nameZh": "Elsevier 期刊论文，CAS 双栏版面（cas-dc）",
+      "category": "journal",
+      "tags": [
+        "Elsevier",
+        "CAS",
+        "journal"
+      ],
+      "description": "Article for Elsevier journals in the CAS double-column layout with the official class and BibTeX style, unmodified.",
+      "descriptionZh": "Elsevier 期刊论文，CAS 双栏版面，使用官方类文件和 BibTeX 样式，未改动。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "e35023fd3631e14fac4f5e9694202f4c5c6fe04a5dbd238852e3368a247012f0",
+      "licenseSha256": "d7301ef8005c2b8b0500e922bc9233306bdf3a111936ade81107426f1fde99d2",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 10,
+      "bytes": 44295,
+      "sha256": "61b05750694acbded176d4a803f65ddd577c65852422939cafaed258197e2462",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-elsevier-cas-dc@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-elsevier-cas-dc@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-elsevier-cas-dc@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-elsevier-cas-dc@2027.1.1.page-1.webp",
+          "typage-elsevier-cas-dc@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "Elsevier journal",
+          "labelZh": "Elsevier 期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "article",
+            "label": "Article",
+            "labelZh": "论文"
+          },
+          {
+            "id": "long-title",
+            "label": "Long title page",
+            "labelZh": "长标题页"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "elsevier-cas-sc",
+      "version": "2027.1.1",
+      "name": "Elsevier CAS Journal Article, single-column (cas-sc)",
+      "nameZh": "Elsevier 期刊论文，CAS 单栏版面（cas-sc）",
+      "category": "journal",
+      "tags": [
+        "Elsevier",
+        "CAS",
+        "journal"
+      ],
+      "description": "Article for Elsevier journals in the CAS single-column layout with the official class and BibTeX style, unmodified.",
+      "descriptionZh": "Elsevier 期刊论文，CAS 单栏版面，使用官方类文件和 BibTeX 样式，未改动。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "7a250a5847f2c6c1b71ff5b93d5826d8019f7c7b08e1cd3d87bf45335e6c564a",
+      "licenseSha256": "bb870d31d72c9507ec927a18e5f57f1b20ebdad782ee25ef54f0e15c7ee3e734",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 10,
+      "bytes": 44304,
+      "sha256": "c063b1a3ac0a7d37e9eafde1bb464261b61927a614ed4a027614ca2d1fabef87",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-elsevier-cas-sc@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-elsevier-cas-sc@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-elsevier-cas-sc@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-elsevier-cas-sc@2027.1.1.page-1.webp",
+          "typage-elsevier-cas-sc@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "Elsevier journal",
+          "labelZh": "Elsevier 期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "article",
+            "label": "Article",
+            "labelZh": "论文"
+          },
+          {
+            "id": "long-title",
+            "label": "Long title page",
+            "labelZh": "长标题页"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "frontiers-harvard",
+      "version": "2027.1.1",
+      "name": "Frontiers Journal Article (author-year references)",
+      "nameZh": "Frontiers 期刊论文（作者-年份引用）",
+      "category": "journal",
+      "tags": [
+        "Frontiers",
+        "journal",
+        "open access"
+      ],
+      "description": "Manuscript for Frontiers journals with author-year (Harvard) references, with the official Frontiers class and BibTeX style, unmodified.",
+      "descriptionZh": "采用作者-年份（Harvard）引用的 Frontiers 期刊稿件，使用官方 Frontiers 类和 BibTeX 样式，未改动。",
+      "license": "CC0-1.0 AND CC-BY-4.0",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "5cc3c2f66375b8bee9f8e4e76b5ce15296d30a4bf94611b378985775b591fcd8",
+      "licenseSha256": "b9ce514ebcfaa3091da20285c5110d12cb3dbf0494b31f00a9a02f8f0519ebbf",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 10,
+      "bytes": 67752,
+      "sha256": "f2a978221d32d562badaae5effb36eb89de91b456f5a5bec76777325bd1291e1",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-frontiers-harvard@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-frontiers-harvard@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-frontiers-harvard@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-frontiers-harvard@2027.1.1.page-1.webp",
+          "typage-frontiers-harvard@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "Frontiers journal",
+          "labelZh": "Frontiers 期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "manuscript",
+            "label": "Manuscript",
+            "labelZh": "稿件"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "frontiers-physics-math",
+      "version": "2027.1.1",
+      "name": "Frontiers Journal Article (Physics; Applied Mathematics and Statistics)",
+      "nameZh": "Frontiers 期刊论文（物理；应用数学与统计）",
+      "category": "journal",
+      "tags": [
+        "Frontiers",
+        "journal",
+        "open access"
+      ],
+      "description": "Manuscript for Frontiers in Physics and Frontiers in Applied Mathematics and Statistics, with the official Frontiers class and BibTeX style, unmodified.",
+      "descriptionZh": "Frontiers in Physics 和 Frontiers in Applied Mathematics and Statistics 稿件，使用官方 Frontiers 类和 BibTeX 样式，未改动。",
+      "license": "CC0-1.0 AND CC-BY-4.0",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "a0914e922a794d1902b6cda70c330bea31b044153ed38dad34fe7bed7df606fc",
+      "licenseSha256": "e3e832ebd88c4698a0d5269f46281f2a6c680b8626c5d8edf36a9b3ab9c6f9be",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 10,
+      "bytes": 68971,
+      "sha256": "0e8f2b3cbb44540e44a67dbb8e7f7101bdf87b2c05f08cfe6f5f047433806160",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-frontiers-physics-math@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-frontiers-physics-math@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-frontiers-physics-math@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-frontiers-physics-math@2027.1.1.page-1.webp",
+          "typage-frontiers-physics-math@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "Frontiers journal",
+          "labelZh": "Frontiers 期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "manuscript",
+            "label": "Manuscript",
+            "labelZh": "稿件"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "frontiers-vancouver",
+      "version": "2027.1.1",
+      "name": "Frontiers Journal Article (numbered references)",
+      "nameZh": "Frontiers 期刊论文（数字引用）",
+      "category": "journal",
+      "tags": [
+        "Frontiers",
+        "journal",
+        "open access"
+      ],
+      "description": "Manuscript for Frontiers journals with numbered (Vancouver) references, with the official Frontiers class and BibTeX style, unmodified.",
+      "descriptionZh": "采用数字（Vancouver）引用的 Frontiers 期刊稿件，使用官方 Frontiers 类和 BibTeX 样式，未改动。",
+      "license": "CC0-1.0 AND CC-BY-4.0",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "1d3e51719a26599c19489d4d28b1e46542bc51a541ca439657f7a5141b0450de",
+      "licenseSha256": "b87f7a582c4222196430fd87b1a48e2adb31b890003a17d1e99ee653ec884d91",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 10,
+      "bytes": 68877,
+      "sha256": "fa01a64c6869ed846863b5721e586e4ecc4023193eeaf88ba160aa185113bfaf",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-frontiers-vancouver@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-frontiers-vancouver@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-frontiers-vancouver@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-frontiers-vancouver@2027.1.1.page-1.webp",
+          "typage-frontiers-vancouver@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "Frontiers journal",
+          "labelZh": "Frontiers 期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "manuscript",
+            "label": "Manuscript",
+            "labelZh": "稿件"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
       "id": "ieee-journal",
       "version": "2026.10.2",
       "name": "IEEE Journal Article (IEEEtran)",
@@ -1153,6 +2681,688 @@
             "id": "draft",
             "label": "Draft, one column",
             "labelZh": "草稿 · 单栏"
+          }
+        ],
+        "pages": 1,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "ims-electronic-journal",
+      "version": "2027.1.1",
+      "name": "Electronic Journal of Statistics, Probability Surveys and Statistics Surveys (imsart)",
+      "nameZh": "Electronic Journal of Statistics 等电子期刊论文（imsart）",
+      "category": "journal",
+      "tags": [
+        "IMS",
+        "EJS",
+        "statistics",
+        "journal"
+      ],
+      "description": "Article for the Electronic Journal of Statistics, Probability Surveys and Statistics Surveys with the official imsart class by VTeX, unmodified, and numbered references.",
+      "descriptionZh": "Electronic Journal of Statistics、Probability Surveys、Statistics Surveys 论文，使用 VTeX 制作的官方 imsart 类，未改动，数字引用。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "64583b963bedf915967924dae73c7aaf14546f7743dee89739cc48fd8d30fe03",
+      "licenseSha256": "62c4bd733d3ed95c618c1c3abb4c4fde73aad6ca26a2cd384def5b716f9435ad",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 8,
+      "bytes": 48240,
+      "sha256": "a03873cede868c1f4b29b299cd1ee930b6fa54767dfafe5b5cb1962f3e83ef81",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-ims-electronic-journal@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-ims-electronic-journal@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-ims-electronic-journal@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-ims-electronic-journal@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "IMS co-sponsored journal",
+          "labelZh": "IMS 合办期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "ejs",
+            "label": "Electronic Journal of Statistics",
+            "labelZh": "Electronic Journal of Statistics"
+          },
+          {
+            "id": "ps",
+            "label": "Probability Surveys",
+            "labelZh": "Probability Surveys"
+          },
+          {
+            "id": "ss",
+            "label": "Statistics Surveys",
+            "labelZh": "Statistics Surveys"
+          }
+        ],
+        "pages": 1,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "ims-journal",
+      "version": "2027.1.1",
+      "name": "IMS Journal Article, Numbered References (imsart)",
+      "nameZh": "国际数理统计学会（IMS）期刊论文，数字引用（imsart）",
+      "category": "journal",
+      "tags": [
+        "IMS",
+        "statistics",
+        "probability",
+        "journal"
+      ],
+      "description": "Article for the Annals of Statistics, the Annals of Probability, the Annals of Applied Probability, Statistical Science and the Annales de l'Institut Henri Poincaré B with the official imsart class by VTeX, unmodified, and numbered references.",
+      "descriptionZh": "Annals of Statistics、Annals of Probability、Annals of Applied Probability、Statistical Science、Annales de l'Institut Henri Poincaré B 论文，使用 VTeX 制作的官方 imsart 类，未改动，数字引用。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "ffe94c62807f111348b379cbd16b652c1543e67b55074ecc85d7083292aef0dd",
+      "licenseSha256": "32af5fb9e6c16b139c34bb5bba5c9487cf7a81f94778d1e0eeae724ee6b76d3c",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 8,
+      "bytes": 49461,
+      "sha256": "0fea8c915e3ab5b06c1040266ab4539ffc949c00b90eef8cf9606cfc36a1575d",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-ims-journal@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-ims-journal@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-ims-journal@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-ims-journal@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "IMS journal",
+          "labelZh": "IMS 期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "aos",
+            "label": "Annals of Statistics",
+            "labelZh": "Annals of Statistics"
+          },
+          {
+            "id": "aop",
+            "label": "Annals of Probability",
+            "labelZh": "Annals of Probability"
+          },
+          {
+            "id": "aap",
+            "label": "Annals of Applied Probability",
+            "labelZh": "Annals of Applied Probability"
+          },
+          {
+            "id": "sts",
+            "label": "Statistical Science",
+            "labelZh": "Statistical Science"
+          },
+          {
+            "id": "aihp",
+            "label": "Annales de l'Institut Henri Poincare B",
+            "labelZh": "Annales de l'Institut Henri Poincaré B"
+          }
+        ],
+        "pages": 1,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "ims-journal-author-year",
+      "version": "2027.1.1",
+      "name": "IMS Journal Article, Author-Year References (imsart)",
+      "nameZh": "国际数理统计学会（IMS）期刊论文，作者年份引用（imsart）",
+      "category": "journal",
+      "tags": [
+        "IMS",
+        "statistics",
+        "probability",
+        "journal"
+      ],
+      "description": "Article for the Annals of Applied Statistics, Bernoulli and the Brazilian Journal of Probability and Statistics with the official imsart class by VTeX, unmodified, and author-year references.",
+      "descriptionZh": "Annals of Applied Statistics、Bernoulli、Brazilian Journal of Probability and Statistics 论文，使用 VTeX 制作的官方 imsart 类，未改动，作者年份引用。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "cd51623f3385060c0b75bccd96fe7d3e9447ee730f7000d95c6bd11df541afda",
+      "licenseSha256": "20632b961e3bb564e450b0c59d7872651e0ad712e3c0687159cde79e21842ac5",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 8,
+      "bytes": 49448,
+      "sha256": "45c8294f4c25c74068156d1322e2a24bbdde54e424ab408957a7014aade1bb43",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-ims-journal-author-year@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-ims-journal-author-year@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-ims-journal-author-year@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-ims-journal-author-year@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "IMS journal",
+          "labelZh": "IMS 期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "aoas",
+            "label": "Annals of Applied Statistics",
+            "labelZh": "Annals of Applied Statistics"
+          },
+          {
+            "id": "bj",
+            "label": "Bernoulli",
+            "labelZh": "Bernoulli"
+          },
+          {
+            "id": "bjps",
+            "label": "Brazilian Journal of Probability and Statistics",
+            "labelZh": "Brazilian Journal of Probability and Statistics"
+          }
+        ],
+        "pages": 1,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "intlpress-journal",
+      "version": "2027.1.1",
+      "name": "International Press Journal Article (ipart)",
+      "nameZh": "International Press 期刊论文（ipart）",
+      "category": "journal",
+      "tags": [
+        "International Press",
+        "mathematics",
+        "journal"
+      ],
+      "description": "Article for the journals of International Press (Cambridge Journal of Mathematics, Annals of Mathematical Sciences and Applications, Communications in Information and Systems, Communications in Number Theory and Physics, Journal of Combinatorics, Mathematics, Computation and Geometry of Data, Cambridge Journal for Junior Scientists) with the official ipart class, unmodified. One variant for each journal.",
+      "descriptionZh": "International Press 期刊（Cambridge Journal of Mathematics, Annals of Mathematical Sciences and Applications, Communications in Information and Systems, Communications in Number Theory and Physics, Journal of Combinatorics, Mathematics, Computation and Geometry of Data, Cambridge Journal for Junior Scientists）论文，使用官方 ipart 类，未改动。每本期刊一个变体。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "ce01710a6c73a124d875f652939242014b4a1e9606b93135e50d82005543b874",
+      "licenseSha256": "b5fb9a7463c4aa8a2c632ed189d5b60cbcbb0026c6eab976423aa6b48463a51c",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 10,
+      "bytes": 43312,
+      "sha256": "a31dba42716a3b2501f04e191a9ae74eedafd94671230da91b6bd0d934149e97",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-intlpress-journal@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-intlpress-journal@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-intlpress-journal@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-intlpress-journal@2027.1.1.page-1.webp",
+          "typage-intlpress-journal@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "International Press journal",
+          "labelZh": "International Press 期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "cjm",
+            "label": "Cambridge Journal of Mathematics",
+            "labelZh": "Cambridge Journal of Mathematics"
+          },
+          {
+            "id": "amsa",
+            "label": "Annals of Mathematical Sciences and Applications",
+            "labelZh": "Annals of Mathematical Sciences and Applications"
+          },
+          {
+            "id": "cis",
+            "label": "Communications in Information and Systems",
+            "labelZh": "Communications in Information and Systems"
+          },
+          {
+            "id": "cntp",
+            "label": "Communications in Number Theory and Physics",
+            "labelZh": "Communications in Number Theory and Physics"
+          },
+          {
+            "id": "joc",
+            "label": "Journal of Combinatorics",
+            "labelZh": "Journal of Combinatorics"
+          },
+          {
+            "id": "mcgd",
+            "label": "Mathematics, Computation and Geometry of Data",
+            "labelZh": "Mathematics, Computation and Geometry of Data"
+          },
+          {
+            "id": "cjjs",
+            "label": "Cambridge Journal for Junior Scientists",
+            "labelZh": "Cambridge Journal for Junior Scientists"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "intlpress-pamq-bpam",
+      "version": "2027.1.1",
+      "name": "Pure and Applied Mathematics Quarterly and Beijing Journal of Pure and Applied Mathematics (ipart)",
+      "nameZh": "Pure and Applied Mathematics Quarterly / 北京纯粹与应用数学期刊论文（ipart）",
+      "category": "journal",
+      "tags": [
+        "International Press",
+        "mathematics",
+        "journal"
+      ],
+      "description": "Article for the journals of International Press (Pure and Applied Mathematics Quarterly, Beijing Journal of Pure and Applied Mathematics) with the official ipart class, unmodified. One variant for each journal.",
+      "descriptionZh": "International Press 期刊（Pure and Applied Mathematics Quarterly, Beijing Journal of Pure and Applied Mathematics）论文，使用官方 ipart 类，未改动。每本期刊一个变体。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "02ef692fb06c1841dc256ad7c72c421886a5d64f5a5bf4a56d24397e65049301",
+      "licenseSha256": "dcf756a27768d4675829ceafb1daa0a2be6bc49152f706fea2549b623e7d19f2",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 9,
+      "bytes": 34691,
+      "sha256": "5dc78e11d9b3ffac47eef81c9a3a060f4c59ca9142ec0dccb95ef8e4c6b4b667",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-intlpress-pamq-bpam@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-intlpress-pamq-bpam@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-intlpress-pamq-bpam@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-intlpress-pamq-bpam@2027.1.1.page-1.webp",
+          "typage-intlpress-pamq-bpam@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "International Press journal",
+          "labelZh": "International Press 期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "pamq",
+            "label": "Pure and Applied Mathematics Quarterly",
+            "labelZh": "Pure and Applied Mathematics Quarterly"
+          },
+          {
+            "id": "bpam",
+            "label": "Beijing Journal of Pure and Applied Mathematics",
+            "labelZh": "Beijing Journal of Pure and Applied Mathematics"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "intlpress-sii-jbr",
+      "version": "2027.1.1",
+      "name": "Statistics and Its Interface and Journal of Blockchain Research (ipart)",
+      "nameZh": "Statistics and Its Interface / Journal of Blockchain Research 期刊论文（ipart）",
+      "category": "journal",
+      "tags": [
+        "International Press",
+        "mathematics",
+        "journal"
+      ],
+      "description": "Article for the journals of International Press (Statistics and Its Interface, Journal of Blockchain Research) with the official ipart class, unmodified. One variant for each journal.",
+      "descriptionZh": "International Press 期刊（Statistics and Its Interface, Journal of Blockchain Research）论文，使用官方 ipart 类，未改动。每本期刊一个变体。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "22773c1b84580454c831a30a435b597083836cb421efb2abf5e5b6803dc55eb0",
+      "licenseSha256": "76f1071b5cd437d3b252221e0cfca90f5b70dec8405ef3167b2a88d1a8d41177",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 10,
+      "bytes": 44289,
+      "sha256": "00e2e6963639a3334c680fac36dac11492529b01165730eddcc66b69acf9f7d3",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-intlpress-sii-jbr@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-intlpress-sii-jbr@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-intlpress-sii-jbr@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-intlpress-sii-jbr@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "International Press journal",
+          "labelZh": "International Press 期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "sii",
+            "label": "Statistics and Its Interface",
+            "labelZh": "Statistics and Its Interface"
+          },
+          {
+            "id": "jbr",
+            "label": "Journal of Blockchain Research",
+            "labelZh": "Journal of Blockchain Research"
+          }
+        ],
+        "pages": 1,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "iop-journal",
+      "version": "2027.1.1",
+      "name": "IOP Publishing Journal Article (iopjournal)",
+      "nameZh": "IOP 出版社期刊论文（iopjournal）",
+      "category": "journal",
+      "tags": [
+        "IOP",
+        "IOP Publishing",
+        "physics",
+        "journal"
+      ],
+      "description": "Article for IOP Publishing journals with the official iopjournal class, unmodified, and numbered references. Variants: article, anonymous for double-anonymous review.",
+      "descriptionZh": "IOP 出版社期刊论文，使用官方 iopjournal 类，未改动，数字引用。变体：论文、匿名（双盲评审）。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "4de862c017a72e8ab06bbe4ea6136a73ef5b69ba73861c71f96e5658cd47741a",
+      "licenseSha256": "94df6d1891b9839a661af74f01b8574e599af33569b472cf7e8916317b0b3e28",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 7,
+      "bytes": 9719,
+      "sha256": "eac6dc4050674dc67ef912dd533948216178afa12446cede12797867f31fe408",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-iop-journal@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-iop-journal@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-iop-journal@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-iop-journal@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "IOP Publishing journal",
+          "labelZh": "IOP 出版社期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "article",
+            "label": "Article",
+            "labelZh": "论文"
+          },
+          {
+            "id": "anonymous",
+            "label": "Anonymous (double-anonymous review)",
+            "labelZh": "匿名（双盲评审）"
+          }
+        ],
+        "pages": 1,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "mnras",
+      "version": "2027.1.1",
+      "name": "Monthly Notices of the Royal Astronomical Society Article (mnras)",
+      "nameZh": "英国皇家天文学会月报（MNRAS）期刊论文（mnras）",
+      "category": "journal",
+      "tags": [
+        "RAS",
+        "MNRAS",
+        "astronomy",
+        "journal"
+      ],
+      "description": "Article for Monthly Notices of the Royal Astronomical Society with the official mnras class and BibTeX style, unmodified.",
+      "descriptionZh": "英国皇家天文学会月报（MNRAS）论文，使用官方 mnras 类和 BibTeX 样式，未改动。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "bf63d10e1a1f756bd0bbfbbcf54ff0471fa18a2039b43da41ec110e1bbcdc9cd",
+      "licenseSha256": "2aa3ad76594fa14f6f799408d17525fcfa648c61d084169347dafae8914ebcc9",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 7,
+      "bytes": 33982,
+      "sha256": "54d852a0f998aaec8ef52fe29eb9260e69f7c31149ce16a1e524712c0b803c4d",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-mnras@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-mnras@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-mnras@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-mnras@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "Monthly Notices of the Royal Astronomical Society",
+          "labelZh": "英国皇家天文学会月报（MNRAS）"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "article",
+            "label": "Article",
+            "labelZh": "论文"
+          },
+          {
+            "id": "letter",
+            "label": "Letter",
+            "labelZh": "快报"
+          },
+          {
+            "id": "referee",
+            "label": "For the referee (double spacing)",
+            "labelZh": "审稿版（双倍行距）"
+          }
+        ],
+        "pages": 1,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "oup-journal",
+      "version": "2027.1.1",
+      "name": "Oxford University Press Journal Article (oup-authoring-template)",
+      "nameZh": "牛津大学出版社期刊论文（oup-authoring-template）",
+      "category": "journal",
+      "tags": [
+        "OUP",
+        "Oxford University Press",
+        "journal"
+      ],
+      "description": "Article for Oxford University Press journals with the official oup-authoring-template 1.5 class and its numeric and author-year BibTeX styles. The class is changed in one place: it no longer runs an outside program to count words. Variants: the contemporary, modern and traditional designs in three page sizes.",
+      "descriptionZh": "牛津大学出版社期刊论文，使用官方 oup-authoring-template 1.5 类及其数字与作者-年份 BibTeX 样式。类文件改了一处：不再运行外部程序统计字数。变体：Contemporary、Modern、Traditional 三种版式，各有三种开本。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "61c89a329acc6e6cbea9610c354fa7f959bbd9475576f9a483c1d11df14ae966",
+      "licenseSha256": "3403655f3920d688d3c7071ef79db4b506527954cfd9b01ded098177d38d3a54",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 8,
+      "bytes": 39996,
+      "sha256": "73ef29ca641828e20f8a4e37b74f1eba480b431f4539396544890f45e3c2d6ab",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-oup-journal@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-oup-journal@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-oup-journal@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-oup-journal@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "Oxford University Press journal",
+          "labelZh": "牛津大学出版社期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "contemporary-large",
+            "label": "Contemporary, large page",
+            "labelZh": "Contemporary · 大开本"
+          },
+          {
+            "id": "contemporary-medium",
+            "label": "Contemporary, medium page",
+            "labelZh": "Contemporary · 中开本"
+          },
+          {
+            "id": "contemporary-small",
+            "label": "Contemporary, small page",
+            "labelZh": "Contemporary · 小开本"
+          },
+          {
+            "id": "modern-large",
+            "label": "Modern, large page",
+            "labelZh": "Modern · 大开本"
+          },
+          {
+            "id": "modern-medium",
+            "label": "Modern, medium page",
+            "labelZh": "Modern · 中开本"
+          },
+          {
+            "id": "modern-small",
+            "label": "Modern, small page",
+            "labelZh": "Modern · 小开本"
+          },
+          {
+            "id": "traditional-large",
+            "label": "Traditional, large page",
+            "labelZh": "Traditional · 大开本"
+          },
+          {
+            "id": "traditional-medium",
+            "label": "Traditional, medium page",
+            "labelZh": "Traditional · 中开本"
+          },
+          {
+            "id": "traditional-small",
+            "label": "Traditional, small page",
+            "labelZh": "Traditional · 小开本"
+          }
+        ],
+        "pages": 1,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "quantum-journal",
+      "version": "2027.1.1",
+      "name": "Quantum Article (quantumarticle)",
+      "nameZh": "Quantum 期刊论文（quantumarticle）",
+      "category": "journal",
+      "tags": [
+        "Quantum",
+        "physics",
+        "journal"
+      ],
+      "description": "Article for Quantum with the official quantumarticle class and BibTeX style, unmodified. Variants: two-column, one-column, other uses.",
+      "descriptionZh": "Quantum 期刊论文，使用官方 quantumarticle 类和 BibTeX 样式，未改动。变体：双栏、单栏、其他用途。",
+      "license": "CC0-1.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "4023ae6a29aee1e844aa04a643436fa637747eb7b38ff4cac294a8705acbe7c0",
+      "licenseSha256": "4ea3491559abbb603bb62cc57e91f311acc3560781eeae324a6fe473c5c348fb",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 7,
+      "bytes": 29347,
+      "sha256": "36b980c084e2a047da77bd50b65cdddc6d9e35c9ccb29683b6794dee4db8a3ba",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-quantum-journal@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-quantum-journal@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-quantum-journal@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-quantum-journal@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "Quantum",
+          "labelZh": "Quantum"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "two-column",
+            "label": "Two-column",
+            "labelZh": "双栏"
+          },
+          {
+            "id": "one-column",
+            "label": "One-column",
+            "labelZh": "单栏"
+          },
+          {
+            "id": "unpublished",
+            "label": "Not for Quantum",
+            "labelZh": "其他用途（不投 Quantum）"
           }
         ],
         "pages": 1,
@@ -1218,6 +3428,135 @@
             "id": "preprint",
             "label": "Preprint (single column)",
             "labelZh": "预印本（单栏）"
+          }
+        ],
+        "pages": 1,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "tandf-interact-nlm",
+      "version": "2027.1.1",
+      "name": "Taylor & Francis Journal Article (Interact, NLM references)",
+      "nameZh": "Taylor & Francis 期刊论文（Interact，NLM 引用）",
+      "category": "journal",
+      "tags": [
+        "Taylor & Francis",
+        "Interact",
+        "NLM",
+        "journal"
+      ],
+      "description": "Article for Taylor & Francis journals that use NLM (numbered) references, with the official Interact 1.05 class and tfnlm BibTeX style, unmodified. Variants: standard format, large format, supplemental data.",
+      "descriptionZh": "Taylor & Francis 采用 NLM（数字）引用的期刊论文，使用官方 Interact 1.05 类和 tfnlm BibTeX 样式，未改动。变体：标准版面、大开本、补充材料。",
+      "license": "CC0-1.0 AND CC-BY-4.0 AND LPPL-1.3c",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "3f245d0872eff6f83e9ffdb617c4c7415a676edcf721565da9dccc6d1c408414",
+      "licenseSha256": "c01354b218a86771cd7876f4fd933ec33a795260380b256d5ea95e7b347842c8",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 7,
+      "bytes": 19391,
+      "sha256": "4eb7def08c339832e213ac347c5db92e0134c99ea9bbd6112defa3137df57932",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-tandf-interact-nlm@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-tandf-interact-nlm@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-tandf-interact-nlm@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-tandf-interact-nlm@2027.1.1.page-1.webp",
+          "typage-tandf-interact-nlm@2027.1.1.page-2.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "Taylor & Francis journal",
+          "labelZh": "Taylor & Francis 期刊"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "article",
+            "label": "Standard format",
+            "labelZh": "标准版面"
+          },
+          {
+            "id": "largeformat",
+            "label": "Large format",
+            "labelZh": "大开本"
+          },
+          {
+            "id": "suppldata",
+            "label": "Supplemental data",
+            "labelZh": "补充材料"
+          }
+        ],
+        "pages": 2,
+        "fields": null,
+        "visualRaw": null,
+        "officialFilesUnchanged": true
+      }
+    },
+    {
+      "docFormat": "typage",
+      "id": "tmlr",
+      "version": "2027.1.1",
+      "name": "Transactions on Machine Learning Research (TMLR)",
+      "nameZh": "机器学习研究汇刊（TMLR）论文",
+      "category": "journal",
+      "tags": [
+        "TMLR",
+        "JMLR",
+        "machine learning",
+        "journal"
+      ],
+      "description": "Article for Transactions on Machine Learning Research with the official style files, unmodified. Variants: anonymous submission, accepted, preprint.",
+      "descriptionZh": "机器学习研究汇刊（TMLR）论文，使用官方样式文件，未改动。变体：匿名投稿、录用、预印本。",
+      "license": "CC0-1.0 AND Apache-2.0",
+      "minAppVersion": "0.1.7",
+      "withdrawn": false,
+      "contentSha256": "5606eaa1ca9d282733c386e40a0f4af85d9fbf51afdfa073a4f7aeeb45281516",
+      "licenseSha256": "511c8c3e2d98c3c52f0409681c51ff012f0e6a1897bf0ee758af3017c2616df0",
+      "releaseTag": "templates-2027.01.02.2",
+      "files": 7,
+      "bytes": 12432,
+      "sha256": "57f402e38ed5b2119f65e5e5a2c51c944a0ae1b7c4dbb4a9f04a849e624c8642",
+      "zip": "https://github.com/fellowAI2025/7d24h-templates/releases/download/templates-2027.01.02.2/typage-tmlr@2027.1.1.zip",
+      "mirrorZip": "https://www.7d24h.work/downloads/templates/templates-2027.01.02.2/typage-tmlr@2027.1.1.zip",
+      "previews": {
+        "thumb": "typage-tmlr@2027.1.1.thumb.webp",
+        "pages": [
+          "typage-tmlr@2027.1.1.page-1.webp"
+        ]
+      },
+      "typage": {
+        "kind": "official",
+        "venue": {
+          "profileId": null,
+          "label": "TMLR",
+          "labelZh": "TMLR"
+        },
+        "engine": "tectonic-only",
+        "switchable": true,
+        "variants": [
+          {
+            "id": "submission",
+            "label": "Submission (anonymous)",
+            "labelZh": "投稿（匿名）"
+          },
+          {
+            "id": "accepted",
+            "label": "Accepted",
+            "labelZh": "录用"
+          },
+          {
+            "id": "preprint",
+            "label": "Preprint",
+            "labelZh": "预印本"
           }
         ],
         "pages": 1,
