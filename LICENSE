@@ -16,10 +16,17 @@ LICENSES/.
   tools/, schemas/, .github/         BSD-2-Clause
                                      (LICENSES/BSD-2-Clause.txt)
 
+  catalog/typage-formats.v1.json     MIT
+  and the packs it names             (LICENSES/MIT-templates-main.txt):
+                                     names and measured layouts come from
+                                     the open template library
+                                     templates-main. Each package has its
+                                     own LICENSE file.
+
   Everything else written by 7D24H   CC0-1.0
   (README.md, AUTHORING.md,          (LICENSES/CC0-1.0.txt)
-  categories.json, catalog/, this
-  file)
+  categories.json, the rest of
+  catalog/, this file)
 
 Templates written by 7D24H (their samples, bibliographies, manifest.json and
 typage.json) are released under CC0-1.0, so papers and documents written
