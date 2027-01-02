@@ -1,0 +1,168 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "International Press journal",
+    "labelZh": "International Press 期刊"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "ipart.cls",
+      "inBundle": false,
+      "sha256": "b7aecd1bc34022c07f6ba053c2149f835efb084711ea03c4f650f106e866e481",
+      "officialUrl": "https://github.com/vtex-soft/texsupport.intlpress-pamq#ipart.cls",
+      "officialVersion": "ipart 2.8 (2025/10/14)"
+    },
+    {
+      "path": "plain.bst",
+      "inBundle": true,
+      "sha256": "19f2cf88686b86aaa8e65d5f0313a92499815761e04b42e84ea2c3dc3685ada9",
+      "officialUrl": "https://mirrors.ctan.org/biblio/bibtex/base/plain.bst",
+      "officialVersion": "0.99b"
+    },
+    {
+      "path": "ipart-layout-pamq.sty",
+      "inBundle": false,
+      "sha256": "9229071dfc350384569aaf05ec8898e6eaeb0e7cd5c7242fa52d4f7699b00400",
+      "officialUrl": "https://github.com/vtex-soft/texsupport.intlpress-pamq#ipart-layout-pamq.sty",
+      "officialVersion": "ipart 2.8 (2025/10/14)"
+    },
+    {
+      "path": "ipart-layout-bpam.sty",
+      "inBundle": false,
+      "sha256": "ebc360be7031a611d9549d535a669fff2d4f77baae248c69d8827da2c62fa8c1",
+      "officialUrl": "https://github.com/vtex-soft/texsupport.intlpress-bpam#ipart-layout-bpam.sty",
+      "officialVersion": "ipart 2.8 (2025/10/14)"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "ipart",
+    "ownedPackages": [
+      "hyperref"
+    ],
+    "ownedCommands": [
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "pamq",
+      "label": "Pure and Applied Mathematics Quarterly",
+      "labelZh": "Pure and Applied Mathematics Quarterly",
+      "classOptions": [
+        "pamq"
+      ]
+    },
+    {
+      "id": "bpam",
+      "label": "Beijing Journal of Pure and Applied Mathematics",
+      "labelZh": "Beijing Journal of Pure and Applied Mathematics",
+      "classOptions": [
+        "bpam"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "plain",
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\runtitle",
+      "to": null
+    },
+    {
+      "command": "\\fnms",
+      "to": null
+    },
+    {
+      "command": "\\snm",
+      "to": null
+    },
+    {
+      "command": "\\ead",
+      "to": null
+    },
+    {
+      "command": "\\printead",
+      "to": null
+    },
+    {
+      "command": "\\address",
+      "to": null
+    },
+    {
+      "command": "\\kwd",
+      "to": null
+    },
+    {
+      "command": "\\startlocaldefs",
+      "to": null
+    },
+    {
+      "command": "\\endlocaldefs",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/vtex-soft/texsupport.intlpress-pamq",
+        "title": "Pure and Applied Mathematics Quarterly and Beijing Journal of Pure and Applied Mathematics (ipart)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Computer Modern",
+    "baseSizePt": 11,
+    "lineSpread": 1,
+    "paper": "letter"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "ipart.cls": "class",
+    "ipart-layout-pamq.sty": "style",
+    "ipart-layout-bpam.sty": "style",
+    "breakurl.sty": "support"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 2,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:20:26Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

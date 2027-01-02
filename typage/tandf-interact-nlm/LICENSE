@@ -1,0 +1,31 @@
+Taylor & Francis Journal Article (Interact, NLM references) (typage/tandf-interact-nlm) - license
+
+This template contains files from two sources.
+
+  main.tex, refs.bib, manifest.json, typage.json, LICENSE
+      Written by 7D24H. CC0-1.0: dedicated to the public domain; documents
+      written from this template need no attribution.
+      https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+  interact.cls
+      The official Taylor & Francis "Interact" class, version 1.05
+      (2017/07/31), from
+      https://files.taylorandfrancis.com/InteractNLMLaTeX.zip. The file states
+      no license of its own; Taylor & Francis publishes this template under
+      Creative Commons Attribution 4.0 (CC-BY-4.0) at
+      https://www.overleaf.com/latex/templates/taylor-and-francis-latex-template-for-authors-interact-layout-plus-nlm-reference-style/bngwgqnxcxrp
+      https://creativecommons.org/licenses/by/4.0/legalcode
+      Redistributed unmodified.
+
+  tfnlm.bst
+      The official Taylor & Francis NLM reference style from the same
+      archive, under the LaTeX Project Public License, as stated in the file.
+      Redistributed unmodified.
+
+Other packages in the publisher's archive (subfig, natbib, rotating and
+others) are not included; the built-in Tectonic bundle has them.
+
+The packages the sample loads come from the built-in Tectonic bundle under
+their own licenses. 7D24H is not affiliated with the publisher. Check the
+instructions for authors of your journal at
+https://www.tandfonline.com for the rules that apply to your submission.

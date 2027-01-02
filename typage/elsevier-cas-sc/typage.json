@@ -1,0 +1,171 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "Elsevier journal",
+    "labelZh": "Elsevier 期刊"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "cas-sc.cls",
+      "inBundle": false,
+      "sha256": "5030545ed09c770afa31004817bf8626ca7f311cf795e6c2825ecae113bb42e9",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/els-cas-templates.zip#els-cas-templates/cas-sc.cls",
+      "officialVersion": "2.4"
+    },
+    {
+      "path": "cas-common.sty",
+      "inBundle": false,
+      "sha256": "e95a01f4b33531d01ade231669fcc1e42f52193dddcb22ead5b63240eb952f8f",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/els-cas-templates.zip#els-cas-templates/cas-common.sty",
+      "officialVersion": "2.4"
+    },
+    {
+      "path": "cas-model2-names.bst",
+      "inBundle": false,
+      "sha256": "6f6204eb7670d762042ab363c2d05cf87196052bfbdf6dbee51a1327a8ce479a",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/els-cas-templates.zip#els-cas-templates/cas-model2-names.bst",
+      "officialVersion": "2.4"
+    },
+    {
+      "path": "thumbnails/cas-email.jpeg",
+      "inBundle": false,
+      "sha256": "51cadbff5919f51f76f6f9238b18c9b5d512ea9234cb6d7fef7b53d9767fa845",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/els-cas-templates.zip#els-cas-templates/thumbnails/cas-email.jpeg",
+      "officialVersion": "2.4"
+    },
+    {
+      "path": "thumbnails/cas-url.jpeg",
+      "inBundle": false,
+      "sha256": "66e3c16ef98e082d61397c9644ccae92c227bae49fd7eba5bcad4a6623fd67d5",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/els-cas-templates.zip#els-cas-templates/thumbnails/cas-url.jpeg",
+      "officialVersion": "2.4"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "cas-sc",
+    "ownedPackages": [
+      "natbib"
+    ],
+    "ownedCommands": [
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "article",
+      "label": "Article",
+      "labelZh": "论文",
+      "classOptions": [
+        "a4paper",
+        "fleqn"
+      ]
+    },
+    {
+      "id": "long-title",
+      "label": "Long title page",
+      "labelZh": "长标题页",
+      "classOptions": [
+        "a4paper",
+        "fleqn",
+        "longmktitle"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "cas-model2-names",
+    "citation": "author-year",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\shorttitle",
+      "to": null
+    },
+    {
+      "command": "\\shortauthors",
+      "to": null
+    },
+    {
+      "command": "\\cormark",
+      "to": null
+    },
+    {
+      "command": "\\ead",
+      "to": null
+    },
+    {
+      "command": "\\affiliation",
+      "to": null
+    },
+    {
+      "command": "\\cortext",
+      "to": null
+    },
+    {
+      "command": "\\credit",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://ctan.org/pkg/els-cas-templates",
+        "title": "Elsevier CAS Journal Article, single-column (cas-sc)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "STIX",
+    "baseSizePt": 10,
+    "lineSpread": 1,
+    "paper": "a4"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "cas-sc.cls": "class",
+    "cas-common.sty": "style",
+    "cas-model2-names.bst": "bst",
+    "thumbnails/cas-email.jpeg": "figure",
+    "thumbnails/cas-url.jpeg": "figure"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 2,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:43:15Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

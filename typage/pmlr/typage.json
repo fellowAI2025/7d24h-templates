@@ -1,0 +1,138 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "Proceedings of Machine Learning Research (PMLR)",
+    "labelZh": "机器学习研究论文集（PMLR）论文"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "jmlr.cls",
+      "inBundle": false,
+      "sha256": "105ba77a8d57d9e991e34d4b9c9da60b6fa0334c80cae6fc21c31e23ae6c1baa",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/jmlr.zip#jmlr/jmlr.dtx",
+      "officialVersion": "1.30 (2022/02/09)"
+    },
+    {
+      "path": "jmlrutils.sty",
+      "inBundle": false,
+      "sha256": "87ad4373179051c77d9257e8196dddb758dd838700985c289e16ec939faaaaba",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/jmlr.zip#jmlr/jmlr.dtx",
+      "officialVersion": "1.30 (2022/02/09)"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "jmlr",
+    "ownedPackages": [],
+    "ownedCommands": [
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "paper",
+      "label": "Paper",
+      "labelZh": "论文",
+      "classOptions": [
+        "pmlr"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "plainnat",
+    "citation": "author-year",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\Name",
+      "to": null
+    },
+    {
+      "command": "\\Email",
+      "to": null
+    },
+    {
+      "command": "\\addr",
+      "to": null
+    },
+    {
+      "command": "\\editor",
+      "to": null
+    },
+    {
+      "command": "\\jmlrvolume",
+      "to": null
+    },
+    {
+      "command": "\\jmlryear",
+      "to": null
+    },
+    {
+      "command": "\\jmlrworkshop",
+      "to": null
+    },
+    {
+      "command": "\\acks",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://ctan.org/pkg/jmlr",
+        "title": "Proceedings of Machine Learning Research (PMLR)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Computer Modern",
+    "baseSizePt": 11,
+    "lineSpread": 1,
+    "paper": "letter"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "jmlr.cls": "class",
+    "jmlrutils.sty": "style"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 2,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:22:56Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

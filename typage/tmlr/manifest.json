@@ -1,0 +1,60 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "tmlr",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Transactions on Machine Learning Research (TMLR)",
+  "nameZh": "机器学习研究汇刊（TMLR）论文",
+  "category": "journal",
+  "tags": [
+    "TMLR",
+    "JMLR",
+    "machine learning",
+    "journal"
+  ],
+  "description": "Article for Transactions on Machine Learning Research with the official style files, unmodified. Variants: anonymous submission, accepted, preprint.",
+  "descriptionZh": "机器学习研究汇刊（TMLR）论文，使用官方样式文件，未改动。变体：匿名投稿、录用、预印本。",
+  "license": {
+    "spdx": "CC0-1.0 AND Apache-2.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://github.com/JmlrOrg/tmlr-style-file",
+    "version": "7bf90ef",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "d3cb8a800a5bda0b3eb05cdc9233bb8eae64aabb2d4c5943b5d69e781ac84281",
+      "bytes": 964
+    },
+    {
+      "path": "main.tex",
+      "sha256": "e9b715eb096a9075accf9993a571afd8145b8e8107035654c9dc904e0457afb9",
+      "bytes": 1917
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "tmlr.bst",
+      "sha256": "306fd454cf40771bee01293eeb98d2c1cd5f4e11ed0cd7296b335f354fc45206",
+      "bytes": 26969
+    },
+    {
+      "path": "tmlr.sty",
+      "sha256": "816214ff5919aa457b6b443bee52b15d9561421417b7f8a50cc84651519f0002",
+      "bytes": 6560
+    },
+    {
+      "path": "typage.json",
+      "sha256": "855e1e69b47e3d9e013ecbf537dacea6f827f2f7da38c06bc0c846cb5b9446aa",
+      "bytes": 3039
+    }
+  ]
+}

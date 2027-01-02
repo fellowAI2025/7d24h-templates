@@ -1,0 +1,55 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "ejp-ecp",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Electronic Journal of Probability and Electronic Communications in Probability (ejpecp)",
+  "nameZh": "Electronic Journal of Probability（EJP）/ Electronic Communications in Probability（ECP）论文（ejpecp）",
+  "category": "journal",
+  "tags": [
+    "EJP",
+    "ECP",
+    "probability",
+    "journal"
+  ],
+  "description": "Article for the Electronic Journal of Probability and Electronic Communications in Probability with the official ejpecp class, unmodified.",
+  "descriptionZh": "Electronic Journal of Probability 和 Electronic Communications in Probability 论文，使用官方 ejpecp 类，未改动。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://github.com/vtex-soft/texsupport.ims-ejpecp",
+    "version": "1.12.3 (2026/03/04)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "7464b8095f94e1909300ff63d2763fdc5b7a7abb7b5bf5cee02e0bedc6a28556",
+      "bytes": 1008
+    },
+    {
+      "path": "ejpecp.cls",
+      "sha256": "e28acfce618b9f5ec291592082ce850f070e3ae1d35c6ccbe352127347165ed4",
+      "bytes": 22439
+    },
+    {
+      "path": "main.tex",
+      "sha256": "8be675bd27798f42ff953a4ffde5d5021a9a9c98daa561a0d010a93a543dc8b0",
+      "bytes": 1846
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "489cabdacd87f85484581ed589f3e4df115138265b9486e660f781b0604c1bae",
+      "bytes": 3258
+    }
+  ]
+}

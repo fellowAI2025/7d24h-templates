@@ -1,0 +1,59 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "asme-journal",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "ASME Journal Article (asmejour)",
+  "nameZh": "美国机械工程师学会（ASME）期刊论文（asmejour）",
+  "category": "journal",
+  "tags": [
+    "ASME",
+    "mechanical engineering",
+    "journal"
+  ],
+  "description": "Article in the layout of the ASME journals with the asmejour 1.29 class and BibTeX style, unmodified. Variants: paper, paper with line numbers.",
+  "descriptionZh": "ASME 各期刊版式的论文，使用 asmejour 1.29 类和 BibTeX 样式，未改动。变体：论文、带行号。",
+  "license": {
+    "spdx": "CC0-1.0 AND MIT",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://ctan.org/pkg/asmejour",
+    "version": "asmejour 1.29 (2026/11/25)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "a01f17a398e00b74c6b2d5b3f4bf008221122b029d247598074fd829dd2dd849",
+      "bytes": 1224
+    },
+    {
+      "path": "asmejour.bst",
+      "sha256": "3bcf8d86bbd818576bd102ab62e96964d2ec3e197f54da15dcc82100b8d8537e",
+      "bytes": 43371
+    },
+    {
+      "path": "asmejour.cls",
+      "sha256": "18fbc88977de36ee3e63ab89d5224ae8e80d21ec1a33573b56365233ce84bebc",
+      "bytes": 77801
+    },
+    {
+      "path": "main.tex",
+      "sha256": "57268763bab95f57174bdfa29972daffb23b86e5b315bd367d92adfe1a6c3999",
+      "bytes": 1771
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "57a3a811dd6e9843d851fc4c4809094881328e8d3df01dc20db2d014947ece2d",
+      "bytes": 2861
+    }
+  ]
+}

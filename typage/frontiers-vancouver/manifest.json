@@ -1,0 +1,74 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "frontiers-vancouver",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Frontiers Journal Article (numbered references)",
+  "nameZh": "Frontiers 期刊论文（数字引用）",
+  "category": "journal",
+  "tags": [
+    "Frontiers",
+    "journal",
+    "open access"
+  ],
+  "description": "Manuscript for Frontiers journals with numbered (Vancouver) references, with the official Frontiers class and BibTeX style, unmodified.",
+  "descriptionZh": "采用数字（Vancouver）引用的 Frontiers 期刊稿件，使用官方 Frontiers 类和 BibTeX 样式，未改动。",
+  "license": {
+    "spdx": "CC0-1.0 AND CC-BY-4.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://www.frontiersin.org/guidelines/author-guidelines",
+    "version": "3.4 (2022/06/14)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "Frontiers-Vancouver.bst",
+      "sha256": "e45a860dfc0e15aff80014a60c55e834fca15eeafd2d14a372118a1b7c9b45fb",
+      "bytes": 34823
+    },
+    {
+      "path": "FrontiersinVancouver.cls",
+      "sha256": "9917a5453680ff1d351716afbd6bc16d140076da9fc94db5a312d80dddbbb3c7",
+      "bytes": 28932
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "7a9488f1a3b20ea37be862f169c2766945e069e820efd0054533fd615e3e1e0d",
+      "bytes": 1272
+    },
+    {
+      "path": "logo1.eps",
+      "sha256": "317053e5132185d4ec4149bab9a437c1af29ef46240d1bab6ddaebc310a402b8",
+      "bytes": 37462
+    },
+    {
+      "path": "logo1.pdf",
+      "sha256": "9e9c680917b89a79a7649b587f382eeb1ecf1e3dcea6505c344e8324c427548d",
+      "bytes": 27591
+    },
+    {
+      "path": "main.tex",
+      "sha256": "bcef2562c920ca40a313d2e4e88257dd3ed01d4123b6c7db58b80896280cf2ba",
+      "bytes": 2459
+    },
+    {
+      "path": "pdflogos.sty",
+      "sha256": "ed9e734f47c736b7b2ae4c9a12bf9b722f6cf59a70178d9bfb21e3701aef9b7a",
+      "bytes": 609
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "902c81ca316855095e05dd66bb84479dfea010bb2f6d869adee09897b09679c7",
+      "bytes": 3515
+    }
+  ]
+}

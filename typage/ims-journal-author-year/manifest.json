@@ -1,0 +1,65 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "ims-journal-author-year",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "IMS Journal Article, Author-Year References (imsart)",
+  "nameZh": "国际数理统计学会（IMS）期刊论文，作者年份引用（imsart）",
+  "category": "journal",
+  "tags": [
+    "IMS",
+    "statistics",
+    "probability",
+    "journal"
+  ],
+  "description": "Article for the Annals of Applied Statistics, Bernoulli and the Brazilian Journal of Probability and Statistics with the official imsart class by VTeX, unmodified, and author-year references.",
+  "descriptionZh": "Annals of Applied Statistics、Bernoulli、Brazilian Journal of Probability and Statistics 论文，使用 VTeX 制作的官方 imsart 类，未改动，作者年份引用。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://github.com/vtex-soft/texsupport.ims-aos",
+    "version": "imsart 2025/03/18",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "78b0ff5743dd71776a37e6a6e97b85ad29c92b375b34fdbae8ed1639412002e9",
+      "bytes": 976
+    },
+    {
+      "path": "imsart.cls",
+      "sha256": "4f5542b4ab5465ec516786244c7c3e13e46da6655808ca87d2aefd2c8b3e3b00",
+      "bytes": 5117
+    },
+    {
+      "path": "imsart.sty",
+      "sha256": "4eb3446ba4a3bc34848a61bf2b51c5dd119fddfde42a4a7b683ea68933fb10ad",
+      "bytes": 173370
+    },
+    {
+      "path": "main.tex",
+      "sha256": "3fcd39965e07f4866dc155d89ffb8dffd7f2d39fc38c3c5aa3ec9f851f325a81",
+      "bytes": 2103
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "spr-ims-nameyear.bst",
+      "sha256": "033b7c11681726a2c91154b9414b8ecc0f6f83f8af61ba682d80a7fa320dd8b5",
+      "bytes": 45255
+    },
+    {
+      "path": "typage.json",
+      "sha256": "16e47dc27c308c7287f22a0f070a02868061f16aa7135e5446fe88bce2e41b9b",
+      "bytes": 3836
+    }
+  ]
+}

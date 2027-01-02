@@ -1,0 +1,101 @@
+% >>> typage-template cambridge-dce@2027.1.1 variant=article
+\documentclass{CUP-JNL-DCE}
+\usepackage{pdflogos}
+\usepackage[T1]{fontenc}
+\usepackage{times}
+\usepackage[type1]{sourcesanspro}
+\usepackage{xcolor}
+\definecolor{shadecolor}{gray}{.90}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[authoryear]{natbib}
+\usepackage{newtxmath}
+\usepackage{hyperref}
+\bibliographystyle{apalike}
+% <<< typage-template
+\usepackage{booktabs}
+
+\articletype{RESEARCH ARTICLE}
+\jname{Data-Centric Engineering}
+\jyear{2027}
+
+\begin{document}
+
+\begin{Frontmatter}
+
+\title[Short Title]{Paper Title}
+
+\author*[1]{First Author}\email{first.author@example.com}
+\author[2]{Second Author}
+\authormark{First Author \textit{et al.}}
+
+\address*[1]{Department, University, City, Country}
+\address[2]{Department, Institute, City, Country}
+
+\keywords{first keyword; second keyword; third keyword}
+
+\abstract{State the problem, the approach and the main result in a single
+paragraph.}
+
+\begin{policy}[Impact Statement]
+Say in about 120 words why the work matters to a wide audience.
+\end{policy}
+
+\end{Frontmatter}
+
+
+\section{Introduction}
+\label{sec:intro}
+Introduce the problem and list the contributions. Cite prior work in
+running text, as in \citet{knuth1984texbook}, or in
+parentheses~\citep{lamport1994latex}.
+
+\section{Method}
+\label{sec:method}
+Describe the method. Number the equations you refer to:
+\begin{equation}
+  \label{eq:objective}
+  \min_{\theta} \; \frac{1}{n} \sum_{i=1}^{n} \ell\bigl(f_\theta(x_i), y_i\bigr) .
+\end{equation}
+
+\section{Experiments}
+\label{sec:experiments}
+Table~\ref{tab:results} reports the results of
+optimizing Equation~\eqref{eq:objective}. Describe the data, the baselines
+and the compute used, and report the variation across runs.
+
+\begin{table}[!htb]
+  \caption{Results on the example benchmark (mean $\pm$ standard deviation over five runs).}
+  \label{tab:results}
+  \centering
+  \begin{tabular}{lcc}
+    \toprule
+    Method   & Accuracy (\%)  & Time (s) \\
+    \midrule
+    Baseline & 81.2 $\pm$ 0.4 & 12.4     \\
+    Ours     & 84.7 $\pm$ 0.3 & 10.9     \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Conclusion}
+Conclude and outline future work.
+
+\begin{Backmatter}
+
+\paragraph{Acknowledgments}
+Acknowledge help here.
+
+\paragraph{Funding Statement}
+Name the funders and grant numbers.
+
+\paragraph{Competing Interests}
+State any competing interest, or that there is none.
+
+\paragraph{Data Availability Statement}
+Say where the data can be found.
+
+\bibliography{refs}
+
+\end{Backmatter}
+
+\end{document}

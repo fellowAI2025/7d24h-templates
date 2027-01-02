@@ -1,0 +1,64 @@
+% >>> typage-template jacow@2027.1.1 variant=paper
+\documentclass[biblatex]{jacow}
+\usepackage{jacowcompat}
+\usepackage[english]{babel}
+\addbibresource{refs.bib}
+% <<< typage-template
+\usepackage{booktabs}
+
+\begin{document}
+
+\title{PAPER TITLE}
+
+\author[1]{F. Author\thanks{first.author@example.com}}
+\author[2]{S. Author}
+\affil[1]{Department, University, City, Country}
+\affil[2]{Department, Institute, City, Country}
+
+\maketitle
+
+\begin{abstract}
+State the problem, the approach and the main result in a single
+paragraph.
+\end{abstract}
+
+
+\section{Introduction}
+\label{sec:intro}
+Introduce the problem and list the contributions. Cite prior work by
+number~\cite{knuth1984texbook,lamport1994latex}.
+
+\section{Method}
+\label{sec:method}
+Describe the method. Number the equations you refer to:
+\begin{equation}
+  \label{eq:objective}
+  \min_{\theta} \; \frac{1}{n} \sum_{i=1}^{n} \ell\bigl(f_\theta(x_i), y_i\bigr) .
+\end{equation}
+
+\section{Experiments}
+\label{sec:experiments}
+Table~\ref{tab:results} reports the results of
+optimizing Equation~\eqref{eq:objective}. Describe the data, the baselines
+and the compute used, and report the variation across runs.
+
+\begin{table}[!htb]
+  \caption{Results on the example benchmark (mean $\pm$ standard deviation over five runs).}
+  \label{tab:results}
+  \centering
+  \begin{tabular}{lcc}
+    \toprule
+    Method   & Accuracy (\%)  & Time (s) \\
+    \midrule
+    Baseline & 81.2 $\pm$ 0.4 & 12.4     \\
+    Ours     & 84.7 $\pm$ 0.3 & 10.9     \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Conclusion}
+Conclude and outline future work.
+
+\printbibliography
+
+\end{document}

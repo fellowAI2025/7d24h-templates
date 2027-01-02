@@ -1,0 +1,158 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "Bayesian Analysis",
+    "labelZh": "Bayesian Analysis"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "imsart.cls",
+      "inBundle": false,
+      "sha256": "4f5542b4ab5465ec516786244c7c3e13e46da6655808ca87d2aefd2c8b3e3b00",
+      "officialUrl": "https://github.com/vtex-soft/texsupport.isba-ba#imsart.cls",
+      "officialVersion": "imsart 2025/03/18"
+    },
+    {
+      "path": "imsart.sty",
+      "inBundle": false,
+      "sha256": "b73c48184cc1b5611ce06a8ea04007c18c7f55ea58eca33302a5dd1b68f1f799",
+      "officialUrl": "https://github.com/vtex-soft/texsupport.isba-ba#imsart.sty",
+      "officialVersion": "imsart 2025/03/18"
+    },
+    {
+      "path": "ba2.bst",
+      "inBundle": false,
+      "sha256": "9ae1330f9724eb151d5e25365f4ecda8fbee154299d4b6d5aa3bdcdac6eb7a2c",
+      "officialUrl": "https://github.com/vtex-soft/texsupport.isba-ba#ba2.bst",
+      "officialVersion": "imsart 2025/03/18"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "imsart",
+    "ownedPackages": [
+      "amsthm",
+      "amsmath",
+      "amsfonts",
+      "amssymb",
+      "natbib",
+      "hyperref"
+    ],
+    "ownedCommands": [
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "article",
+      "label": "Article",
+      "labelZh": "论文",
+      "classOptions": [
+        "ba",
+        "authoryear"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "ba2",
+    "citation": "author-year",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\runtitle",
+      "to": null
+    },
+    {
+      "command": "\\fnms",
+      "to": null
+    },
+    {
+      "command": "\\snm",
+      "to": null
+    },
+    {
+      "command": "\\ead",
+      "to": null
+    },
+    {
+      "command": "\\printead",
+      "to": null
+    },
+    {
+      "command": "\\address",
+      "to": null
+    },
+    {
+      "command": "\\kwd",
+      "to": null
+    },
+    {
+      "command": "\\startlocaldefs",
+      "to": null
+    },
+    {
+      "command": "\\endlocaldefs",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/vtex-soft/texsupport.isba-ba",
+        "title": "Bayesian Analysis Article (imsart)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Computer Modern",
+    "baseSizePt": 10,
+    "lineSpread": 1,
+    "paper": "letter"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "imsart.cls": "class",
+    "imsart.sty": "style",
+    "ba2.bst": "bst"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 2,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:14:23Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

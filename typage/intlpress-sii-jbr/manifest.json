@@ -1,0 +1,74 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "intlpress-sii-jbr",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Statistics and Its Interface and Journal of Blockchain Research (ipart)",
+  "nameZh": "Statistics and Its Interface / Journal of Blockchain Research 期刊论文（ipart）",
+  "category": "journal",
+  "tags": [
+    "International Press",
+    "mathematics",
+    "journal"
+  ],
+  "description": "Article for the journals of International Press (Statistics and Its Interface, Journal of Blockchain Research) with the official ipart class, unmodified. One variant for each journal.",
+  "descriptionZh": "International Press 期刊（Statistics and Its Interface, Journal of Blockchain Research）论文，使用官方 ipart 类，未改动。每本期刊一个变体。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://github.com/vtex-soft/texsupport.intlpress-sii",
+    "version": "ipart 2.8 (2025/10/14)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "3addcc4cac08112998b308a378bf665061b34c8cbbb4dc52cd9425e408bdd02c",
+      "bytes": 1069
+    },
+    {
+      "path": "breakurl.sty",
+      "sha256": "3ef747869108d539efc6538311af3c2e81b62d38e330bf8c868736c393678a00",
+      "bytes": 498
+    },
+    {
+      "path": "imsart-number.bst",
+      "sha256": "50a97c8e30a6111f4862df8719f5d944ff90f788c2b4bdf324dd4f6eb4322edc",
+      "bytes": 39151
+    },
+    {
+      "path": "ipart-layout-jbr.sty",
+      "sha256": "4573963c72fe6bb23138f10cf83fe2029991c169987afc0a105cbe45ee3d7f1c",
+      "bytes": 59685
+    },
+    {
+      "path": "ipart-layout-sii.sty",
+      "sha256": "2113069e1ffd03960c0e4d6302fe915c8055b3fc8513be7b0937be34354d93b1",
+      "bytes": 60373
+    },
+    {
+      "path": "ipart.cls",
+      "sha256": "b7aecd1bc34022c07f6ba053c2149f835efb084711ea03c4f650f106e866e481",
+      "bytes": 8408
+    },
+    {
+      "path": "main.tex",
+      "sha256": "4b71009a9ca904c994532791506e6f12ed6f6147f3ab236920eac3ee3966a0d5",
+      "bytes": 1868
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "04f9974edd6bc7bbefd0bd32b78f34b41bf232811690ca0d934f5974534dad1d",
+      "bytes": 3991
+    }
+  ]
+}

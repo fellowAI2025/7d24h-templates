@@ -1,0 +1,119 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "IEEE RAS / CSS conference",
+    "labelZh": "IEEE 机器人与控制会议"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "ieeeconf.cls",
+      "inBundle": false,
+      "sha256": "4befef671c2a996889d325f5170d3387bf42aac9a37dcaa93724ad49816e4ec2",
+      "officialUrl": "https://ras.papercept.net/conferences/support/files/ieeeconf.zip#ieeeconf.cls",
+      "officialVersion": "1.6b (2016/04/23)"
+    },
+    {
+      "path": "IEEEtran.bst",
+      "inBundle": true,
+      "sha256": "314f0ece704568faf827011bac498650691b2b5ee06320720830e782416d5a5f",
+      "officialUrl": "https://mirrors.ctan.org/macros/latex/contrib/IEEEtran/bibtex/IEEEtran.bst",
+      "officialVersion": "1.14 (2015/08/26)"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "ieeeconf",
+    "ownedPackages": [
+      "fontenc"
+    ],
+    "ownedCommands": [
+      "\\IEEEoverridecommandlockouts",
+      "\\overrideIEEEmargins",
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "letter",
+      "label": "US letter",
+      "labelZh": "US Letter",
+      "classOptions": [
+        "letterpaper",
+        "10pt",
+        "conference"
+      ]
+    },
+    {
+      "id": "a4",
+      "label": "A4",
+      "labelZh": "A4",
+      "classOptions": [
+        "a4paper",
+        "10pt",
+        "conference"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "IEEEtran",
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://ras.papercept.net/conferences/support/tex.php",
+        "title": "IEEE Robotics and Control Conference (ieeeconf: ICRA, IROS, CDC, ACC)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Times",
+    "baseSizePt": 10,
+    "lineSpread": 1,
+    "paper": "letter"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "ieeeconf.cls": "class"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 1,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:19:23Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

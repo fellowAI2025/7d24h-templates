@@ -1,0 +1,20 @@
+IEEE Robotics and Control Conference (ieeeconf: ICRA, IROS, CDC, ACC) (typage/ieee-ras-conference) - license
+
+This template contains files from two sources.
+
+  main.tex, refs.bib, manifest.json, typage.json, LICENSE
+      Written by 7D24H. CC0-1.0: dedicated to the public domain; documents
+      written from this template need no attribution.
+      https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+  ieeeconf.cls
+      The official class of the conferences run on PaperPlaza, version 1.6b
+      (2016/04/23), Copyright Michael Shell and Pradeep Misra, under the LaTeX Project Public License, as
+      stated in the file, from
+      https://ras.papercept.net/conferences/support/tex.php
+      Redistributed unmodified.
+
+The packages the sample loads come from the built-in Tectonic bundle under
+their own licenses. 7D24H is not affiliated with the publisher. Check the
+instructions for authors of your journal at
+https://ras.papercept.net for the rules that apply to your submission.

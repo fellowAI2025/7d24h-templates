@@ -1,0 +1,20 @@
+IOP Conference Series Paper (iopconfser) (typage/iop-conference-series) - license
+
+This template contains files from two sources.
+
+  main.tex, refs.bib, manifest.json, typage.json, LICENSE
+      Written by 7D24H. CC0-1.0: dedicated to the public domain; documents
+      written from this template need no attribution.
+      https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+  iopconfser.cls
+      The official class of the IOP Conference Series (2022/11/30), Copyright
+      2022 IOP Publishing Ltd, under the LaTeX Project Public License 1.3c or
+      later, as stated in the file, from
+      https://publishingsupport.iopscience.iop.org/questions/templates-and-guidelines-for-proceedings-papers/
+      Redistributed unmodified.
+
+The packages the sample loads come from the built-in Tectonic bundle under
+their own licenses. 7D24H is not affiliated with the publisher. Check the
+instructions for authors of your journal at
+https://publishingsupport.iopscience.iop.org for the rules that apply to your submission.

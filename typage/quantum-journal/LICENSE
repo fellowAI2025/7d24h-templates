@@ -1,0 +1,19 @@
+Quantum Article (quantumarticle) (typage/quantum-journal) - license
+
+This template contains files from two sources.
+
+  main.tex, refs.bib, manifest.json, typage.json, LICENSE
+      Written by 7D24H. CC0-1.0: dedicated to the public domain; documents
+      written from this template need no attribution.
+      https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+  quantumarticle.cls, quantum.bst
+      The official class of the journal Quantum, version 6.1, Copyright as stated in the files, under the LaTeX Project Public License 1.3c or
+      later, as stated in the files, from
+      https://ctan.org/pkg/quantumarticle
+      Redistributed unmodified.
+
+The packages the sample loads come from the built-in Tectonic bundle under
+their own licenses. 7D24H is not affiliated with the publisher. Check the
+instructions for authors of your journal at
+https://quantum-journal.org for the rules that apply to your submission.

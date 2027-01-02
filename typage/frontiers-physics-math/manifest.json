@@ -1,0 +1,74 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "frontiers-physics-math",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Frontiers Journal Article (Physics; Applied Mathematics and Statistics)",
+  "nameZh": "Frontiers 期刊论文（物理；应用数学与统计）",
+  "category": "journal",
+  "tags": [
+    "Frontiers",
+    "journal",
+    "open access"
+  ],
+  "description": "Manuscript for Frontiers in Physics and Frontiers in Applied Mathematics and Statistics, with the official Frontiers class and BibTeX style, unmodified.",
+  "descriptionZh": "Frontiers in Physics 和 Frontiers in Applied Mathematics and Statistics 稿件，使用官方 Frontiers 类和 BibTeX 样式，未改动。",
+  "license": {
+    "spdx": "CC0-1.0 AND CC-BY-4.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://www.frontiersin.org/guidelines/author-guidelines",
+    "version": "3.4 (2022/06/14)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "Frontiers-Vancouver.bst",
+      "sha256": "e45a860dfc0e15aff80014a60c55e834fca15eeafd2d14a372118a1b7c9b45fb",
+      "bytes": 34823
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "ece7ea30fdba2662069dd0c90207e3996d248147e20149c52ea08619002d6dad",
+      "bytes": 1299
+    },
+    {
+      "path": "frontiersinFPHY_FAMS.cls",
+      "sha256": "f186531f6d5da3324a71134cd80784b3ab49ff21c1f36a2ecf46c700af04451c",
+      "bytes": 28762
+    },
+    {
+      "path": "logo1.eps",
+      "sha256": "317053e5132185d4ec4149bab9a437c1af29ef46240d1bab6ddaebc310a402b8",
+      "bytes": 37462
+    },
+    {
+      "path": "logo1.pdf",
+      "sha256": "9e9c680917b89a79a7649b587f382eeb1ecf1e3dcea6505c344e8324c427548d",
+      "bytes": 27591
+    },
+    {
+      "path": "main.tex",
+      "sha256": "c7193ce425f04ac6eb3d427b198aab8a4b340830c0f5e16f9f2af3d32f4b93d1",
+      "bytes": 2462
+    },
+    {
+      "path": "pdflogos.sty",
+      "sha256": "ed9e734f47c736b7b2ae4c9a12bf9b722f6cf59a70178d9bfb21e3701aef9b7a",
+      "bytes": 609
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "4195f30741076411684878ab83c2a72c392bf5f22fd4cd5772ac20da79038fcb",
+      "bytes": 3515
+    }
+  ]
+}

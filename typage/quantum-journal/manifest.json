@@ -1,0 +1,59 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "quantum-journal",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Quantum Article (quantumarticle)",
+  "nameZh": "Quantum 期刊论文（quantumarticle）",
+  "category": "journal",
+  "tags": [
+    "Quantum",
+    "physics",
+    "journal"
+  ],
+  "description": "Article for Quantum with the official quantumarticle class and BibTeX style, unmodified. Variants: two-column, one-column, other uses.",
+  "descriptionZh": "Quantum 期刊论文，使用官方 quantumarticle 类和 BibTeX 样式，未改动。变体：双栏、单栏、其他用途。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://ctan.org/pkg/quantumarticle",
+    "version": "6.1",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "141c93e410ee0adc4133eacc1e93ef0f4e39bd4dd87fd7af14342ac7c0599946",
+      "bytes": 931
+    },
+    {
+      "path": "main.tex",
+      "sha256": "8debc3c5cd4657c85c1ce51eced132cee73be1e13eaf2536548ed195bbf674ec",
+      "bytes": 1710
+    },
+    {
+      "path": "quantum.bst",
+      "sha256": "a4639fb11246e5715a51b443a39b6e71842d3256a0ac36cd6c7926317cd3bfe2",
+      "bytes": 45228
+    },
+    {
+      "path": "quantumarticle.cls",
+      "sha256": "3559fdcf5c7d0a3194d80bb5a7b1e9051643ef875f74087b8892a2f691f7b41d",
+      "bytes": 58247
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "5b9ec9abe56294ba6e85010b66e539f8584f31754b16a650a368552dd77736da",
+      "bytes": 701
+    },
+    {
+      "path": "typage.json",
+      "sha256": "f0ff506da12f90cb6c6aadb779ee028bb7566b7710a1c82e30aae2929eae7103",
+      "bytes": 3233
+    }
+  ]
+}

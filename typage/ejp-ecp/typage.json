@@ -1,0 +1,151 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "EJP / ECP",
+    "labelZh": "EJP / ECP"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "ejpecp.cls",
+      "inBundle": false,
+      "sha256": "e28acfce618b9f5ec291592082ce850f070e3ae1d35c6ccbe352127347165ed4",
+      "officialUrl": "https://github.com/vtex-soft/texsupport.ims-ejpecp#ejpecp.cls",
+      "officialVersion": "1.12.3 (2026/03/04)"
+    },
+    {
+      "path": "amsplain.bst",
+      "inBundle": true,
+      "sha256": "7616509a3014c7ae5f9d6c0b18518ba79f7f76bd30f448c777c77b4cce3a2731",
+      "officialUrl": "https://mirrors.ctan.org/systems/texlive/tlnet/archive/amscls.tar.xz#bibtex/bst/amscls/amsplain.bst",
+      "officialVersion": "amscls 2.20.6"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "ejpecp",
+    "ownedPackages": [],
+    "ownedCommands": []
+  },
+  "variants": [
+    {
+      "id": "ejp",
+      "label": "Electronic Journal of Probability",
+      "labelZh": "Electronic Journal of Probability",
+      "classOptions": [
+        "EJP"
+      ]
+    },
+    {
+      "id": "ecp",
+      "label": "Electronic Communications in Probability",
+      "labelZh": "Electronic Communications in Probability",
+      "classOptions": [
+        "ECP"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "amsplain",
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\TITLE",
+      "to": null
+    },
+    {
+      "command": "\\SHORTTITLE",
+      "to": null
+    },
+    {
+      "command": "\\AUTHORS",
+      "to": null
+    },
+    {
+      "command": "\\EMAIL",
+      "to": null
+    },
+    {
+      "command": "\\KEYWORDS",
+      "to": null
+    },
+    {
+      "command": "\\AMSSUBJ",
+      "to": null
+    },
+    {
+      "command": "\\SUBMITTED",
+      "to": null
+    },
+    {
+      "command": "\\ACCEPTED",
+      "to": null
+    },
+    {
+      "command": "\\ABSTRACT",
+      "to": null
+    },
+    {
+      "command": "\\ACKNO",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/vtex-soft/texsupport.ims-ejpecp",
+        "title": "Electronic Journal of Probability and Electronic Communications in Probability (ejpecp)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Computer Modern",
+    "baseSizePt": 10,
+    "lineSpread": 1,
+    "paper": "letter"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "ejpecp.cls": "class"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 2,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:17:23Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

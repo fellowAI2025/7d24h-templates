@@ -1,0 +1,65 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "bayesian-analysis",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Bayesian Analysis Article (imsart)",
+  "nameZh": "Bayesian Analysis 期刊论文（imsart）",
+  "category": "journal",
+  "tags": [
+    "ISBA",
+    "Bayesian",
+    "statistics",
+    "journal"
+  ],
+  "description": "Article for Bayesian Analysis, the journal of the International Society for Bayesian Analysis, with the official imsart class by VTeX, unmodified, and author-year references.",
+  "descriptionZh": "国际贝叶斯分析学会期刊 Bayesian Analysis 论文，使用 VTeX 制作的官方 imsart 类，未改动，作者年份引用。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://github.com/vtex-soft/texsupport.isba-ba",
+    "version": "imsart 2025/03/18",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "56e6c56bf057ed3d74b1690f0e07d70a77e5db417b816a3e87e5a24ed320a41f",
+      "bytes": 933
+    },
+    {
+      "path": "ba2.bst",
+      "sha256": "9ae1330f9724eb151d5e25365f4ecda8fbee154299d4b6d5aa3bdcdac6eb7a2c",
+      "bytes": 34801
+    },
+    {
+      "path": "imsart.cls",
+      "sha256": "4f5542b4ab5465ec516786244c7c3e13e46da6655808ca87d2aefd2c8b3e3b00",
+      "bytes": 5117
+    },
+    {
+      "path": "imsart.sty",
+      "sha256": "b73c48184cc1b5611ce06a8ea04007c18c7f55ea58eca33302a5dd1b68f1f799",
+      "bytes": 172251
+    },
+    {
+      "path": "main.tex",
+      "sha256": "28ed7797cdcbcba230ad95d86f94b931d1e3c266efa773ce1ccb11c60d1b8d5a",
+      "bytes": 2090
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "b081714f8545309e2361eb8d45a052979122377c7d79c2d0a8b637d3d35d0de5",
+      "bytes": 3345
+    }
+  ]
+}

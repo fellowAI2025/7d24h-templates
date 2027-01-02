@@ -1,0 +1,65 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "ceur-ws",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "CEUR Workshop Proceedings Paper (ceurart)",
+  "nameZh": "CEUR-WS 研讨会论文集论文（ceurart）",
+  "category": "conference",
+  "tags": [
+    "CEUR-WS",
+    "workshop",
+    "computer science",
+    "conference"
+  ],
+  "description": "Paper for the CEUR Workshop Proceedings with the official ceurart class, unmodified.",
+  "descriptionZh": "CEUR-WS 研讨会论文集论文，使用官方 ceurart 类，未改动。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://ceur-ws.org/HOWTOSUBMIT.html",
+    "version": "CEURART",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "10d4b32db4df857be160da7419821ba26619d4307140033637073c330effe191",
+      "bytes": 988
+    },
+    {
+      "path": "cc-by.pdf",
+      "sha256": "a2eea10321efc44ad974effc8159f69b4467397ca5df4991a7e879dd82dc62a1",
+      "bytes": 59879
+    },
+    {
+      "path": "ceurart.cls",
+      "sha256": "d5af3d070a94d455fe51e1c86597ee07d88ec09fd71077b31003af0abd122136",
+      "bytes": 84767
+    },
+    {
+      "path": "elsarticle-num-names.bst",
+      "sha256": "6d36deecf88ee28886b2cc4fcd6fd80e64788723621a6eea5785d975619ee5e9",
+      "bytes": 28896
+    },
+    {
+      "path": "main.tex",
+      "sha256": "e991222298897b5873171edfe03baee2366bcd0692006713d7f55521fe33fbb5",
+      "bytes": 2278
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "bccf54436426e42978c2c3dde9cc00f977869fd44ee04ba7877441a4b0a0a6e4",
+      "bytes": 3056
+    }
+  ]
+}

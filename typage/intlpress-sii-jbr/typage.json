@@ -1,0 +1,169 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "International Press journal",
+    "labelZh": "International Press 期刊"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "ipart.cls",
+      "inBundle": false,
+      "sha256": "b7aecd1bc34022c07f6ba053c2149f835efb084711ea03c4f650f106e866e481",
+      "officialUrl": "https://github.com/vtex-soft/texsupport.intlpress-sii#ipart.cls",
+      "officialVersion": "ipart 2.8 (2025/10/14)"
+    },
+    {
+      "path": "imsart-number.bst",
+      "inBundle": false,
+      "sha256": "50a97c8e30a6111f4862df8719f5d944ff90f788c2b4bdf324dd4f6eb4322edc",
+      "officialUrl": "https://github.com/vtex-soft/texsupport.intlpress-sii#imsart-number.bst",
+      "officialVersion": "ipart 2.8 (2025/10/14)"
+    },
+    {
+      "path": "ipart-layout-sii.sty",
+      "inBundle": false,
+      "sha256": "2113069e1ffd03960c0e4d6302fe915c8055b3fc8513be7b0937be34354d93b1",
+      "officialUrl": "https://github.com/vtex-soft/texsupport.intlpress-sii#ipart-layout-sii.sty",
+      "officialVersion": "ipart 2.8 (2025/10/14)"
+    },
+    {
+      "path": "ipart-layout-jbr.sty",
+      "inBundle": false,
+      "sha256": "4573963c72fe6bb23138f10cf83fe2029991c169987afc0a105cbe45ee3d7f1c",
+      "officialUrl": "https://github.com/vtex-soft/texsupport.intlpress-jbr#ipart-layout-jbr.sty",
+      "officialVersion": "ipart 2.8 (2025/10/14)"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "ipart",
+    "ownedPackages": [
+      "hyperref"
+    ],
+    "ownedCommands": [
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "sii",
+      "label": "Statistics and Its Interface",
+      "labelZh": "Statistics and Its Interface",
+      "classOptions": [
+        "sii"
+      ]
+    },
+    {
+      "id": "jbr",
+      "label": "Journal of Blockchain Research",
+      "labelZh": "Journal of Blockchain Research",
+      "classOptions": [
+        "jbr"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "imsart-number",
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\runtitle",
+      "to": null
+    },
+    {
+      "command": "\\fnms",
+      "to": null
+    },
+    {
+      "command": "\\snm",
+      "to": null
+    },
+    {
+      "command": "\\ead",
+      "to": null
+    },
+    {
+      "command": "\\printead",
+      "to": null
+    },
+    {
+      "command": "\\address",
+      "to": null
+    },
+    {
+      "command": "\\kwd",
+      "to": null
+    },
+    {
+      "command": "\\startlocaldefs",
+      "to": null
+    },
+    {
+      "command": "\\endlocaldefs",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/vtex-soft/texsupport.intlpress-sii",
+        "title": "Statistics and Its Interface and Journal of Blockchain Research (ipart)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Computer Modern",
+    "baseSizePt": 11,
+    "lineSpread": 1,
+    "paper": "letter"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "ipart.cls": "class",
+    "imsart-number.bst": "bst",
+    "ipart-layout-sii.sty": "style",
+    "ipart-layout-jbr.sty": "style",
+    "breakurl.sty": "support"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 1,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:42:38Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

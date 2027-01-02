@@ -1,0 +1,143 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "Frontiers journal",
+    "labelZh": "Frontiers 期刊"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "FrontiersinVancouver.cls",
+      "inBundle": false,
+      "sha256": "9917a5453680ff1d351716afbd6bc16d140076da9fc94db5a312d80dddbbb3c7",
+      "officialUrl": "https://www.frontiersin.org/design/zip/Frontiers_LaTeX_Templates.zip#FrontiersinVancouver.cls",
+      "officialVersion": "3.4 (2022/06/14)"
+    },
+    {
+      "path": "Frontiers-Vancouver.bst",
+      "inBundle": false,
+      "sha256": "e45a860dfc0e15aff80014a60c55e834fca15eeafd2d14a372118a1b7c9b45fb",
+      "officialUrl": "https://www.frontiersin.org/design/zip/Frontiers_LaTeX_Templates.zip#Frontiers-Vancouver.bst",
+      "officialVersion": "3.4 (2022/06/14)"
+    },
+    {
+      "path": "logo1.eps",
+      "inBundle": false,
+      "sha256": "317053e5132185d4ec4149bab9a437c1af29ef46240d1bab6ddaebc310a402b8",
+      "officialUrl": "https://www.frontiersin.org/design/zip/Frontiers_LaTeX_Templates.zip#logo1.eps",
+      "officialVersion": "3.4 (2022/06/14)"
+    },
+    {
+      "path": "logo1.pdf",
+      "inBundle": false,
+      "sha256": "9e9c680917b89a79a7649b587f382eeb1ecf1e3dcea6505c344e8324c427548d",
+      "officialUrl": "https://www.frontiersin.org/design/zip/Frontiers_LaTeX_Templates.zip#logo1.pdf",
+      "officialVersion": "3.4 (2022/06/14)"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "FrontiersinVancouver",
+    "ownedPackages": [
+      "fontenc",
+      "pdflogos"
+    ],
+    "ownedCommands": [
+      "\\keyFont",
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "manuscript",
+      "label": "Manuscript",
+      "labelZh": "稿件",
+      "classOptions": [
+        "utf8"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "Frontiers-Vancouver",
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\correspondance",
+      "to": null
+    },
+    {
+      "command": "\\extraAuth",
+      "to": null
+    },
+    {
+      "command": "\\address",
+      "to": null
+    },
+    {
+      "command": "\\keyFont",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://www.frontiersin.org/guidelines/author-guidelines",
+        "title": "Frontiers: Author guidelines",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Helvetica",
+    "baseSizePt": 12,
+    "lineSpread": 1.5,
+    "paper": "a4"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "FrontiersinVancouver.cls": "class",
+    "Frontiers-Vancouver.bst": "bst",
+    "logo1.eps": "figure",
+    "logo1.pdf": "figure",
+    "pdflogos.sty": "support"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 2,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T15:25:22Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

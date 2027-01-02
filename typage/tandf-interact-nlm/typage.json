@@ -1,0 +1,140 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "Taylor & Francis journal",
+    "labelZh": "Taylor & Francis 期刊"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "interact.cls",
+      "inBundle": false,
+      "sha256": "d9603354ce657c9994fd76dbe0b1e539c22d674aad4bc82492b06d94b7cea0b0",
+      "officialUrl": "https://files.taylorandfrancis.com/InteractNLMLaTeX.zip#interact.cls",
+      "officialVersion": "1.05 (2017/07/31)"
+    },
+    {
+      "path": "tfnlm.bst",
+      "inBundle": false,
+      "sha256": "cf9cf80f3eae980dcaac31d3216bc6d4f17a24125d7db28c66f04309b9506d46",
+      "officialUrl": "https://files.taylorandfrancis.com/InteractNLMLaTeX.zip#tfnlm.bst",
+      "officialVersion": "2017/07/31"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "interact",
+    "ownedPackages": [
+      "natbib"
+    ],
+    "ownedCommands": [
+      "\\bibpunct",
+      "\\bibfont",
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "article",
+      "label": "Standard format",
+      "labelZh": "标准版面",
+      "classOptions": []
+    },
+    {
+      "id": "largeformat",
+      "label": "Large format",
+      "labelZh": "大开本",
+      "classOptions": [
+        "largeformat"
+      ]
+    },
+    {
+      "id": "suppldata",
+      "label": "Supplemental data",
+      "labelZh": "补充材料",
+      "classOptions": [
+        "suppldata"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "tfnlm",
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\articletype",
+      "to": null
+    },
+    {
+      "command": "\\name",
+      "to": null
+    },
+    {
+      "command": "\\affil",
+      "to": null
+    },
+    {
+      "command": "\\tbl",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://www.overleaf.com/latex/templates/taylor-and-francis-latex-template-for-authors-interact-layout-plus-nlm-reference-style/bngwgqnxcxrp",
+        "title": "Taylor & Francis: Interact layout + NLM reference style",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Computer Modern",
+    "baseSizePt": 10,
+    "lineSpread": 1,
+    "paper": "a4"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "interact.cls": "class",
+    "tfnlm.bst": "bst"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 2,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T15:24:47Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

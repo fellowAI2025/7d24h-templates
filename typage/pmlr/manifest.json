@@ -1,0 +1,60 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "pmlr",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Proceedings of Machine Learning Research (PMLR)",
+  "nameZh": "机器学习研究论文集（PMLR）论文",
+  "category": "conference",
+  "tags": [
+    "PMLR",
+    "JMLR",
+    "machine learning",
+    "conference"
+  ],
+  "description": "Paper for the conferences and workshops that publish in the Proceedings of Machine Learning Research (AISTATS, COLT, UAI, CoRL, MIDL and others), with the official jmlr class, unmodified.",
+  "descriptionZh": "在 PMLR 论文集发表的会议和研讨会（AISTATS、COLT、UAI、CoRL、MIDL 等）论文，使用官方 jmlr 类，未改动。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://ctan.org/pkg/jmlr",
+    "version": "jmlr 1.30 (2022/02/09)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "366bd8c34e3e365061c60363ccfc33dad42e85557fc6419f33b73e16dfd23409",
+      "bytes": 898
+    },
+    {
+      "path": "jmlr.cls",
+      "sha256": "105ba77a8d57d9e991e34d4b9c9da60b6fa0334c80cae6fc21c31e23ae6c1baa",
+      "bytes": 33179
+    },
+    {
+      "path": "jmlrutils.sty",
+      "sha256": "87ad4373179051c77d9257e8196dddb758dd838700985c289e16ec939faaaaba",
+      "bytes": 19240
+    },
+    {
+      "path": "main.tex",
+      "sha256": "310411478c70f2b7ec4302353f79cdac4ce8cdf5f140d5209d9c22eab621ac35",
+      "bytes": 1873
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "6e7c565dd26fa618fbdd56d8b81b90eacf87681b6c101d9d5214d540d80bc048",
+      "bytes": 2939
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+Frontiers Journal Article (Physics; Applied Mathematics and Statistics) (typage/frontiers-physics-math) - license
+
+This template contains files from two sources.
+
+  main.tex, refs.bib, pdflogos.sty, manifest.json, typage.json, LICENSE
+      Written by 7D24H. CC0-1.0: dedicated to the public domain; documents
+      written from this template need no attribution.
+      https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+  frontiersinFPHY_FAMS.cls, Frontiers-Vancouver.bst, logo1.eps, logo1.pdf
+      The official Frontiers LaTeX template 3.4 (2022/06/14), Copyright
+      Frontiers Media SA, from
+      https://www.frontiersin.org/design/zip/Frontiers_LaTeX_Templates.zip.
+      The files state no license; Frontiers publishes the template under
+      Creative Commons Attribution 4.0 (CC-BY-4.0) at
+      https://www.overleaf.com/latex/templates/template-for-frontiers-journal/bksdwvxrvypb
+      https://creativecommons.org/licenses/by/4.0/legalcode
+      Redistributed unmodified. The logo is a trademark of Frontiers.
+
+The packages the sample loads come from the built-in Tectonic bundle under
+their own licenses. 7D24H is not affiliated with the publisher. Check the
+instructions for authors of your journal at
+https://www.frontiersin.org for the rules that apply to your submission.

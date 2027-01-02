@@ -1,0 +1,60 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "acml",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Asian Conference on Machine Learning (ACML)",
+  "nameZh": "亚洲机器学习会议（ACML）论文",
+  "category": "conference",
+  "tags": [
+    "ACML",
+    "PMLR",
+    "machine learning",
+    "conference"
+  ],
+  "description": "Paper for the Asian Conference on Machine Learning with the class of the official ACML 2026 template, unmodified.",
+  "descriptionZh": "亚洲机器学习会议（ACML）论文，使用 ACML 2026 官方模板的类文件，未改动。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://www.acml-conf.org/2026/calls/papers/",
+    "version": "ACML 2026",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "5a577b02ff9252fb8421565cafd51dbea192e0147bb5a249168cfee7c29b3eb3",
+      "bytes": 900
+    },
+    {
+      "path": "jmlr.cls",
+      "sha256": "56d600a80832cf919d379295e15ff5a7b754ddbb61c54a12678b33d47e5ac1fd",
+      "bytes": 33172
+    },
+    {
+      "path": "jmlrutils.sty",
+      "sha256": "87ad4373179051c77d9257e8196dddb758dd838700985c289e16ec939faaaaba",
+      "bytes": 19240
+    },
+    {
+      "path": "main.tex",
+      "sha256": "410a364287374905b401b503bc8bcab7596492b14f65db6c1ca25ae1092535d5",
+      "bytes": 1868
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "1d67a4edba7489de8a9d6dfa464d49753d2c2ecad2c504b2712e9dc452742685",
+      "bytes": 2969
+    }
+  ]
+}

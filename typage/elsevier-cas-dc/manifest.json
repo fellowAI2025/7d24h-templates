@@ -1,0 +1,74 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "elsevier-cas-dc",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Elsevier CAS Journal Article, double-column (cas-dc)",
+  "nameZh": "Elsevier 期刊论文，CAS 双栏版面（cas-dc）",
+  "category": "journal",
+  "tags": [
+    "Elsevier",
+    "CAS",
+    "journal"
+  ],
+  "description": "Article for Elsevier journals in the CAS double-column layout with the official class and BibTeX style, unmodified.",
+  "descriptionZh": "Elsevier 期刊论文，CAS 双栏版面，使用官方类文件和 BibTeX 样式，未改动。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://ctan.org/pkg/els-cas-templates",
+    "version": "2.4",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "6fe30812fd84b44391a44621006fdafe3f2434f1896bae0904253b034ce29811",
+      "bytes": 1012
+    },
+    {
+      "path": "cas-common.sty",
+      "sha256": "e95a01f4b33531d01ade231669fcc1e42f52193dddcb22ead5b63240eb952f8f",
+      "bytes": 76688
+    },
+    {
+      "path": "cas-dc.cls",
+      "sha256": "9f7dd6cfc91f7ce52d0db29579894662e1dd8ae96d42cf18d6d0c697e42464f5",
+      "bytes": 4395
+    },
+    {
+      "path": "cas-model2-names.bst",
+      "sha256": "6f6204eb7670d762042ab363c2d05cf87196052bfbdf6dbee51a1327a8ce479a",
+      "bytes": 31802
+    },
+    {
+      "path": "main.tex",
+      "sha256": "62a3c93245024fbf1317a5ea0d5b2dae1b28f1e1a07a688d3e4769ffad728bb4",
+      "bytes": 2366
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "thumbnails/cas-email.jpeg",
+      "sha256": "51cadbff5919f51f76f6f9238b18c9b5d512ea9234cb6d7fef7b53d9767fa845",
+      "bytes": 8764
+    },
+    {
+      "path": "thumbnails/cas-url.jpeg",
+      "sha256": "66e3c16ef98e082d61397c9644ccae92c227bae49fd7eba5bcad4a6623fd67d5",
+      "bytes": 7736
+    },
+    {
+      "path": "typage.json",
+      "sha256": "84c130b2fbe340f67d5de331df8e3477844035ab1d1079f7197dacc44d72d7d6",
+      "bytes": 4234
+    }
+  ]
+}

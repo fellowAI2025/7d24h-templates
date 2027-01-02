@@ -1,0 +1,192 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "computational complexity",
+    "labelZh": "computational complexity"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "cc.cls",
+      "inBundle": false,
+      "sha256": "038f2f6b2a9f37f16acaa7e38558508a320702e35773db01bd242d19139901e8",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/computational-complexity.zip#computational-complexity/cc.dtx",
+      "officialVersion": "2.25f"
+    },
+    {
+      "path": "cclayout.sty",
+      "inBundle": false,
+      "sha256": "5640ccd522c67c9a825c97f20c9bab2fd7079bb632afc81d61b9e1801b063cef",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/computational-complexity.zip#computational-complexity/cc.dtx",
+      "officialVersion": "2.25f"
+    },
+    {
+      "path": "ccaux.sty",
+      "inBundle": false,
+      "sha256": "8eb68ef2be4d86e6a71ad296e7f82afb4b11878073ff2217acb976071a7ac70f",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/computational-complexity.zip#computational-complexity/cc.dtx",
+      "officialVersion": "2.25f"
+    },
+    {
+      "path": "cccite.sty",
+      "inBundle": false,
+      "sha256": "3715a4e3beae30746377f4776732b6388c6514efeffbe323d2547b7ae99151e5",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/computational-complexity.zip#computational-complexity/cc.dtx",
+      "officialVersion": "2.25f"
+    },
+    {
+      "path": "ccthm.sty",
+      "inBundle": false,
+      "sha256": "112f229c275a45b5b0fdad9bdcfc74df07df1450852f94999aad26ab682a355c",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/computational-complexity.zip#computational-complexity/cc.dtx",
+      "officialVersion": "2.25f"
+    },
+    {
+      "path": "ccproof.sty",
+      "inBundle": false,
+      "sha256": "604e950812fff8251e96427bc31113c22656c6de6bdbf0274916bf73182900e7",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/computational-complexity.zip#computational-complexity/cc.dtx",
+      "officialVersion": "2.25f"
+    },
+    {
+      "path": "ccqed.sty",
+      "inBundle": false,
+      "sha256": "f422acb3d6f9b54ccc815fdc9c307935c92c5b49e51ddf69931baef19984bf35",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/computational-complexity.zip#computational-complexity/cc.dtx",
+      "officialVersion": "2.25f"
+    },
+    {
+      "path": "ccref.sty",
+      "inBundle": false,
+      "sha256": "91c5519277cc07382bd1b204d3f93fb6cd33868ff5aa8d9c3b5909ac6b4426b1",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/computational-complexity.zip#computational-complexity/cc.dtx",
+      "officialVersion": "2.25f"
+    },
+    {
+      "path": "ccreltx.sty",
+      "inBundle": false,
+      "sha256": "abd9b6ed00c394732d4973a05d698c6cf121f3ad268df56973a737b377a13529",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/computational-complexity.zip#computational-complexity/cc.dtx",
+      "officialVersion": "2.25f"
+    },
+    {
+      "path": "relabel.sty",
+      "inBundle": false,
+      "sha256": "a81fe30c7b6f05ea8884febcb54007285be3a47a30c56e4e16dd0b8aa0880352",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/computational-complexity.zip#computational-complexity/cc.dtx",
+      "officialVersion": "2.25f"
+    },
+    {
+      "path": "cc.bst",
+      "inBundle": false,
+      "sha256": "d1566ea3bed6537c4f1b247cf866055c21c0fd95ca8ac1ca3d88a53cff26eae3",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/computational-complexity.zip#computational-complexity/cc.dtx",
+      "officialVersion": "2.25f"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "cc",
+    "ownedPackages": [],
+    "ownedCommands": [
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "article",
+      "label": "Article",
+      "labelZh": "论文",
+      "classOptions": []
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "cc",
+    "citation": "author-year",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\contact",
+      "to": null
+    },
+    {
+      "command": "\\submitted",
+      "to": null
+    },
+    {
+      "command": "\\titlehead",
+      "to": null
+    },
+    {
+      "command": "\\email",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://ctan.org/pkg/computational-complexity",
+        "title": "computational complexity Article (cc)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Computer Modern",
+    "baseSizePt": 10,
+    "lineSpread": 1,
+    "paper": "a4"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "cc.cls": "class",
+    "cclayout.sty": "style",
+    "ccaux.sty": "style",
+    "cccite.sty": "style",
+    "ccthm.sty": "style",
+    "ccproof.sty": "style",
+    "ccqed.sty": "style",
+    "ccref.sty": "style",
+    "ccreltx.sty": "style",
+    "relabel.sty": "style",
+    "cc.bst": "bst"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 2,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:17:01Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

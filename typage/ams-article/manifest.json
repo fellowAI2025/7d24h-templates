@@ -1,0 +1,50 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "ams-article",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "American Mathematical Society Article (amsart)",
+  "nameZh": "美国数学会（AMS）期刊论文（amsart）",
+  "category": "journal",
+  "tags": [
+    "AMS",
+    "American Mathematical Society",
+    "mathematics",
+    "journal"
+  ],
+  "description": "Article for the journals of the American Mathematical Society with the official amsart class and the amsplain BibTeX style. Variants: standard size, 12 pt.",
+  "descriptionZh": "美国数学会期刊论文，使用官方 amsart 类和 amsplain BibTeX 样式。变体：标准字号、12 pt。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://ctan.org/pkg/amscls",
+    "version": "amscls 2.20.6 (2020/05/29)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "32c82bd37c4e05c6badb5999facd0d7d65b396d540663ed3ba0f502aa639b78a",
+      "bytes": 884
+    },
+    {
+      "path": "main.tex",
+      "sha256": "6a36c691d72b15612da6e200ad263e37aa4de7c60a73928ad72a12f4d70dcaa8",
+      "bytes": 2089
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "b7c7a51b1fd8b5df2496b39640c83d687601cc10f6164e7827d75d36991a1450",
+      "bytes": 2889
+    }
+  ]
+}

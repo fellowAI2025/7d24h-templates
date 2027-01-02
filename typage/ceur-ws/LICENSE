@@ -1,0 +1,20 @@
+CEUR Workshop Proceedings Paper (ceurart) (typage/ceur-ws) - license
+
+This template contains files from two sources.
+
+  main.tex, refs.bib, manifest.json, typage.json, LICENSE
+      Written by 7D24H. CC0-1.0: dedicated to the public domain; documents
+      written from this template need no attribution.
+      https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+  ceurart.cls, elsarticle-num-names.bst, cc-by.pdf
+      The official LaTeX files of CEUR-WS, Copyright Dmitry S. Kulyabov, under the LaTeX Project Public License 1.3c or
+      later, as stated in the files, from
+      https://ceur-ws.org/HOWTOSUBMIT.html
+      Redistributed unmodified.
+      The CEUR-WS logo has a license of its own and is not included.
+
+The packages the sample loads come from the built-in Tectonic bundle under
+their own licenses. 7D24H is not affiliated with the publisher. Check the
+instructions for authors of your journal at
+https://ceur-ws.org for the rules that apply to your submission.

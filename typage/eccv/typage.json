@@ -1,0 +1,166 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "ECCV 2026",
+    "labelZh": "ECCV 2026"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "eccv.sty",
+      "inBundle": false,
+      "sha256": "07785f87dd4741a761e5064d6752e59dbca308b7999de35df983e70dc0a33d80",
+      "officialUrl": "https://github.com/paolo-favaro/paper-template#eccv.sty",
+      "officialVersion": "ECCV 2026 (da8c09c)"
+    },
+    {
+      "path": "eccvabbrv.sty",
+      "inBundle": false,
+      "sha256": "1c9aba814d428d8d90bfdfde53e3ad8edc9f1db0e5f12e052f713fd5b38e483f",
+      "officialUrl": "https://github.com/paolo-favaro/paper-template#eccvabbrv.sty",
+      "officialVersion": "ECCV 2026 (da8c09c)"
+    },
+    {
+      "path": "llncs.cls",
+      "inBundle": false,
+      "sha256": "e9894c92191fcd195eef3120a36d2f75b52030eadcbdc3ce1463179746526e6a",
+      "officialUrl": "https://mirrors.ctan.org/macros/latex/contrib/llncs/llncs.cls",
+      "officialVersion": "2.26 (2025-02-25)"
+    },
+    {
+      "path": "splncs04.bst",
+      "inBundle": false,
+      "sha256": "f36c3a17e5304a692706359aafa9de709395a085e579eb47c027095aeaa35174",
+      "officialUrl": "https://mirrors.ctan.org/macros/latex/contrib/llncs/splncs04.bst",
+      "officialVersion": "llncs 2.26 (2025-02-25)"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "llncs",
+    "ownedPackages": [
+      "eccv",
+      "eccvabbrv"
+    ],
+    "ownedCommands": [
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "review",
+      "label": "Submission (anonymous)",
+      "labelZh": "投稿（匿名）",
+      "classOptions": [
+        "runningheads"
+      ],
+      "packageOptions": {
+        "eccv": [
+          "review",
+          "year=2026",
+          "ID=0000"
+        ]
+      }
+    },
+    {
+      "id": "final",
+      "label": "Camera-ready",
+      "labelZh": "定稿",
+      "classOptions": [
+        "runningheads"
+      ],
+      "packageOptions": {
+        "eccv": [
+          "year=2026"
+        ]
+      }
+    }
+  ],
+  "frontMatter": {
+    "serializer": "llncs",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "splncs04",
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\inst",
+      "to": null
+    },
+    {
+      "command": "\\institute",
+      "to": null
+    },
+    {
+      "command": "\\titlerunning",
+      "to": null
+    },
+    {
+      "command": "\\authorrunning",
+      "to": null
+    },
+    {
+      "command": "\\email",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/paolo-favaro/paper-template",
+        "title": "European Conference on Computer Vision (ECCV 2026)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Computer Modern",
+    "baseSizePt": 10,
+    "lineSpread": 1,
+    "paper": "a4"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "eccv.sty": "style",
+    "eccvabbrv.sty": "style",
+    "llncs.cls": "class",
+    "splncs04.bst": "bst",
+    "LICENSE-eccv.txt": "figure"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 2,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:17:07Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

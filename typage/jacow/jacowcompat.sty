@@ -1,0 +1,9 @@
+% Commands of newer LaTeX releases that the JACoW files use and the built-in
+% compiler (LaTeX 2021-11-15) lacks.
+\ProvidesPackage{jacowcompat}[2027/01/01 newer commands for jacow]
+\ExplSyntaxOn
+\cs_generate_variant:Nn \tl_set:Nn { Ne }
+\cs_generate_variant:Nn \tl_gset:Nn { Ne }
+\prg_generate_conditional_variant:Nnn \regex_match:nn { nV } { T , F , TF }
+\prg_generate_conditional_variant:Nnn \regex_match:Nn { NV } { T , F , TF }
+\ExplSyntaxOff

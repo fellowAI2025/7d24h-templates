@@ -1,0 +1,130 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "Beilstein Journal of Nanotechnology",
+    "labelZh": "Beilstein 纳米技术期刊"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "beilstein.cls",
+      "inBundle": false,
+      "sha256": "deac6e117f0bdedaba4971cc1fb202dc1fdd01988b5dcaf868cc9faf8f2f44cc",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/beilstein.zip#beilstein/beilstein.dtx",
+      "officialVersion": "2.1 (2020/08/26)"
+    },
+    {
+      "path": "bjnano.bst",
+      "inBundle": false,
+      "sha256": "b19bda0dac9913d0a8c8c489056c04e081cc3c7142c58c985e13b9732a741668",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/beilstein.zip#beilstein/beilstein.dtx",
+      "officialVersion": "2.1"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "beilstein",
+    "ownedPackages": [],
+    "ownedCommands": [
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "fullpaper",
+      "label": "Full Research Paper",
+      "labelZh": "研究论文",
+      "classOptions": [
+        "manuscript=fullresearchpaper"
+      ]
+    },
+    {
+      "id": "letter",
+      "label": "Letter",
+      "labelZh": "快报",
+      "classOptions": [
+        "manuscript=letter"
+      ]
+    },
+    {
+      "id": "review",
+      "label": "Review",
+      "labelZh": "综述",
+      "classOptions": [
+        "manuscript=review"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "bjnano",
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\affiliation",
+      "to": null
+    },
+    {
+      "command": "\\sititle",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://ctan.org/pkg/beilstein",
+        "title": "Beilstein Journal of Nanotechnology Article (beilstein)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Times",
+    "baseSizePt": 12,
+    "lineSpread": 1.5,
+    "paper": "a4"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "beilstein.cls": "class",
+    "bjnano.bst": "bst"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 2,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:14:59Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

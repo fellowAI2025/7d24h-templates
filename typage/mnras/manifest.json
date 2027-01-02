@@ -1,0 +1,60 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "mnras",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Monthly Notices of the Royal Astronomical Society Article (mnras)",
+  "nameZh": "英国皇家天文学会月报（MNRAS）期刊论文（mnras）",
+  "category": "journal",
+  "tags": [
+    "RAS",
+    "MNRAS",
+    "astronomy",
+    "journal"
+  ],
+  "description": "Article for Monthly Notices of the Royal Astronomical Society with the official mnras class and BibTeX style, unmodified.",
+  "descriptionZh": "英国皇家天文学会月报（MNRAS）论文，使用官方 mnras 类和 BibTeX 样式，未改动。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://ctan.org/pkg/mnras",
+    "version": "mnras 3.2",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "c94f74a59ee3c86c6cc6913c0cbccb38f3cc8d31349b1db9da4e7efb49398db8",
+      "bytes": 995
+    },
+    {
+      "path": "main.tex",
+      "sha256": "92c872757c0de857ab1707afd575784fe9a75904f1b358e980f2f2e132df307a",
+      "bytes": 2127
+    },
+    {
+      "path": "mnras.bst",
+      "sha256": "8dd7405398edf44e97c055b1e5b9b5ba1420102f1315dbf22d23c06f0d56f314",
+      "bytes": 43376
+    },
+    {
+      "path": "mnras.cls",
+      "sha256": "43403d42440caa704a0b6631acd5ae01524869e124450a0449646fc07f4c1152",
+      "bytes": 62657
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "41c5cab3c214e18862a89be124408ec9d0d16efceecd9314e8f64f9c13acecf7",
+      "bytes": 3095
+    }
+  ]
+}

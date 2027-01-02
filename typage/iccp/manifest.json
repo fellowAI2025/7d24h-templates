@@ -1,0 +1,49 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "iccp",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "International Conference on Computational Photography (ICCP)",
+  "nameZh": "ICCP 计算摄影会议论文",
+  "category": "conference",
+  "tags": [
+    "ICCP",
+    "computational photography",
+    "conference"
+  ],
+  "description": "Paper for the IEEE International Conference on Computational Photography: IEEEtran in the Computer Society form, anonymous with line numbers for the review.",
+  "descriptionZh": "IEEE 计算摄影会议（ICCP）论文：使用 IEEEtran 的 Computer Society 版式，评审时匿名并带行号。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://iccp2027.iccp-conference.org/pages/callforpapers.html",
+    "version": "ICCP 2026 template",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "d2c336c692f8e96143515eabc2f262c93fb95ef49b3a27652ea9f7485e1ed482",
+      "bytes": 881
+    },
+    {
+      "path": "main.tex",
+      "sha256": "9ad10dcdd08282fa48d7bafd14096df0e695378321619db9c1454ffff6a95273",
+      "bytes": 2264
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "5ee9b3692913b5baa2cddf6b3e89ac3d59979b4a077eb4d9cc7bde775f0e8471",
+      "bytes": 2714
+    }
+  ]
+}

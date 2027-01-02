@@ -1,0 +1,19 @@
+Electronic Journal of Statistics, Probability Surveys and Statistics Surveys (imsart) (typage/ims-electronic-journal) - license
+
+This template contains files from two sources.
+
+  main.tex, refs.bib, manifest.json, typage.json, LICENSE
+      Written by 7D24H. CC0-1.0: dedicated to the public domain; documents
+      written from this template need no attribution.
+      https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+  imsart.cls, imsart.sty, imsart-number.bst
+      The official author support files made by VTeX, Copyright VTeX, under the LaTeX Project Public License 1.3c or
+      later, as stated in the files, from
+      https://github.com/vtex-soft/texsupport.ims_cosponsored-ejs
+      Redistributed unmodified.
+
+The packages the sample loads come from the built-in Tectonic bundle under
+their own licenses. 7D24H is not affiliated with the publisher. Check the
+instructions for authors of your journal at
+https://imstat.org/journals-and-publications/ for the rules that apply to your submission.

@@ -1,0 +1,64 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "oup-journal",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Oxford University Press Journal Article (oup-authoring-template)",
+  "nameZh": "牛津大学出版社期刊论文（oup-authoring-template）",
+  "category": "journal",
+  "tags": [
+    "OUP",
+    "Oxford University Press",
+    "journal"
+  ],
+  "description": "Article for Oxford University Press journals with the official oup-authoring-template 1.5 class and its numeric and author-year BibTeX styles. The class is changed in one place: it no longer runs an outside program to count words. Variants: the contemporary, modern and traditional designs in three page sizes.",
+  "descriptionZh": "牛津大学出版社期刊论文，使用官方 oup-authoring-template 1.5 类及其数字与作者-年份 BibTeX 样式。类文件改了一处：不再运行外部程序统计字数。变体：Contemporary、Modern、Traditional 三种版式，各有三种开本。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "adapted",
+    "url": "https://ctan.org/pkg/oup-authoring-template",
+    "version": "oup-authoring-template 1.5 (2026/07/14)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "a584cb3a5df2c851b0ce037d620ce6842e29975e79485035e46dd5e2e6e98e42",
+      "bytes": 1303
+    },
+    {
+      "path": "main.tex",
+      "sha256": "3a04aefeaca1e863fe8a7947b42ecafbf409dcefc344b17ac4fa2392b7b251b6",
+      "bytes": 2275
+    },
+    {
+      "path": "oup-abbrvnat.bst",
+      "sha256": "8004033e134786884125d7312a65f042d453c18f5970a54ecc193042904e00f9",
+      "bytes": 26536
+    },
+    {
+      "path": "oup-authoring-template.cls",
+      "sha256": "464efa0cb324576a7f975ab33c4f0fcf9b6ccab184b3423fec8639a6840ec0df",
+      "bytes": 147402
+    },
+    {
+      "path": "oup-plain.bst",
+      "sha256": "c32b0fff1ae22c72afc2357db634fa3a4366e8f2eef84b1bb90e6423aac18f51",
+      "bytes": 20621
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "bd712494eb2327e3fe7df0ea4e728b59cdd606baf2bf6c4eb5b2c8140ed9e06b",
+      "bytes": 5099
+    }
+  ]
+}

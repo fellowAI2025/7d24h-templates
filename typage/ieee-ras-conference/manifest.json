@@ -1,0 +1,57 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "ieee-ras-conference",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "IEEE Robotics and Control Conference (ieeeconf: ICRA, IROS, CDC, ACC)",
+  "nameZh": "IEEE 机器人与控制会议论文（ieeeconf：ICRA、IROS、CDC、ACC）",
+  "category": "conference",
+  "tags": [
+    "ICRA",
+    "IROS",
+    "CDC",
+    "robotics",
+    "control",
+    "conference"
+  ],
+  "description": "Paper for the IEEE conferences run on PaperPlaza (ICRA, IROS, CDC, ACC and others) with the official ieeeconf class, unmodified. Variants: US letter, A4.",
+  "descriptionZh": "在 PaperPlaza 上投稿的 IEEE 会议（ICRA、IROS、CDC、ACC 等）论文，使用官方 ieeeconf 类，未改动。变体：US Letter、A4。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://ras.papercept.net/conferences/support/tex.php",
+    "version": "1.6b (2016/04/23)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "5fca98cab69df13c987dceab658582f31380214099a6f72a3030a3e63887ed4e",
+      "bytes": 997
+    },
+    {
+      "path": "ieeeconf.cls",
+      "sha256": "4befef671c2a996889d325f5170d3387bf42aac9a37dcaa93724ad49816e4ec2",
+      "bytes": 202167
+    },
+    {
+      "path": "main.tex",
+      "sha256": "44ab98c9e520e39c2e346f2ce5e2ca6b4c024a5374382f82b2345487f751623e",
+      "bytes": 1939
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "0cd18046e2f7879e4e9b1c0b9ae0f7632b446c293a8b90ea3e42b2333dabbd4a",
+      "bytes": 2736
+    }
+  ]
+}

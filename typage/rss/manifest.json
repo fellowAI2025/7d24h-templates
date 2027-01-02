@@ -1,0 +1,54 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "rss",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Robotics: Science and Systems Paper (RSS)",
+  "nameZh": "RSS 机器人会议论文",
+  "category": "conference",
+  "tags": [
+    "RSS",
+    "robotics",
+    "conference"
+  ],
+  "description": "Paper for Robotics: Science and Systems with the files of the official template, unmodified.",
+  "descriptionZh": "RSS 机器人会议论文，使用官方模板的文件，未改动。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://roboticsconference.org/information/cfp/",
+    "version": "IEEEtran 1.7a (2007/03/05)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "IEEEtran.cls",
+      "sha256": "d63d4bf27f29603a733d06e27ba5fbb40488acf9d1d696354a88b886758f70a7",
+      "bytes": 201353
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "b3d5b6cd56a09547a087ba6df4b79f58b7318916027bc8956a923c22fcef3303",
+      "bytes": 932
+    },
+    {
+      "path": "main.tex",
+      "sha256": "fc0822a7f18adf0101c846f4b98f050f3862e731a4dd75fdb583e9dc2b4cfa60",
+      "bytes": 1875
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "2396c1b2eb07e74d827aa2fe6e287d8e640c792b0b59d8d04185cc9fbedd823c",
+      "bytes": 2605
+    }
+  ]
+}

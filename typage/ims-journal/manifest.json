@@ -1,0 +1,65 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "ims-journal",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "IMS Journal Article, Numbered References (imsart)",
+  "nameZh": "国际数理统计学会（IMS）期刊论文，数字引用（imsart）",
+  "category": "journal",
+  "tags": [
+    "IMS",
+    "statistics",
+    "probability",
+    "journal"
+  ],
+  "description": "Article for the Annals of Statistics, the Annals of Probability, the Annals of Applied Probability, Statistical Science and the Annales de l'Institut Henri Poincaré B with the official imsart class by VTeX, unmodified, and numbered references.",
+  "descriptionZh": "Annals of Statistics、Annals of Probability、Annals of Applied Probability、Statistical Science、Annales de l'Institut Henri Poincaré B 论文，使用 VTeX 制作的官方 imsart 类，未改动，数字引用。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://github.com/vtex-soft/texsupport.ims-aos",
+    "version": "imsart 2025/03/18",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "b081307414301d5951600182da117c07d5fd3711035757845002013c6c3ca544",
+      "bytes": 959
+    },
+    {
+      "path": "imsart.cls",
+      "sha256": "4f5542b4ab5465ec516786244c7c3e13e46da6655808ca87d2aefd2c8b3e3b00",
+      "bytes": 5117
+    },
+    {
+      "path": "imsart.sty",
+      "sha256": "4eb3446ba4a3bc34848a61bf2b51c5dd119fddfde42a4a7b683ea68933fb10ad",
+      "bytes": 173370
+    },
+    {
+      "path": "main.tex",
+      "sha256": "042c2c6041bc2e807bba83a32b63479e2ea334343658674dcf8f716bb76c1356",
+      "bytes": 2058
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "spr-ims-number.bst",
+      "sha256": "7534dabcdb21d7032ba2a5d00b9b443d0e418581b0348681de7b5af4d6a84507",
+      "bytes": 45249
+    },
+    {
+      "path": "typage.json",
+      "sha256": "15ee1779223a7715653bde4f78b0750a4ab8ec3d11826b6db4121bc148d83659",
+      "bytes": 4078
+    }
+  ]
+}

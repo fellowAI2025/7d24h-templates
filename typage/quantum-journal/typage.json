@@ -1,0 +1,150 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "Quantum",
+    "labelZh": "Quantum"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "quantumarticle.cls",
+      "inBundle": false,
+      "sha256": "3559fdcf5c7d0a3194d80bb5a7b1e9051643ef875f74087b8892a2f691f7b41d",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/quantumarticle.zip#quantumarticle/quantumarticle.cls",
+      "officialVersion": "6.1"
+    },
+    {
+      "path": "quantum.bst",
+      "inBundle": false,
+      "sha256": "a4639fb11246e5715a51b443a39b6e71842d3256a0ac36cd6c7926317cd3bfe2",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/quantumarticle.zip#quantumarticle/quantum.bst",
+      "officialVersion": "6.1"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "quantumarticle",
+    "ownedPackages": [
+      "babel",
+      "hyperref"
+    ],
+    "ownedCommands": [
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "two-column",
+      "label": "Two-column",
+      "labelZh": "双栏",
+      "classOptions": [
+        "a4paper",
+        "twocolumn",
+        "11pt",
+        "nopdfoutputerror"
+      ]
+    },
+    {
+      "id": "one-column",
+      "label": "One-column",
+      "labelZh": "单栏",
+      "classOptions": [
+        "a4paper",
+        "onecolumn",
+        "11pt",
+        "nopdfoutputerror"
+      ]
+    },
+    {
+      "id": "unpublished",
+      "label": "Not for Quantum",
+      "labelZh": "其他用途（不投 Quantum）",
+      "classOptions": [
+        "a4paper",
+        "twocolumn",
+        "11pt",
+        "nopdfoutputerror",
+        "unpublished"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "revtex",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "quantum",
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\affiliation",
+      "to": null
+    },
+    {
+      "command": "\\email",
+      "to": null
+    },
+    {
+      "command": "\\orcid",
+      "to": null
+    },
+    {
+      "command": "\\homepage",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://ctan.org/pkg/quantumarticle",
+        "title": "Quantum Article (quantumarticle)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Computer Modern",
+    "baseSizePt": 11,
+    "lineSpread": 1,
+    "paper": "a4"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "quantumarticle.cls": "class",
+    "quantum.bst": "bst"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 1,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:24:16Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

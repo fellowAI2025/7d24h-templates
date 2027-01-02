@@ -1,0 +1,54 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "iop-conference-series",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "IOP Conference Series Paper (iopconfser)",
+  "nameZh": "IOP 会议论文集论文（iopconfser）",
+  "category": "conference",
+  "tags": [
+    "IOP",
+    "Journal of Physics Conference Series",
+    "conference"
+  ],
+  "description": "Paper for the proceedings in the IOP Conference Series (Journal of Physics, Earth and Environmental Science, Materials Science and Engineering) with the official iopconfser class, unmodified.",
+  "descriptionZh": "IOP 会议论文集（Journal of Physics、Earth and Environmental Science、Materials Science and Engineering）论文，使用官方 iopconfser 类，未改动。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://publishingsupport.iopscience.iop.org/questions/templates-and-guidelines-for-proceedings-papers/",
+    "version": "2022/11/30",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "e5dce6003f89199ad9085980c69dc5a7d1e79f4b9575788a519423e1f22f1946",
+      "bytes": 1025
+    },
+    {
+      "path": "iopconfser.cls",
+      "sha256": "8d83e1c7f54ec9cd8a91fd95cd868c88ed3a78a17d34883e0423809a4101b6cd",
+      "bytes": 4296
+    },
+    {
+      "path": "main.tex",
+      "sha256": "eabace6ef409c95980a350c1e0e6993e963ca7aa0d752217c29b85c5b15ab721",
+      "bytes": 1658
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "a71211994321a1b2ea72b1e3424652c4a1aac393a60d341cf2e5a84dca586270",
+      "bytes": 2338
+    }
+  ]
+}

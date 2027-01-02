@@ -1,0 +1,69 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "intlpress-pamq-bpam",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Pure and Applied Mathematics Quarterly and Beijing Journal of Pure and Applied Mathematics (ipart)",
+  "nameZh": "Pure and Applied Mathematics Quarterly / 北京纯粹与应用数学期刊论文（ipart）",
+  "category": "journal",
+  "tags": [
+    "International Press",
+    "mathematics",
+    "journal"
+  ],
+  "description": "Article for the journals of International Press (Pure and Applied Mathematics Quarterly, Beijing Journal of Pure and Applied Mathematics) with the official ipart class, unmodified. One variant for each journal.",
+  "descriptionZh": "International Press 期刊（Pure and Applied Mathematics Quarterly, Beijing Journal of Pure and Applied Mathematics）论文，使用官方 ipart 类，未改动。每本期刊一个变体。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://github.com/vtex-soft/texsupport.intlpress-pamq",
+    "version": "ipart 2.8 (2025/10/14)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "5699be7a2a8e01084b9acdcdb36c61f91c4d57f0257c6be7325ab9e2035d3917",
+      "bytes": 1081
+    },
+    {
+      "path": "breakurl.sty",
+      "sha256": "3ef747869108d539efc6538311af3c2e81b62d38e330bf8c868736c393678a00",
+      "bytes": 498
+    },
+    {
+      "path": "ipart-layout-bpam.sty",
+      "sha256": "ebc360be7031a611d9549d535a669fff2d4f77baae248c69d8827da2c62fa8c1",
+      "bytes": 53176
+    },
+    {
+      "path": "ipart-layout-pamq.sty",
+      "sha256": "9229071dfc350384569aaf05ec8898e6eaeb0e7cd5c7242fa52d4f7699b00400",
+      "bytes": 57448
+    },
+    {
+      "path": "ipart.cls",
+      "sha256": "b7aecd1bc34022c07f6ba053c2149f835efb084711ea03c4f650f106e866e481",
+      "bytes": 8408
+    },
+    {
+      "path": "main.tex",
+      "sha256": "88d616979feae6fc379a17782c3ac827fc49847ff680685ca5385787c8753441",
+      "bytes": 1847
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "e3e2739f099ad6389abdf94b9f78ba6fae5ce22c65d55af68df5c5e30084ef95",
+      "bytes": 4002
+    }
+  ]
+}

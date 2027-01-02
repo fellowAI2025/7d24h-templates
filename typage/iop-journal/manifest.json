@@ -1,0 +1,60 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "iop-journal",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "IOP Publishing Journal Article (iopjournal)",
+  "nameZh": "IOP 出版社期刊论文（iopjournal）",
+  "category": "journal",
+  "tags": [
+    "IOP",
+    "IOP Publishing",
+    "physics",
+    "journal"
+  ],
+  "description": "Article for IOP Publishing journals with the official iopjournal class, unmodified, and numbered references. Variants: article, anonymous for double-anonymous review.",
+  "descriptionZh": "IOP 出版社期刊论文，使用官方 iopjournal 类，未改动，数字引用。变体：论文、匿名（双盲评审）。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://publishingsupport.iopscience.iop.org/questions/latex-template/",
+    "version": "2024/01/31",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "1c8ca9c27f7c78b54898b1e66632c57b42a6a50a4177e0e14e494119defd9ba0",
+      "bytes": 990
+    },
+    {
+      "path": "iopjournal.cls",
+      "sha256": "0fa5404542b8ba606b9c63a55cd818733cf259cb93ea34198a4bdd8d665f4b94",
+      "bytes": 5945
+    },
+    {
+      "path": "main.tex",
+      "sha256": "6d6877dda79952b2b7063c6565777c798deb009d133c262ac75dbdcdb2ec638a",
+      "bytes": 1962
+    },
+    {
+      "path": "orcid.pdf",
+      "sha256": "7276a964b7439d1a69b55f63568a0f4f2126874712d3850d242dde3e2394047f",
+      "bytes": 6631
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "e6e3a2755109f0d1f833c7e134167054a76fc941a71012eaf97652270caac192",
+      "bytes": 3265
+    }
+  ]
+}

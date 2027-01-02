@@ -1,0 +1,231 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "Oxford University Press journal",
+    "labelZh": "牛津大学出版社期刊"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "oup-plain.bst",
+      "inBundle": false,
+      "sha256": "c32b0fff1ae22c72afc2357db634fa3a4366e8f2eef84b1bb90e6423aac18f51",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/oup-authoring-template.zip#oup-authoring-template/oup-plain.bst",
+      "officialVersion": "1.5 (2026/07/14)"
+    },
+    {
+      "path": "oup-abbrvnat.bst",
+      "inBundle": false,
+      "sha256": "8004033e134786884125d7312a65f042d453c18f5970a54ecc193042904e00f9",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/oup-authoring-template.zip#oup-authoring-template/oup-abbrvnat.bst",
+      "officialVersion": "1.5 (2026/07/14)"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "oup-authoring-template",
+    "ownedPackages": [],
+    "ownedCommands": [
+      "\\societylogo",
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "contemporary-large",
+      "label": "Contemporary, large page",
+      "labelZh": "Contemporary · 大开本",
+      "classOptions": [
+        "unnumsec",
+        "webpdf",
+        "contemporary",
+        "large"
+      ]
+    },
+    {
+      "id": "contemporary-medium",
+      "label": "Contemporary, medium page",
+      "labelZh": "Contemporary · 中开本",
+      "classOptions": [
+        "unnumsec",
+        "webpdf",
+        "contemporary",
+        "medium"
+      ]
+    },
+    {
+      "id": "contemporary-small",
+      "label": "Contemporary, small page",
+      "labelZh": "Contemporary · 小开本",
+      "classOptions": [
+        "unnumsec",
+        "webpdf",
+        "contemporary",
+        "small"
+      ]
+    },
+    {
+      "id": "modern-large",
+      "label": "Modern, large page",
+      "labelZh": "Modern · 大开本",
+      "classOptions": [
+        "unnumsec",
+        "webpdf",
+        "modern",
+        "large"
+      ]
+    },
+    {
+      "id": "modern-medium",
+      "label": "Modern, medium page",
+      "labelZh": "Modern · 中开本",
+      "classOptions": [
+        "unnumsec",
+        "webpdf",
+        "modern",
+        "medium"
+      ]
+    },
+    {
+      "id": "modern-small",
+      "label": "Modern, small page",
+      "labelZh": "Modern · 小开本",
+      "classOptions": [
+        "unnumsec",
+        "webpdf",
+        "modern",
+        "small"
+      ]
+    },
+    {
+      "id": "traditional-large",
+      "label": "Traditional, large page",
+      "labelZh": "Traditional · 大开本",
+      "classOptions": [
+        "unnumsec",
+        "webpdf",
+        "traditional",
+        "large"
+      ]
+    },
+    {
+      "id": "traditional-medium",
+      "label": "Traditional, medium page",
+      "labelZh": "Traditional · 中开本",
+      "classOptions": [
+        "unnumsec",
+        "webpdf",
+        "traditional",
+        "medium"
+      ]
+    },
+    {
+      "id": "traditional-small",
+      "label": "Traditional, small page",
+      "labelZh": "Traditional · 小开本",
+      "classOptions": [
+        "unnumsec",
+        "webpdf",
+        "traditional",
+        "small"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "oup-plain",
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\address",
+      "to": null
+    },
+    {
+      "command": "\\corresp",
+      "to": null
+    },
+    {
+      "command": "\\journaltitle",
+      "to": null
+    },
+    {
+      "command": "\\access",
+      "to": null
+    },
+    {
+      "command": "\\appnotes",
+      "to": null
+    },
+    {
+      "command": "\\orgdiv",
+      "to": null
+    },
+    {
+      "command": "\\orgname",
+      "to": null
+    },
+    {
+      "command": "\\orgaddress",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://ctan.org/pkg/oup-authoring-template",
+        "title": "oup-authoring-template class 1.5",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Computer Modern",
+    "baseSizePt": 10,
+    "lineSpread": 1,
+    "paper": "a4"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "oup-authoring-template.cls": "class",
+    "oup-plain.bst": "bst",
+    "oup-abbrvnat.bst": "bst"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 1,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T15:24:43Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

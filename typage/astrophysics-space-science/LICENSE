@@ -1,0 +1,20 @@
+Astrophysics and Space Science Article (VTeX) (typage/astrophysics-space-science) - license
+
+This template contains files from two sources.
+
+  main.tex, refs.bib, manifest.json, typage.json, LICENSE
+      Written by 7D24H. CC0-1.0: dedicated to the public domain; documents
+      written from this template need no attribution.
+      https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+  aastex.cls, spr-astr-addons.sty, spr-mp-nameyear-cnd.bst
+      The official author support files made by VTeX, Copyright (C) 2003 American
+      Astronomical Society (aastex.cls) and VTeX, under the LaTeX Project Public License 1.3c or
+      later, as stated in the files, from
+      https://github.com/vtex-soft/texsupport.springer-astr
+      Redistributed unmodified.
+
+The packages the sample loads come from the built-in Tectonic bundle under
+their own licenses. 7D24H is not affiliated with the publisher. Check the
+instructions for authors of your journal at
+https://link.springer.com/journal/10509 for the rules that apply to your submission.

@@ -1,0 +1,80 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "jacow",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "JACoW Accelerator Conference Paper (jacow)",
+  "nameZh": "JACoW 加速器会议论文（jacow）",
+  "category": "conference",
+  "tags": [
+    "JACoW",
+    "IPAC",
+    "accelerator",
+    "conference"
+  ],
+  "description": "Paper for the accelerator conferences of JACoW (IPAC, LINAC, FEL, IBIC and others) with the official jacow class, unmodified.",
+  "descriptionZh": "JACoW 加速器会议（IPAC、LINAC、FEL、IBIC 等）论文，使用官方 jacow 类，未改动。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://ctan.org/pkg/jacow",
+    "version": "3.01",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "b21b3d0e2014e54c8ea8dd9fc655a07e73425ff5ba5361cb078ff1864c1027d3",
+      "bytes": 962
+    },
+    {
+      "path": "TeXGyreTermes.fontspec",
+      "sha256": "6e9acc6ed386331124f87c96b1d1c0935999ecba533a646cf6b22c0fe601ae20",
+      "bytes": 510
+    },
+    {
+      "path": "jacow.bbx",
+      "sha256": "c6b9ecab297d319d0215cc9b26aa37e3800334941f2f7a1265a5e93da09a402a",
+      "bytes": 32368
+    },
+    {
+      "path": "jacow.cbx",
+      "sha256": "1f6cb7965968feff263e568194b3bc256ba308029bbdb9122ddfb67f38af95df",
+      "bytes": 1035
+    },
+    {
+      "path": "jacow.cls",
+      "sha256": "38b2d8bb7e3881cc263992de93f8b21bb801db9d03684d725b9ccb1cc8c9be77",
+      "bytes": 31920
+    },
+    {
+      "path": "jacow.dbx",
+      "sha256": "84235d4f0438e000560fcc46db7def12c0f571142d9b39fad100683587e914c5",
+      "bytes": 2152
+    },
+    {
+      "path": "jacowcompat.sty",
+      "sha256": "b6b24582af8cd5752fd56922faea64348fce954ef627dd8fdac38e633a2571f7",
+      "bytes": 447
+    },
+    {
+      "path": "main.tex",
+      "sha256": "7fd8faff63ea8e9f3112ba0d498de4ff6d8fb4e21d7ccf32ae7a4db1d8bb7e04",
+      "bytes": 1627
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "d1b777d6936580425e835cb6e52cff42b81dedf2333f4441d1297c62462efee0",
+      "bytes": 3123
+    }
+  ]
+}

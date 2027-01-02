@@ -1,0 +1,89 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "cambridge-dce",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Cambridge Data-Centric Engineering Article (CUP-JNL-DCE)",
+  "nameZh": "剑桥 Data-Centric Engineering 期刊论文（CUP-JNL-DCE）",
+  "category": "journal",
+  "tags": [
+    "Cambridge University Press",
+    "Data-Centric Engineering",
+    "journal"
+  ],
+  "description": "Article for Data-Centric Engineering (Cambridge University Press) with the official class, unmodified.",
+  "descriptionZh": "剑桥大学出版社 Data-Centric Engineering 期刊论文，使用官方类文件，未改动。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://www.cambridge.org/core/journals/data-centric-engineering/information/author-instructions/preparing-your-materials",
+    "version": "0.1",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "CUP-JNL-DCE.cls",
+      "sha256": "b99ab5dfe57dedf9ead30c23ed564d13b0c5f95d4618ac3eb9699e54c0acee1f",
+      "bytes": 43292
+    },
+    {
+      "path": "CUP_Logo.eps",
+      "sha256": "87c5211c8bc5d0b5920e201c9a62bbcf49ac6f2ee7b7bcc985bc19188b66f95b",
+      "bytes": 870022
+    },
+    {
+      "path": "CUP_Logo.pdf",
+      "sha256": "731a9097f3f47880bfbf8cfbb3be8318306403cee604041668f8052f71c69296",
+      "bytes": 21623
+    },
+    {
+      "path": "DCE_logo_RGB.EPS",
+      "sha256": "6cb7c5e5a64a5f4d062f80275a609ef19f1bf12e40457381dd9b15b6127cc2ee",
+      "bytes": 508574
+    },
+    {
+      "path": "DCE_logo_RGB.pdf",
+      "sha256": "f679ea4763187776136bfd43764c2ba754fd4c6aa022036a6071f8adb2bcf93e",
+      "bytes": 14995
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "18f3c83c61b776b7ee829400659509f4acf7e233452b1668065d33666eeccf20",
+      "bytes": 1320
+    },
+    {
+      "path": "main.tex",
+      "sha256": "8c687d2f7a10fd44448160efd7ea4fa9211c97bc49bc3ca5f84f44612894ff3d",
+      "bytes": 2531
+    },
+    {
+      "path": "orcid_logo.eps",
+      "sha256": "000522b90d17efc8ac88e6f0a0d2b66f343426aa11d1a071f85ddac2333ae93d",
+      "bytes": 250818
+    },
+    {
+      "path": "orcid_logo.pdf",
+      "sha256": "1153f5324d37b49635ea826c70cd69ec5d538c52f68b93cb6343145642557ad5",
+      "bytes": 12165
+    },
+    {
+      "path": "pdflogos.sty",
+      "sha256": "ed9e734f47c736b7b2ae4c9a12bf9b722f6cf59a70178d9bfb21e3701aef9b7a",
+      "bytes": 609
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "c39d923e5258fd8674a37a49046f06a09d830c7f5488b5b90f982e71e8cee2fb",
+      "bytes": 3940
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+% fontspec reads this file when the class asks for "TeX Gyre Termes".
+% The built-in compiler finds fonts by file name only.
+\defaultfontfeatures[TeX Gyre Termes]{Extension=.otf,UprightFont=texgyretermes-regular,BoldFont=texgyretermes-bold,ItalicFont=texgyretermes-italic,BoldItalicFont=texgyretermes-bolditalic}
+% The class then asks for "TeX Gyre Termes Math", once.
+\global\let\typagesetmathfont\setmathfont
+\gdef\setmathfont#1{\global\let\setmathfont\typagesetmathfont\setmathfont{texgyretermes-math.otf}}

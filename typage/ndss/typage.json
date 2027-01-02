@@ -1,0 +1,117 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "NDSS",
+    "labelZh": "NDSS"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "IEEEtran.cls",
+      "inBundle": true,
+      "sha256": "da751920a317ed318b7b5cd7fa585a6cc7d28502d457856382e9be24b10a3bd7",
+      "officialUrl": "https://mirrors.ctan.org/macros/latex/contrib/IEEEtran/IEEEtran.cls",
+      "officialVersion": "1.8b (2015/08/26)"
+    },
+    {
+      "path": "IEEEtran.bst",
+      "inBundle": true,
+      "sha256": "314f0ece704568faf827011bac498650691b2b5ee06320720830e782416d5a5f",
+      "officialUrl": "https://mirrors.ctan.org/macros/latex/contrib/IEEEtran/bibtex/IEEEtran.bst",
+      "officialVersion": "1.14 (2015/08/26)"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "IEEEtran",
+    "ownedPackages": [
+      "fontenc"
+    ],
+    "ownedCommands": [
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "paper",
+      "label": "Paper",
+      "labelZh": "论文",
+      "classOptions": [
+        "conference"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "ieeetran",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "IEEEtran",
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\IEEEauthorblockN",
+      "to": null
+    },
+    {
+      "command": "\\IEEEauthorblockA",
+      "to": null
+    },
+    {
+      "command": "\\IEEEpubid",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ndss-symposium.org/ndss2027/submissions/templates/",
+        "title": "NDSS Symposium Paper (IEEEtran)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Times",
+    "baseSizePt": 10,
+    "lineSpread": 1,
+    "paper": "letter"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 1,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:22:20Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

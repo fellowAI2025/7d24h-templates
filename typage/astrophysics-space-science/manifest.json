@@ -1,0 +1,64 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "astrophysics-space-science",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Astrophysics and Space Science Article (VTeX)",
+  "nameZh": "Astrophysics and Space Science 期刊论文（VTeX）",
+  "category": "journal",
+  "tags": [
+    "Astrophysics and Space Science",
+    "astronomy",
+    "journal"
+  ],
+  "description": "Article for Astrophysics and Space Science with the official support files by VTeX, unmodified.",
+  "descriptionZh": "Astrophysics and Space Science 期刊论文，使用 VTeX 制作的官方文件，未改动。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://github.com/vtex-soft/texsupport.springer-astr",
+    "version": "c589c18",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "6ced513a7ca285f1bd684f572cecf8759fe47918923675565aaa653c4e699e18",
+      "bytes": 1046
+    },
+    {
+      "path": "aastex.cls",
+      "sha256": "bf90bb1a3750f89a8102f26f442fe0ed9607e15807194466023b1b56c826b261",
+      "bytes": 66188
+    },
+    {
+      "path": "main.tex",
+      "sha256": "6402705d24af51845e3bb875b8655e25a0933d37a9a8f09b6648fca998e9a121",
+      "bytes": 1813
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "spr-astr-addons.sty",
+      "sha256": "1624b7cdc16168b1c4704b3d938ae0f39a816a7c7247b20f8dc608556b3e6add",
+      "bytes": 29985
+    },
+    {
+      "path": "spr-mp-nameyear-cnd.bst",
+      "sha256": "db19f05835cd51a14bd1c70caa0af44efbcedc8a205c5d04ecc0798dd8901438",
+      "bytes": 60886
+    },
+    {
+      "path": "typage.json",
+      "sha256": "2d1ef0d0985470ee5f332fb184c7aed995fd4a050325f80ffa9b8ac0a4d5e4f2",
+      "bytes": 3107
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "IOP Conference Series",
+    "labelZh": "IOP 会议论文集"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "iopconfser.cls",
+      "inBundle": false,
+      "sha256": "8d83e1c7f54ec9cd8a91fd95cd868c88ed3a78a17d34883e0423809a4101b6cd",
+      "officialUrl": "https://cms.iopscience.iop.org/alfresco/d/d/workspace/SpacesStore/a83f1ab6-cd8f-11e0-be51-5d01ae4695ed/LaTeXTemplates.zip#LaTeXTemplates/iopconfser.cls",
+      "officialVersion": "2022/11/30"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "iopconfser",
+    "ownedPackages": [
+      "natbib"
+    ],
+    "ownedCommands": [
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "paper",
+      "label": "Paper",
+      "labelZh": "论文",
+      "classOptions": []
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "iopart-num",
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\affil",
+      "to": null
+    },
+    {
+      "command": "\\email",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://publishingsupport.iopscience.iop.org/questions/templates-and-guidelines-for-proceedings-papers/",
+        "title": "IOP Conference Series Paper (iopconfser)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Computer Modern",
+    "baseSizePt": 11,
+    "lineSpread": 1,
+    "paper": "a4"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "iopconfser.cls": "class"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 1,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:20:32Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

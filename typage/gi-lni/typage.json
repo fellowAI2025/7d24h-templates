@@ -1,0 +1,108 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "GI Lecture Notes in Informatics",
+    "labelZh": "德国信息学会 LNI"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": "2.17"
+  },
+  "officialFiles": [
+    {
+      "path": "lni.cls",
+      "inBundle": false,
+      "sha256": "3652c655fb03a0a84648b402a29a8ea4fd78bc852bd7315cc9f783903729bfb5",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/lni.zip#lni/lni.dtx",
+      "officialVersion": "2.0 (2025/02/05)"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "lni",
+    "ownedPackages": [],
+    "ownedCommands": [
+      "\\addbibresource"
+    ]
+  },
+  "variants": [
+    {
+      "id": "german",
+      "label": "German",
+      "labelZh": "德语",
+      "classOptions": []
+    },
+    {
+      "id": "english",
+      "label": "English",
+      "labelZh": "英语",
+      "classOptions": [
+        "english"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "biblatex",
+    "style": null,
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\affil",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://ctan.org/pkg/lni",
+        "title": "GI Lecture Notes in Informatics Paper (lni)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Times",
+    "baseSizePt": 10,
+    "lineSpread": 1,
+    "paper": "a4"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "lni.cls": "class"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 2,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:18:53Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

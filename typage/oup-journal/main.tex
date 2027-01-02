@@ -1,0 +1,80 @@
+% >>> typage-template oup-journal@2027.1.1 variant=contemporary-large
+\documentclass[unnumsec,webpdf,contemporary,large]{oup-authoring-template}
+\newcommand{\societylogo}{}
+% Numbered references. For author-year references add the class option
+% namedate and use oup-abbrvnat.
+\bibliographystyle{oup-plain}
+% <<< typage-template
+\usepackage{booktabs}
+
+\begin{document}
+
+\journaltitle{Journal Name}
+\DOI{DOI added during production}
+\copyrightyear{2027}
+\pubyear{2027}
+\vol{00}
+\issue{0}
+\access{Published: Date added during production}
+\appnotes{Paper}
+\firstpage{1}
+
+\title[Short Title]{Paper Title}
+
+\author[1,$\ast$]{First Author}
+\author[2]{Second Author}
+
+\address[1]{\orgdiv{Department}, \orgname{University}, \orgaddress{\state{City}, \country{Country}}}
+\address[2]{\orgdiv{Department}, \orgname{Institute}, \orgaddress{\state{City}, \country{Country}}}
+
+\corresp[$\ast$]{Corresponding author. \href{mailto:first.author@example.com}{first.author@example.com}}
+
+\abstract{State the problem, the approach and the main result in a single
+paragraph.}
+
+\keywords{first keyword, second keyword, third keyword}
+
+\maketitle
+
+\section{Introduction}
+\label{sec:intro}
+Introduce the problem and list the contributions. Cite prior work by
+number~\cite{knuth1984texbook,lamport1994latex}.
+
+\section{Method}
+\label{sec:method}
+Describe the method. Number the equations you refer to:
+\begin{equation}
+  \label{eq:objective}
+  \min_{\theta} \; \frac{1}{n} \sum_{i=1}^{n} \ell\bigl(f_\theta(x_i), y_i\bigr) .
+\end{equation}
+
+\section{Experiments}
+\label{sec:experiments}
+Table~\ref{tab:results} reports the results of
+optimizing Equation~\eqref{eq:objective}. Describe the data, the baselines
+and the compute used, and report the variation across runs.
+
+\begin{table}[!htb]
+  \caption{Results on the example benchmark (mean $\pm$ standard deviation over five runs).}
+  \label{tab:results}
+  \centering
+  \begin{tabular}{lcc}
+    \toprule
+    Method   & Accuracy (\%)  & Time (s) \\
+    \midrule
+    Baseline & 81.2 $\pm$ 0.4 & 12.4     \\
+    Ours     & 84.7 $\pm$ 0.3 & 10.9     \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+\section{Conclusion}
+Conclude and outline future work.
+
+\section*{Acknowledgements}
+Acknowledge funding and help here.
+
+\bibliography{refs}
+
+\end{document}

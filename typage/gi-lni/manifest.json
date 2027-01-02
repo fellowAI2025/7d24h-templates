@@ -1,0 +1,55 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "gi-lni",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "GI Lecture Notes in Informatics Paper (lni)",
+  "nameZh": "德国信息学会 LNI 论文（lni）",
+  "category": "conference",
+  "tags": [
+    "GI",
+    "LNI",
+    "computer science",
+    "conference"
+  ],
+  "description": "Paper for the Lecture Notes in Informatics of the Gesellschaft fuer Informatik with the official lni class, unmodified.",
+  "descriptionZh": "德国信息学会 Lecture Notes in Informatics 论文，使用官方 lni 类，未改动。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://ctan.org/pkg/lni",
+    "version": "2.0 (2025/02/05)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "9c212399d102114b99d546cd94d5e698d161f7216715eb3429413e4cde674d7b",
+      "bytes": 881
+    },
+    {
+      "path": "lni.cls",
+      "sha256": "3652c655fb03a0a84648b402a29a8ea4fd78bc852bd7315cc9f783903729bfb5",
+      "bytes": 26117
+    },
+    {
+      "path": "main.tex",
+      "sha256": "7eb74abfdd0534d88cc523b20ae7bd4dd634ddaeca3af12e6b1ebd1fd9cee037",
+      "bytes": 1694
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "c82700083288469bb40191b955ebd194eab9089d8b930ebf728619bbd99524a9",
+      "bytes": 2242
+    }
+  ]
+}

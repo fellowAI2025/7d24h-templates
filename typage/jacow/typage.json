@@ -1,0 +1,130 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "JACoW",
+    "labelZh": "JACoW"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": "2.17"
+  },
+  "officialFiles": [
+    {
+      "path": "jacow.cls",
+      "inBundle": false,
+      "sha256": "38b2d8bb7e3881cc263992de93f8b21bb801db9d03684d725b9ccb1cc8c9be77",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/jacow.zip#jacow/jacow.cls",
+      "officialVersion": "3.01"
+    },
+    {
+      "path": "jacow.bbx",
+      "inBundle": false,
+      "sha256": "c6b9ecab297d319d0215cc9b26aa37e3800334941f2f7a1265a5e93da09a402a",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/jacow.zip#jacow/jacow.bbx",
+      "officialVersion": "3.01"
+    },
+    {
+      "path": "jacow.cbx",
+      "inBundle": false,
+      "sha256": "1f6cb7965968feff263e568194b3bc256ba308029bbdb9122ddfb67f38af95df",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/jacow.zip#jacow/jacow.cbx",
+      "officialVersion": "3.01"
+    },
+    {
+      "path": "jacow.dbx",
+      "inBundle": false,
+      "sha256": "84235d4f0438e000560fcc46db7def12c0f571142d9b39fad100683587e914c5",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/jacow.zip#jacow/jacow.dbx",
+      "officialVersion": "3.01"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "jacow",
+    "ownedPackages": [
+      "jacowcompat",
+      "babel"
+    ],
+    "ownedCommands": [
+      "\\addbibresource"
+    ]
+  },
+  "variants": [
+    {
+      "id": "paper",
+      "label": "Paper",
+      "labelZh": "论文",
+      "classOptions": [
+        "biblatex"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract"
+    ]
+  },
+  "bibliography": {
+    "system": "biblatex",
+    "style": null,
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\affil",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://ctan.org/pkg/jacow",
+        "title": "JACoW Accelerator Conference Paper (jacow)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "TeX Gyre Termes",
+    "baseSizePt": 10,
+    "lineSpread": 1,
+    "paper": "letter"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "jacow.cls": "class",
+    "jacow.bbx": "support",
+    "jacow.cbx": "support",
+    "jacow.dbx": "support",
+    "TeXGyreTermes.fontspec": "support",
+    "jacowcompat.sty": "support"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 1,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:21:18Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

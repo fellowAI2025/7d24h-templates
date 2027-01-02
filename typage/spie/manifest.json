@@ -1,0 +1,59 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "spie",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "SPIE Proceedings Paper (spie)",
+  "nameZh": "SPIE 会议论文集论文（spie）",
+  "category": "conference",
+  "tags": [
+    "SPIE",
+    "optics",
+    "conference"
+  ],
+  "description": "Paper for the Proceedings of SPIE with the spie class and BibTeX style, unmodified. Variants: US letter, A4.",
+  "descriptionZh": "SPIE 会议论文集论文，使用 spie 类和 BibTeX 样式，未改动。变体：US Letter、A4。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://ctan.org/pkg/spie",
+    "version": "3.25",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "c9f017bcd170f5bba3009c767a91bb7f240c643c308a4e85f08ec1c39feae0be",
+      "bytes": 907
+    },
+    {
+      "path": "main.tex",
+      "sha256": "b954b1564aa57166223afb13571cf58bd1b44211fe87cdccc96f8a79f5ed05f4",
+      "bytes": 1827
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "spie.cls",
+      "sha256": "1de95246ef636dbccab83ee6d4b1791eb2a1a7a44c6616a89388635997f77d87",
+      "bytes": 13757
+    },
+    {
+      "path": "spiebib.bst",
+      "sha256": "6e11ac5ded9a9a413b345cc93c2df74dabcb668e0c24f8fd707d209e39799d10",
+      "bytes": 19879
+    },
+    {
+      "path": "typage.json",
+      "sha256": "20bf0d527f6c9f61befd57427cb62c2216ac4051cc2a7b7d7434dfd49f96162d",
+      "bytes": 2782
+    }
+  ]
+}

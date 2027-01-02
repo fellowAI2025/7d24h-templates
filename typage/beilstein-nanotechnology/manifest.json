@@ -1,0 +1,59 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "beilstein-nanotechnology",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Beilstein Journal of Nanotechnology Article (beilstein)",
+  "nameZh": "Beilstein 纳米技术期刊论文（beilstein）",
+  "category": "journal",
+  "tags": [
+    "Beilstein",
+    "nanotechnology",
+    "journal"
+  ],
+  "description": "Article for the Beilstein Journal of Nanotechnology with the official beilstein class and BibTeX style, unmodified. Variants: full research paper, letter, review.",
+  "descriptionZh": "Beilstein 纳米技术期刊论文，使用官方 beilstein 类和 BibTeX 样式，未改动。变体：研究论文、快报、综述。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://ctan.org/pkg/beilstein",
+    "version": "2.1 (2020/08/26)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "718576250febdbbda6ab1c83486c27a6601de93cbd7ec852709bb133ebcf9971",
+      "bytes": 977
+    },
+    {
+      "path": "beilstein.cls",
+      "sha256": "deac6e117f0bdedaba4971cc1fb202dc1fdd01988b5dcaf868cc9faf8f2f44cc",
+      "bytes": 35586
+    },
+    {
+      "path": "bjnano.bst",
+      "sha256": "b19bda0dac9913d0a8c8c489056c04e081cc3c7142c58c985e13b9732a741668",
+      "bytes": 28477
+    },
+    {
+      "path": "main.tex",
+      "sha256": "26c225bb601a76406b0008286b9d889d30cc3da1483cb34fb6484260eb8b037e",
+      "bytes": 1768
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "3e5e0dde7440af6e1eae2c9a33695a8f08312a3f44368b0afcb16ef01286f65e",
+      "bytes": 2918
+    }
+  ]
+}

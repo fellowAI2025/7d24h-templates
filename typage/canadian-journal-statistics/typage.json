@@ -1,0 +1,131 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "The Canadian Journal of Statistics",
+    "labelZh": "加拿大统计学期刊"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "cjs-rcs-article.cls",
+      "inBundle": false,
+      "sha256": "af2287d60c790432d1075a4093ac40e57b8a97764387d65df7979b975a42a78a",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/cjs-rcs-article.zip#cjs-rcs-article/cjs-rcs-article.dtx",
+      "officialVersion": "2.0 (2026/03/05)"
+    },
+    {
+      "path": "cjs-rcs-en.bst",
+      "inBundle": false,
+      "sha256": "afe0198c410ed0faf32eefac6e08458effc6bef450fde094376acd4f3fd5b276",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/cjs-rcs-article.zip#cjs-rcs-article/cjs-rcs-merlin.mbs",
+      "officialVersion": "2.0 (2026/03/05)"
+    },
+    {
+      "path": "cjs-rcs-fr.bst",
+      "inBundle": false,
+      "sha256": "fbc15e1438aaf12c20ffc9110caa42c6fac34e0e9a12f41e60cfd4d496cc8715",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/cjs-rcs-article.zip#cjs-rcs-article/cjs-rcs-merlin.mbs",
+      "officialVersion": "2.0 (2026/03/05)"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "cjs-rcs-article",
+    "ownedPackages": [],
+    "ownedCommands": []
+  },
+  "variants": [
+    {
+      "id": "review",
+      "label": "For review",
+      "labelZh": "审稿版",
+      "classOptions": [
+        "french",
+        "english",
+        "review"
+      ]
+    },
+    {
+      "id": "article",
+      "label": "Article",
+      "labelZh": "论文",
+      "classOptions": [
+        "french",
+        "english"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "cjs-rcs-en",
+    "citation": "author-year",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\affil",
+      "to": null
+    },
+    {
+      "command": "\\surname",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://ctan.org/pkg/cjs-rcs-article",
+        "title": "Canadian Journal of Statistics Article (cjs-rcs-article)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "STIX Two",
+    "baseSizePt": 10,
+    "lineSpread": 1,
+    "paper": "letter"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "cjs-rcs-article.cls": "class",
+    "cjs-rcs-en.bst": "bst",
+    "cjs-rcs-fr.bst": "bst"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 1,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:15:59Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

@@ -29,13 +29,16 @@ that the desktop app ships, offline (`--untrusted --only-cached`), with no
 system TeX installed - every variant, with no missing file and no undefined
 reference. CI checks this on every change. Official class and style files are
 used exactly as published: either taken unmodified from the bundle (`inBundle`)
-or shipped byte-identical, with their hashes recorded in `typage.json`.
+or shipped byte-identical, with their hashes recorded in `typage.json`. One
+class is a modified version, marked in the file and in its `LICENSE`:
+`oup-journal`, which no longer runs an outside program to count words.
 
 ## Licensing
 
 Each template directory has its own `LICENSE` file covering its files; see
 [`LICENSE`](LICENSE) for the overview. Templates written by 7D24H are CC0-1.0;
-third-party official files keep their own licenses and are not modified.
+third-party official files keep their own licenses and are not modified, except
+where the template's `LICENSE` says so.
 
 ## Working on templates
 

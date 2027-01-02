@@ -1,0 +1,20 @@
+Statistics and Its Interface and Journal of Blockchain Research (ipart) (typage/intlpress-sii-jbr) - license
+
+This template contains files from two sources.
+
+  main.tex, refs.bib, breakurl.sty, manifest.json, typage.json, LICENSE
+      Written by 7D24H. CC0-1.0: dedicated to the public domain; documents
+      written from this template need no attribution.
+      https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+  ipart.cls, imsart-number.bst, ipart-layout-sii.sty, ipart-layout-jbr.sty
+      The official author support files made by VTeX for the journals of
+      International Press of Boston, Copyright VTeX, under the LaTeX Project Public License 1.3c or
+      later, as stated in the files, from
+      https://github.com/vtex-soft (texsupport.intlpress-*)
+      Redistributed unmodified.
+
+The packages the sample loads come from the built-in Tectonic bundle under
+their own licenses. 7D24H is not affiliated with the publisher. Check the
+instructions for authors of your journal at
+https://intlpress.com for the rules that apply to your submission.

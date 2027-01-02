@@ -1,0 +1,60 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "tandf-interact-nlm",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Taylor & Francis Journal Article (Interact, NLM references)",
+  "nameZh": "Taylor & Francis 期刊论文（Interact，NLM 引用）",
+  "category": "journal",
+  "tags": [
+    "Taylor & Francis",
+    "Interact",
+    "NLM",
+    "journal"
+  ],
+  "description": "Article for Taylor & Francis journals that use NLM (numbered) references, with the official Interact 1.05 class and tfnlm BibTeX style, unmodified. Variants: standard format, large format, supplemental data.",
+  "descriptionZh": "Taylor & Francis 采用 NLM（数字）引用的期刊论文，使用官方 Interact 1.05 类和 tfnlm BibTeX 样式，未改动。变体：标准版面、大开本、补充材料。",
+  "license": {
+    "spdx": "CC0-1.0 AND CC-BY-4.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://files.taylorandfrancis.com/InteractNLMLaTeX.zip",
+    "version": "Interact 1.05 (2017/07/31)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "876106412e8a8d16c313ce5ada8c1abb9768774aab7f8e9304e898e3e6cfd831",
+      "bytes": 1554
+    },
+    {
+      "path": "interact.cls",
+      "sha256": "d9603354ce657c9994fd76dbe0b1e539c22d674aad4bc82492b06d94b7cea0b0",
+      "bytes": 25198
+    },
+    {
+      "path": "main.tex",
+      "sha256": "56a74aa3c985235a76eb2300a2608947328017a6f48f5c7737a45389978ba0a2",
+      "bytes": 2074
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "tfnlm.bst",
+      "sha256": "cf9cf80f3eae980dcaac31d3216bc6d4f17a24125d7db28c66f04309b9506d46",
+      "bytes": 40233
+    },
+    {
+      "path": "typage.json",
+      "sha256": "6a75086b75b7b3dabf3f2fc5d680bf139049d54e86f7478ff72bd894eb27f270",
+      "bytes": 3119
+    }
+  ]
+}

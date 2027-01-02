@@ -1,0 +1,117 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "Robotics: Science and Systems",
+    "labelZh": "RSS 机器人会议"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "IEEEtran.cls",
+      "inBundle": false,
+      "sha256": "d63d4bf27f29603a733d06e27ba5fbb40488acf9d1d696354a88b886758f70a7",
+      "officialUrl": "https://roboticsconference.org/docs/paper-template-latex.tar.gz#paper-template-latex/IEEEtran.cls",
+      "officialVersion": "1.7a (2007/03/05)"
+    },
+    {
+      "path": "plainnat.bst",
+      "inBundle": true,
+      "sha256": "21eefa76f1c967f5074776fcef096c0f8f2b9e42347e84b62e1dbb121dcae486",
+      "officialUrl": "https://mirrors.ctan.org/macros/latex/contrib/natbib/plainnat.bst",
+      "officialVersion": "8.31b"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "IEEEtran",
+    "ownedPackages": [
+      "fontenc",
+      "times",
+      "natbib",
+      "hyperref"
+    ],
+    "ownedCommands": [
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "paper",
+      "label": "Paper",
+      "labelZh": "论文",
+      "classOptions": [
+        "conference"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "ieeetran",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "plainnat",
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\IEEEauthorblockN",
+      "to": null
+    },
+    {
+      "command": "\\IEEEauthorblockA",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://roboticsconference.org/information/cfp/",
+        "title": "Robotics: Science and Systems Paper (RSS)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Times",
+    "baseSizePt": 10,
+    "lineSpread": 1,
+    "paper": "letter"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "IEEEtran.cls": "class"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 1,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:46:56Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

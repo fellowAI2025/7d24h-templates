@@ -1,0 +1,19 @@
+Transactions on Machine Learning Research (TMLR) (typage/tmlr) - license
+
+This template contains files from two sources.
+
+  main.tex, refs.bib, manifest.json, typage.json, LICENSE
+      Written by 7D24H. CC0-1.0: dedicated to the public domain; documents
+      written from this template need no attribution.
+      https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+  tmlr.sty, tmlr.bst
+      The official style files of TMLR (commit 7bf90ef), Copyright the TMLR authors, under the Apache License 2.0 (LICENSES/Apache-2.0.txt in the template
+      repository, https://www.apache.org/licenses/LICENSE-2.0), from
+      https://github.com/JmlrOrg/tmlr-style-file
+      Redistributed unmodified.
+
+The packages the sample loads come from the built-in Tectonic bundle under
+their own licenses. 7D24H is not affiliated with the publisher. Check the
+instructions for authors of your journal at
+https://jmlr.org/tmlr/ for the rules that apply to your submission.

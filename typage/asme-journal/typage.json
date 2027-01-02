@@ -1,0 +1,132 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "ASME journal",
+    "labelZh": "ASME 期刊"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "asmejour.cls",
+      "inBundle": false,
+      "sha256": "18fbc88977de36ee3e63ab89d5224ae8e80d21ec1a33573b56365233ce84bebc",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/asmejour.zip#asmejour/asmejour.cls",
+      "officialVersion": "1.29 (2026/11/25)"
+    },
+    {
+      "path": "asmejour.bst",
+      "inBundle": false,
+      "sha256": "3bcf8d86bbd818576bd102ab62e96964d2ec3e197f54da15dcc82100b8d8537e",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/asmejour.zip#asmejour/asmejour.bst",
+      "officialVersion": "1.29 (2026/11/25)"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "asmejour",
+    "ownedPackages": [],
+    "ownedCommands": [
+      "\\JourName",
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "paper",
+      "label": "Paper",
+      "labelZh": "论文",
+      "classOptions": [
+        "nocopyright"
+      ]
+    },
+    {
+      "id": "review",
+      "label": "With line numbers",
+      "labelZh": "带行号",
+      "classOptions": [
+        "nocopyright",
+        "lineno"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "asmejour",
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\SetAuthorBlock",
+      "to": null
+    },
+    {
+      "command": "\\CorrespondingAuthor",
+      "to": null
+    },
+    {
+      "command": "\\JourName",
+      "to": null
+    },
+    {
+      "command": "\\keywords",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://ctan.org/pkg/asmejour",
+        "title": "ASME Journal Article (asmejour)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Times",
+    "baseSizePt": 9,
+    "lineSpread": 1,
+    "paper": "letter"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "asmejour.cls": "class",
+    "asmejour.bst": "bst"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 2,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:14:13Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

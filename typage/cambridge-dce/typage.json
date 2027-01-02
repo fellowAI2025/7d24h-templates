@@ -1,0 +1,161 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "Data-Centric Engineering",
+    "labelZh": "Data-Centric Engineering"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "CUP-JNL-DCE.cls",
+      "inBundle": false,
+      "sha256": "b99ab5dfe57dedf9ead30c23ed564d13b0c5f95d4618ac3eb9699e54c0acee1f",
+      "officialUrl": "https://www.cambridge.org/core/services/aop-file-manager/file/5f461584dd88f836e2888a5b#CUP-JNL-DCE.CLS",
+      "officialVersion": "0.1"
+    },
+    {
+      "path": "DCE_logo_RGB.EPS",
+      "inBundle": false,
+      "sha256": "6cb7c5e5a64a5f4d062f80275a609ef19f1bf12e40457381dd9b15b6127cc2ee",
+      "officialUrl": "https://www.cambridge.org/core/services/aop-file-manager/file/5f461584dd88f836e2888a5b#DCE_logo_RGB.EPS",
+      "officialVersion": "0.1"
+    },
+    {
+      "path": "CUP_Logo.eps",
+      "inBundle": false,
+      "sha256": "87c5211c8bc5d0b5920e201c9a62bbcf49ac6f2ee7b7bcc985bc19188b66f95b",
+      "officialUrl": "https://www.cambridge.org/core/services/aop-file-manager/file/5f461584dd88f836e2888a5b#CUP_Logo.eps",
+      "officialVersion": "0.1"
+    },
+    {
+      "path": "orcid_logo.eps",
+      "inBundle": false,
+      "sha256": "000522b90d17efc8ac88e6f0a0d2b66f343426aa11d1a071f85ddac2333ae93d",
+      "officialUrl": "https://www.cambridge.org/core/services/aop-file-manager/file/5f461584dd88f836e2888a5b#orcid_logo.eps",
+      "officialVersion": "0.1"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "CUP-JNL-DCE",
+    "ownedPackages": [
+      "pdflogos",
+      "fontenc",
+      "times",
+      "sourcesanspro",
+      "xcolor",
+      "amsmath",
+      "amssymb",
+      "amsthm",
+      "natbib",
+      "newtxmath",
+      "hyperref"
+    ],
+    "ownedCommands": [
+      "\\definecolor",
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "article",
+      "label": "Article",
+      "labelZh": "论文",
+      "classOptions": []
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "apalike",
+    "citation": "author-year",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\articletype",
+      "to": null
+    },
+    {
+      "command": "\\jname",
+      "to": null
+    },
+    {
+      "command": "\\jyear",
+      "to": null
+    },
+    {
+      "command": "\\authormark",
+      "to": null
+    },
+    {
+      "command": "\\address",
+      "to": null
+    },
+    {
+      "command": "\\email",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://www.cambridge.org/core/journals/data-centric-engineering/information/author-instructions/preparing-your-materials",
+        "title": "Cambridge Data-Centric Engineering Article (CUP-JNL-DCE)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Times",
+    "baseSizePt": 10,
+    "lineSpread": 1,
+    "paper": "a4"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "CUP-JNL-DCE.cls": "class",
+    "DCE_logo_RGB.EPS": "figure",
+    "CUP_Logo.eps": "figure",
+    "orcid_logo.eps": "figure",
+    "pdflogos.sty": "support",
+    "DCE_logo_RGB.pdf": "figure",
+    "CUP_Logo.pdf": "figure",
+    "orcid_logo.pdf": "figure"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 2,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:15:06Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

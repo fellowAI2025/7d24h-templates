@@ -1,0 +1,74 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "intlpress-journal",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "International Press Journal Article (ipart)",
+  "nameZh": "International Press 期刊论文（ipart）",
+  "category": "journal",
+  "tags": [
+    "International Press",
+    "mathematics",
+    "journal"
+  ],
+  "description": "Article for the journals of International Press (Cambridge Journal of Mathematics, Annals of Mathematical Sciences and Applications, Communications in Information and Systems, Communications in Number Theory and Physics, Journal of Combinatorics, Mathematics, Computation and Geometry of Data, Cambridge Journal for Junior Scientists) with the official ipart class, unmodified. One variant for each journal.",
+  "descriptionZh": "International Press 期刊（Cambridge Journal of Mathematics, Annals of Mathematical Sciences and Applications, Communications in Information and Systems, Communications in Number Theory and Physics, Journal of Combinatorics, Mathematics, Computation and Geometry of Data, Cambridge Journal for Junior Scientists）论文，使用官方 ipart 类，未改动。每本期刊一个变体。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://github.com/vtex-soft/texsupport.intlpress-amsa",
+    "version": "ipart 2.8 (2025/10/14)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "6e10c4630689171a0a9fbb79218f796b12c6e813d80d27867c51925c416cdb66",
+      "bytes": 1043
+    },
+    {
+      "path": "breakurl.sty",
+      "sha256": "3ef747869108d539efc6538311af3c2e81b62d38e330bf8c868736c393678a00",
+      "bytes": 498
+    },
+    {
+      "path": "imsart-number.bst",
+      "sha256": "50a97c8e30a6111f4862df8719f5d944ff90f788c2b4bdf324dd4f6eb4322edc",
+      "bytes": 39151
+    },
+    {
+      "path": "ipart-layout-cjjs.sty",
+      "sha256": "f0b9148473a1ade0599e2f79085e6aa4123858d70b54648785118200175e738e",
+      "bytes": 54224
+    },
+    {
+      "path": "ipart-layout-main.sty",
+      "sha256": "a6a2b3ed8f11a1873f8797f435931906c46dc34a1cb465e8e68b35885fff1b37",
+      "bytes": 53653
+    },
+    {
+      "path": "ipart.cls",
+      "sha256": "b7aecd1bc34022c07f6ba053c2149f835efb084711ea03c4f650f106e866e481",
+      "bytes": 8408
+    },
+    {
+      "path": "main.tex",
+      "sha256": "b0b44f393c064dc43b8efa1b7370c3fe4a3dd93e590c0eec9e80b6b50834e70c",
+      "bytes": 1851
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "2a6786318d5ff0968dfbbf5b2045b6788cf3ed27888150826d62684fd9d100d5",
+      "bytes": 5000
+    }
+  ]
+}

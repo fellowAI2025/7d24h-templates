@@ -1,0 +1,20 @@
+Electronic Journal of Probability and Electronic Communications in Probability (ejpecp) (typage/ejp-ecp) - license
+
+This template contains files from two sources.
+
+  main.tex, refs.bib, manifest.json, typage.json, LICENSE
+      Written by 7D24H. CC0-1.0: dedicated to the public domain; documents
+      written from this template need no attribution.
+      https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+  ejpecp.cls
+      The official class of EJP and ECP, version 1.12.3 (2026/03/04), Copyright (c) 2019-2023
+      Edgaras SAKURAS, VTeX, Lithuania, under the LaTeX Project Public License 1.3c or
+      later, as stated in the files, from
+      https://github.com/vtex-soft/texsupport.ims-ejpecp
+      Redistributed unmodified.
+
+The packages the sample loads come from the built-in Tectonic bundle under
+their own licenses. 7D24H is not affiliated with the publisher. Check the
+instructions for authors of your journal at
+https://projecteuclid.org for the rules that apply to your submission.

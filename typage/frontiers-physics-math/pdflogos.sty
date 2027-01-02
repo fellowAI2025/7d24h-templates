@@ -1,0 +1,14 @@
+% pdflogos.sty - written by 7D24H, CC0-1.0.
+% The official class loads its logo as an .eps file, which the built-in
+% Tectonic cannot embed. When a .pdf of the same name lies next to it, this
+% uses the .pdf instead. The official files stay unchanged; other engines
+% are not affected.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{pdflogos}[2027/01/01 use the PDF copy of an EPS logo]
+\RequirePackage{graphicx}
+\ifdefined\XeTeXversion
+  \@namedef{Gin@rule@.eps}#1{{pdflogo}{.pdf}{#1}}
+  \def\Gread@pdflogo#1{\def\Gin@ext{.pdf}\Gread@pdf{#1}}
+  \def\Ginclude@pdflogo#1{\Ginclude@pdf{\Gin@base.pdf}}
+\fi
+\endinput

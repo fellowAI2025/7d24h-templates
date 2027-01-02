@@ -1,0 +1,138 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "CEUR-WS",
+    "labelZh": "CEUR-WS"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "ceurart.cls",
+      "inBundle": false,
+      "sha256": "d5af3d070a94d455fe51e1c86597ee07d88ec09fd71077b31003af0abd122136",
+      "officialUrl": "https://ceur-ws.org/Vol-XXX/CEURART.zip#CEURART/ceurart.cls",
+      "officialVersion": "CEURART"
+    },
+    {
+      "path": "elsarticle-num-names.bst",
+      "inBundle": false,
+      "sha256": "6d36deecf88ee28886b2cc4fcd6fd80e64788723621a6eea5785d975619ee5e9",
+      "officialUrl": "https://ceur-ws.org/Vol-XXX/CEURART.zip#CEURART/elsarticle-num-names.bst",
+      "officialVersion": "CEURART"
+    },
+    {
+      "path": "cc-by.pdf",
+      "inBundle": false,
+      "sha256": "a2eea10321efc44ad974effc8159f69b4467397ca5df4991a7e879dd82dc62a1",
+      "officialUrl": "https://ceur-ws.org/Vol-XXX/CEURART.zip#CEURART/cc-by.pdf",
+      "officialVersion": "CEURART"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "ceurart",
+    "ownedPackages": [],
+    "ownedCommands": [
+      "\\sloppy"
+    ]
+  },
+  "variants": [
+    {
+      "id": "one-column",
+      "label": "One column",
+      "labelZh": "单栏",
+      "classOptions": [
+        "noerr"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "elsarticle-num-names",
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\address",
+      "to": null
+    },
+    {
+      "command": "\\cormark",
+      "to": null
+    },
+    {
+      "command": "\\cortext",
+      "to": null
+    },
+    {
+      "command": "\\conference",
+      "to": null
+    },
+    {
+      "command": "\\copyrightyear",
+      "to": null
+    },
+    {
+      "command": "\\copyrightclause",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://ceur-ws.org/HOWTOSUBMIT.html",
+        "title": "CEUR Workshop Proceedings Paper (ceurart)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Libertinus",
+    "baseSizePt": 11,
+    "lineSpread": 1,
+    "paper": "a4"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "ceurart.cls": "class",
+    "elsarticle-num-names.bst": "bst",
+    "cc-by.pdf": "figure"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 2,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:49:27Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

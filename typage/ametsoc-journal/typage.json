@@ -1,0 +1,136 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "American Meteorological Society journal",
+    "labelZh": "美国气象学会期刊"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "ametsocV6.2.cls",
+      "inBundle": false,
+      "sha256": "3f319c60e2c6e43a7f64edc5e42679a80ae15151339e351f4c91022c9f6cbed6",
+      "officialUrl": "https://www.ametsoc.org/index.cfm/ams/linkservid/05278D96-953E-4D33-B200527EC2F5E743/showMeta/0/#ametsocV6.2.cls",
+      "officialVersion": "6.2 (2021/09/01)"
+    },
+    {
+      "path": "ametsocV6.bst",
+      "inBundle": false,
+      "sha256": "727f65b3c880b8a6eb755e76ebf116aeb1fd4e15f2f79c098f3d3d959babe2a4",
+      "officialUrl": "https://www.ametsoc.org/index.cfm/ams/linkservid/05278D96-953E-4D33-B200527EC2F5E743/showMeta/0/#ametsocV6.bst",
+      "officialVersion": "6.2 (2021/09/01)"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "ametsoc",
+    "ownedPackages": [],
+    "ownedCommands": [
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "manuscript",
+      "label": "Manuscript (for submission)",
+      "labelZh": "投稿稿件",
+      "classOptions": []
+    },
+    {
+      "id": "two-column",
+      "label": "Two-column layout (own use)",
+      "labelZh": "双栏版面（自用）",
+      "classOptions": [
+        "twocol"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "ametsocV6",
+    "citation": "author-year",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\authors",
+      "to": null
+    },
+    {
+      "command": "\\aff",
+      "to": null
+    },
+    {
+      "command": "\\correspondingauthor",
+      "to": null
+    },
+    {
+      "command": "\\affiliation",
+      "to": null
+    },
+    {
+      "command": "\\acknowledgments",
+      "to": null
+    },
+    {
+      "command": "\\datastatement",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://www.ametsoc.org/ams/publications/author-information/latex-author-info/",
+        "title": "American Meteorological Society Journal Article (ametsocV6.2)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Times",
+    "baseSizePt": 12,
+    "lineSpread": 1.75,
+    "paper": "letter"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "ametsocV6.2.cls": "class",
+    "ametsocV6.bst": "bst",
+    "ametsoc.cls": "support"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 4,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:12:35Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

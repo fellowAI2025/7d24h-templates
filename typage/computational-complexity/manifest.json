@@ -1,0 +1,104 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "computational-complexity",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "computational complexity Article (cc)",
+  "nameZh": "computational complexity 期刊论文（cc）",
+  "category": "journal",
+  "tags": [
+    "computational complexity",
+    "theory",
+    "journal"
+  ],
+  "description": "Article for the journal computational complexity with the official cc class and BibTeX style, unmodified.",
+  "descriptionZh": "computational complexity 期刊论文，使用官方 cc 类和 BibTeX 样式，未改动。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://ctan.org/pkg/computational-complexity",
+    "version": "2.25f",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "b59718bc7891a13e47528a60e0933829a7c9f93fdb5b03ff48ce5fb3b441ef02",
+      "bytes": 995
+    },
+    {
+      "path": "cc.bst",
+      "sha256": "d1566ea3bed6537c4f1b247cf866055c21c0fd95ca8ac1ca3d88a53cff26eae3",
+      "bytes": 25460
+    },
+    {
+      "path": "cc.cls",
+      "sha256": "038f2f6b2a9f37f16acaa7e38558508a320702e35773db01bd242d19139901e8",
+      "bytes": 14757
+    },
+    {
+      "path": "ccaux.sty",
+      "sha256": "8eb68ef2be4d86e6a71ad296e7f82afb4b11878073ff2217acb976071a7ac70f",
+      "bytes": 7225
+    },
+    {
+      "path": "cccite.sty",
+      "sha256": "3715a4e3beae30746377f4776732b6388c6514efeffbe323d2547b7ae99151e5",
+      "bytes": 5729
+    },
+    {
+      "path": "cclayout.sty",
+      "sha256": "5640ccd522c67c9a825c97f20c9bab2fd7079bb632afc81d61b9e1801b063cef",
+      "bytes": 30099
+    },
+    {
+      "path": "ccproof.sty",
+      "sha256": "604e950812fff8251e96427bc31113c22656c6de6bdbf0274916bf73182900e7",
+      "bytes": 2103
+    },
+    {
+      "path": "ccqed.sty",
+      "sha256": "f422acb3d6f9b54ccc815fdc9c307935c92c5b49e51ddf69931baef19984bf35",
+      "bytes": 6822
+    },
+    {
+      "path": "ccref.sty",
+      "sha256": "91c5519277cc07382bd1b204d3f93fb6cd33868ff5aa8d9c3b5909ac6b4426b1",
+      "bytes": 2509
+    },
+    {
+      "path": "ccreltx.sty",
+      "sha256": "abd9b6ed00c394732d4973a05d698c6cf121f3ad268df56973a737b377a13529",
+      "bytes": 3059
+    },
+    {
+      "path": "ccthm.sty",
+      "sha256": "112f229c275a45b5b0fdad9bdcfc74df07df1450852f94999aad26ab682a355c",
+      "bytes": 10764
+    },
+    {
+      "path": "main.tex",
+      "sha256": "764c79312204d22c7805803f20e3028bbb90bd52ebbff9e0f7479c5c80d151fc",
+      "bytes": 1874
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "relabel.sty",
+      "sha256": "a81fe30c7b6f05ea8884febcb54007285be3a47a30c56e4e16dd0b8aa0880352",
+      "bytes": 4477
+    },
+    {
+      "path": "typage.json",
+      "sha256": "8b2d0b596dbdc52085b90307e587dbf2e1151d0486ff6cba0da766bac3bdca2b",
+      "bytes": 5781
+    }
+  ]
+}

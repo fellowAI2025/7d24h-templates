@@ -1,0 +1,12 @@
+% breakurl.sty - written by 7D24H, CC0-1.0.
+% ipart.cls loads breakurl after hyperref. The breakurl of the TeX
+% distributions works with dvips only and stops the built-in Tectonic, which
+% breaks long links by itself. This stands in for it: \burl is \url.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{breakurl}[2027/01/01 plain links instead of breakurl]
+\DeclareOption*{}
+\ProcessOptions\relax
+\RequirePackage{hyperref}
+\providecommand\burl{\url}
+\providecommand\burlalt[2]{\href{#2}{#1}}
+\endinput

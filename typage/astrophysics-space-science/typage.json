@@ -1,0 +1,134 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "Astrophysics and Space Science",
+    "labelZh": "Astrophysics and Space Science"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "aastex.cls",
+      "inBundle": false,
+      "sha256": "bf90bb1a3750f89a8102f26f442fe0ed9607e15807194466023b1b56c826b261",
+      "officialUrl": "https://github.com/vtex-soft/texsupport.springer-astr#aastex.cls",
+      "officialVersion": "c589c18"
+    },
+    {
+      "path": "spr-astr-addons.sty",
+      "inBundle": false,
+      "sha256": "1624b7cdc16168b1c4704b3d938ae0f39a816a7c7247b20f8dc608556b3e6add",
+      "officialUrl": "https://github.com/vtex-soft/texsupport.springer-astr#spr-astr-addons.sty",
+      "officialVersion": "c589c18"
+    },
+    {
+      "path": "spr-mp-nameyear-cnd.bst",
+      "inBundle": false,
+      "sha256": "db19f05835cd51a14bd1c70caa0af44efbcedc8a205c5d04ecc0798dd8901438",
+      "officialUrl": "https://github.com/vtex-soft/texsupport.springer-astr#spr-mp-nameyear-cnd.bst",
+      "officialVersion": "c589c18"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "aastex",
+    "ownedPackages": [
+      "spr-astr-addons"
+    ],
+    "ownedCommands": [
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "article",
+      "label": "Article",
+      "labelZh": "论文",
+      "classOptions": []
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "spr-mp-nameyear-cnd",
+    "citation": "author-year",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\affil",
+      "to": null
+    },
+    {
+      "command": "\\email",
+      "to": null
+    },
+    {
+      "command": "\\shorttitle",
+      "to": null
+    },
+    {
+      "command": "\\shortauthors",
+      "to": null
+    },
+    {
+      "command": "\\acknowledgments",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://github.com/vtex-soft/texsupport.springer-astr",
+        "title": "Astrophysics and Space Science Article (VTeX)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Times",
+    "baseSizePt": 10,
+    "lineSpread": 1,
+    "paper": "a4"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "aastex.cls": "class",
+    "spr-astr-addons.sty": "style",
+    "spr-mp-nameyear-cnd.bst": "bst"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 2,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:14:16Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

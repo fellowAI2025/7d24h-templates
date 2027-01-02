@@ -1,0 +1,74 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "eccv",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "European Conference on Computer Vision (ECCV 2026)",
+  "nameZh": "欧洲计算机视觉会议（ECCV 2026）论文",
+  "category": "conference",
+  "tags": [
+    "ECCV",
+    "computer vision",
+    "conference"
+  ],
+  "description": "Paper for ECCV 2026 with the official style files and the Springer LNCS class, unmodified. Variants: anonymous submission, camera-ready.",
+  "descriptionZh": "ECCV 2026 论文，使用官方样式文件和 Springer LNCS 类，未改动。变体：匿名投稿、定稿。",
+  "license": {
+    "spdx": "CC0-1.0 AND MIT AND CC-BY-4.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://github.com/paolo-favaro/paper-template",
+    "version": "ECCV 2026 (da8c09c)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "64cb95b2dff187a2c42ba770862a4b89dcc2269c675d55257bfa1fef7f898552",
+      "bytes": 1379
+    },
+    {
+      "path": "LICENSE-eccv.txt",
+      "sha256": "82d8789febf72672fc2c6ce0b3f4b6ae17bad4b7c195b436179d8b71529c81a6",
+      "bytes": 1063
+    },
+    {
+      "path": "eccv.sty",
+      "sha256": "07785f87dd4741a761e5064d6752e59dbca308b7999de35df983e70dc0a33d80",
+      "bytes": 9117
+    },
+    {
+      "path": "eccvabbrv.sty",
+      "sha256": "1c9aba814d428d8d90bfdfde53e3ad8edc9f1db0e5f12e052f713fd5b38e483f",
+      "bytes": 1343
+    },
+    {
+      "path": "llncs.cls",
+      "sha256": "e9894c92191fcd195eef3120a36d2f75b52030eadcbdc3ce1463179746526e6a",
+      "bytes": 43405
+    },
+    {
+      "path": "main.tex",
+      "sha256": "aa017d65baa64b06346d92bcc7dd456cb62e86a16b0c85d43565543db6ee6ac3",
+      "bytes": 1913
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "splncs04.bst",
+      "sha256": "f36c3a17e5304a692706359aafa9de709395a085e579eb47c027095aeaa35174",
+      "bytes": 32146
+    },
+    {
+      "path": "typage.json",
+      "sha256": "3d8bd5dacb41af1646b326d0555abea0294ef1c3bba87f72bc263d5c91dad601",
+      "bytes": 3780
+    }
+  ]
+}

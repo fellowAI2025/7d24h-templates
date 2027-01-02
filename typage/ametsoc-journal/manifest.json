@@ -1,0 +1,65 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "ametsoc-journal",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "American Meteorological Society Journal Article (ametsocV6.2)",
+  "nameZh": "美国气象学会期刊论文（ametsocV6.2）",
+  "category": "journal",
+  "tags": [
+    "American Meteorological Society",
+    "AMetSoc",
+    "atmospheric science",
+    "journal"
+  ],
+  "description": "Article for the journals of the American Meteorological Society with the official ametsocV6.2 class and BibTeX style, unmodified. Variants: manuscript for submission, two-column layout for your own use.",
+  "descriptionZh": "美国气象学会期刊论文，使用官方 ametsocV6.2 类和 BibTeX 样式，未改动。变体：投稿稿件、双栏版面（自用）。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://www.ametsoc.org/ams/publications/author-information/latex-author-info/",
+    "version": "6.2 (2021/09/01)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "1933bfe5782ed020c539d77f90ab1745c024255a4ca98aad10e1ecd9ecb9437b",
+      "bytes": 1144
+    },
+    {
+      "path": "ametsoc.cls",
+      "sha256": "50702a70cff07b81ed35c963dd439fb8ae17006840f7d2a5407c516113a8e5ba",
+      "bytes": 632
+    },
+    {
+      "path": "ametsocV6.2.cls",
+      "sha256": "3f319c60e2c6e43a7f64edc5e42679a80ae15151339e351f4c91022c9f6cbed6",
+      "bytes": 35082
+    },
+    {
+      "path": "ametsocV6.bst",
+      "sha256": "727f65b3c880b8a6eb755e76ebf116aeb1fd4e15f2f79c098f3d3d959babe2a4",
+      "bytes": 36522
+    },
+    {
+      "path": "main.tex",
+      "sha256": "634cff74fd492c7a924bd32f409001419d0710405f52413306a6db2e0e2ec227",
+      "bytes": 1770
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "033de485d0687bcc5b986de995174f9a7e317aeb96c1bc8092d61e694fe8e061",
+      "bytes": 3175
+    }
+  ]
+}

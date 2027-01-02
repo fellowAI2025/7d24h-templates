@@ -1,0 +1,64 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "canadian-journal-statistics",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Canadian Journal of Statistics Article (cjs-rcs-article)",
+  "nameZh": "加拿大统计学期刊论文（cjs-rcs-article）",
+  "category": "journal",
+  "tags": [
+    "CJS",
+    "statistics",
+    "journal"
+  ],
+  "description": "Article for The Canadian Journal of Statistics with the official cjs-rcs-article class and BibTeX styles, unmodified.",
+  "descriptionZh": "加拿大统计学期刊论文，使用官方 cjs-rcs-article 类和 BibTeX 样式，未改动。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://ctan.org/pkg/cjs-rcs-article",
+    "version": "2.0 (2026/03/05)",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "8107e975dbfc7416df667e03a44ac65e99c9b190ac77f455cf6c4e6d2684bbe4",
+      "bytes": 1041
+    },
+    {
+      "path": "cjs-rcs-article.cls",
+      "sha256": "af2287d60c790432d1075a4093ac40e57b8a97764387d65df7979b975a42a78a",
+      "bytes": 29380
+    },
+    {
+      "path": "cjs-rcs-en.bst",
+      "sha256": "afe0198c410ed0faf32eefac6e08458effc6bef450fde094376acd4f3fd5b276",
+      "bytes": 34308
+    },
+    {
+      "path": "cjs-rcs-fr.bst",
+      "sha256": "fbc15e1438aaf12c20ffc9110caa42c6fac34e0e9a12f41e60cfd4d496cc8715",
+      "bytes": 34979
+    },
+    {
+      "path": "main.tex",
+      "sha256": "3205007902ed79cef83a0313ee745755b048bab7a994516bc91c25c83ab270a0",
+      "bytes": 2017
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "329786b2374957fcf62cea21f0613c67c2f1a1a3f06ab975c52d57c9876ece6d",
+      "bytes": 3187
+    }
+  ]
+}

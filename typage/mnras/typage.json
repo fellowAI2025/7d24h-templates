@@ -1,0 +1,143 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "Monthly Notices of the Royal Astronomical Society",
+    "labelZh": "英国皇家天文学会月报（MNRAS）"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "mnras.cls",
+      "inBundle": false,
+      "sha256": "43403d42440caa704a0b6631acd5ae01524869e124450a0449646fc07f4c1152",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/mnras.zip#mnras/mnras.cls",
+      "officialVersion": "3.2"
+    },
+    {
+      "path": "mnras.bst",
+      "inBundle": false,
+      "sha256": "8dd7405398edf44e97c055b1e5b9b5ba1420102f1315dbf22d23c06f0d56f314",
+      "officialUrl": "https://mirrors.mit.edu/CTAN/macros/latex/contrib/mnras.zip#mnras/mnras.bst",
+      "officialVersion": "3.2"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "mnras",
+    "ownedPackages": [
+      "newtxtext",
+      "newtxmath",
+      "fontenc"
+    ],
+    "ownedCommands": [
+      "\\bibliographystyle"
+    ]
+  },
+  "variants": [
+    {
+      "id": "article",
+      "label": "Article",
+      "labelZh": "论文",
+      "classOptions": [
+        "fleqn",
+        "usenatbib"
+      ]
+    },
+    {
+      "id": "letter",
+      "label": "Letter",
+      "labelZh": "快报",
+      "classOptions": [
+        "fleqn",
+        "usenatbib",
+        "letters"
+      ]
+    },
+    {
+      "id": "referee",
+      "label": "For the referee (double spacing)",
+      "labelZh": "审稿版（双倍行距）",
+      "classOptions": [
+        "fleqn",
+        "usenatbib",
+        "referee"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "mnras",
+    "citation": "author-year",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\pubyear",
+      "to": null
+    },
+    {
+      "command": "\\pagerange",
+      "to": null
+    },
+    {
+      "command": "\\bsp",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://ctan.org/pkg/mnras",
+        "title": "Monthly Notices of the Royal Astronomical Society Article (mnras)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Times",
+    "baseSizePt": 9,
+    "lineSpread": 1,
+    "paper": "a4"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib",
+    "mnras.cls": "class",
+    "mnras.bst": "bst"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 1,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:22:18Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

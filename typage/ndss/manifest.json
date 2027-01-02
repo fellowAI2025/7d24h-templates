@@ -1,0 +1,49 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "ndss",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "NDSS Symposium Paper (IEEEtran)",
+  "nameZh": "NDSS 会议论文（IEEEtran）",
+  "category": "conference",
+  "tags": [
+    "NDSS",
+    "security",
+    "conference"
+  ],
+  "description": "Paper for the Network and Distributed System Security Symposium: IEEEtran as in the official NDSS 2027 example, with the notice of the symposium.",
+  "descriptionZh": "NDSS 网络与分布式系统安全会议论文：按 NDSS 2027 官方示例使用 IEEEtran，带会议标注。",
+  "license": {
+    "spdx": "CC0-1.0",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://www.ndss-symposium.org/ndss2027/submissions/templates/",
+    "version": "NDSS 2027",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "23b6ac72ca41623b50b160c8ed2d3e26e6c46597e62bec9414dfde86e4222737",
+      "bytes": 846
+    },
+    {
+      "path": "main.tex",
+      "sha256": "c3a58c22c3e220479e5d2f731a95776fae1cd24fe9e02f7ef756ca3a7bd045ef",
+      "bytes": 2295
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "838508c1f2e8e6d82232b378e0d8e1439ac8228438a9eaba2c61995f56c11ee9",
+      "bytes": 2544
+    }
+  ]
+}

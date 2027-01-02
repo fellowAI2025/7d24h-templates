@@ -1,0 +1,134 @@
+{
+  "schema": "typage-template/v1",
+  "kind": "official",
+  "venue": {
+    "profileId": null,
+    "label": "AMS journal",
+    "labelZh": "美国数学会期刊"
+  },
+  "entry": "main.tex",
+  "engine": {
+    "policy": "tectonic-only",
+    "compiler": "tectonic",
+    "bundle": "v33",
+    "biber": null
+  },
+  "officialFiles": [
+    {
+      "path": "amsart.cls",
+      "inBundle": true,
+      "sha256": "c8bf939ae935d62d4ced49e4e8f9f4f5ff3dd4a4bc8e0abd4991f5737caee4f7",
+      "officialUrl": "https://mirrors.ctan.org/systems/texlive/tlnet/archive/amscls.tar.xz#tex/latex/amscls/amsart.cls",
+      "officialVersion": "amscls 2.20.6 (2020/05/29)"
+    },
+    {
+      "path": "amsplain.bst",
+      "inBundle": true,
+      "sha256": "7616509a3014c7ae5f9d6c0b18518ba79f7f76bd30f448c777c77b4cce3a2731",
+      "officialUrl": "https://mirrors.ctan.org/systems/texlive/tlnet/archive/amscls.tar.xz#bibtex/bst/amscls/amsplain.bst",
+      "officialVersion": "amscls 2.20.6"
+    }
+  ],
+  "templateRegion": {
+    "documentClass": "amsart",
+    "ownedPackages": [],
+    "ownedCommands": [
+      "\\numberwithin"
+    ]
+  },
+  "variants": [
+    {
+      "id": "article",
+      "label": "Article",
+      "labelZh": "论文",
+      "classOptions": []
+    },
+    {
+      "id": "large-print",
+      "label": "12 pt",
+      "labelZh": "12 pt 大字",
+      "classOptions": [
+        "12pt"
+      ]
+    }
+  ],
+  "frontMatter": {
+    "serializer": "generic",
+    "fields": [
+      "title",
+      "authors",
+      "affiliations",
+      "emails",
+      "abstract",
+      "keywords"
+    ]
+  },
+  "bibliography": {
+    "system": "bibtex",
+    "style": "amsplain",
+    "citation": "numeric",
+    "citeCommands": {}
+  },
+  "classCommands": [
+    {
+      "command": "\\address",
+      "to": null
+    },
+    {
+      "command": "\\curraddr",
+      "to": null
+    },
+    {
+      "command": "\\email",
+      "to": null
+    },
+    {
+      "command": "\\subjclass",
+      "to": null
+    },
+    {
+      "command": "\\keywords",
+      "to": null
+    },
+    {
+      "command": "\\dedicatory",
+      "to": null
+    }
+  ],
+  "requirements": {
+    "pageLimit": null,
+    "anonymous": false,
+    "finalPageLimit": null,
+    "finalAnonymous": false,
+    "requiredSections": [
+      "abstract"
+    ],
+    "sources": [
+      {
+        "url": "https://ctan.org/pkg/amscls",
+        "title": "American Mathematical Society Article (amsart)",
+        "year": 2026
+      }
+    ]
+  },
+  "visualTheme": {
+    "fontFamily": "Computer Modern",
+    "baseSizePt": 10,
+    "lineSpread": 1,
+    "paper": "letter"
+  },
+  "roles": {
+    "main.tex": "sample",
+    "refs.bib": "bib"
+  },
+  "verified": {
+    "compiler": "tectonic 0.17.0 / bundle v33",
+    "systemTex": false,
+    "officialFilesMatch": true,
+    "pages": 2,
+    "visualRaw": null,
+    "fieldsDetected": null,
+    "at": "2026-12-31T17:12:41Z",
+    "by": "7d24h-templates/tools 1.0.0"
+  }
+}

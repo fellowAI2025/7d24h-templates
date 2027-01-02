@@ -1,0 +1,17 @@
+International Conference on Computational Photography (ICCP) (typage/iccp) - license
+
+This template contains files from two sources.
+
+  main.tex, refs.bib, manifest.json, typage.json, LICENSE
+      Written by 7D24H. CC0-1.0: dedicated to the public domain; documents
+      written from this template need no attribution.
+      https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+The sample uses IEEEtran.cls 1.8b and IEEEtran.bst 1.14 (Michael Shell, LaTeX
+Project Public License 1.3), which come from the built-in Tectonic bundle and
+are not part of this template. https://ctan.org/pkg/ieeetran
+
+The packages the sample loads come from the built-in Tectonic bundle under
+their own licenses. 7D24H is not affiliated with the publisher. Check the
+instructions for authors of your journal at
+https://iccp2027.iccp-conference.org for the rules that apply to your submission.

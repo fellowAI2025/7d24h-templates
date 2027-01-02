@@ -1,0 +1,65 @@
+{
+  "schema": "7d24h-template/v1",
+  "id": "ims-electronic-journal",
+  "version": "2027.1.1",
+  "docFormat": "typage",
+  "minAppVersion": "0.1.7",
+  "name": "Electronic Journal of Statistics, Probability Surveys and Statistics Surveys (imsart)",
+  "nameZh": "Electronic Journal of Statistics 等电子期刊论文（imsart）",
+  "category": "journal",
+  "tags": [
+    "IMS",
+    "EJS",
+    "statistics",
+    "journal"
+  ],
+  "description": "Article for the Electronic Journal of Statistics, Probability Surveys and Statistics Surveys with the official imsart class by VTeX, unmodified, and numbered references.",
+  "descriptionZh": "Electronic Journal of Statistics、Probability Surveys、Statistics Surveys 论文，使用 VTeX 制作的官方 imsart 类，未改动，数字引用。",
+  "license": {
+    "spdx": "CC0-1.0 AND LPPL-1.3c",
+    "file": "LICENSE"
+  },
+  "source": {
+    "kind": "official",
+    "url": "https://github.com/vtex-soft/texsupport.ims_cosponsored-ejs",
+    "version": "imsart 2025/03/18",
+    "retrievedAt": "2026-12-31"
+  },
+  "files": [
+    {
+      "path": "LICENSE",
+      "sha256": "4ac2f47d840bdaa701af8c64eff7709933a7946bc1db2bcebf84c2b7ba031439",
+      "bytes": 1017
+    },
+    {
+      "path": "imsart-number.bst",
+      "sha256": "b2ac1efce082b804a439d266f3ddaa46203385b2a4cfc328b143c00223a46c19",
+      "bytes": 39194
+    },
+    {
+      "path": "imsart.cls",
+      "sha256": "4f5542b4ab5465ec516786244c7c3e13e46da6655808ca87d2aefd2c8b3e3b00",
+      "bytes": 5117
+    },
+    {
+      "path": "imsart.sty",
+      "sha256": "cd2a13976b1b321390151cb06a9d562128fb3630dff711e3422dfdf7f5a2bd25",
+      "bytes": 169489
+    },
+    {
+      "path": "main.tex",
+      "sha256": "e04db518f5eba972abbc9f13038a93ce91b0a9c7a76b7d3ccb7269383ded2e97",
+      "bytes": 2044
+    },
+    {
+      "path": "refs.bib",
+      "sha256": "ebae41bec31f8401fe5ca209d4f4d0f8d78cc4373bd170cd40f5c127b142ccad",
+      "bytes": 392
+    },
+    {
+      "path": "typage.json",
+      "sha256": "90a7cc09a5e9af005b7ef7e7774438358cd193f1fdc18191920059d15ab481fd",
+      "bytes": 3820
+    }
+  ]
+}

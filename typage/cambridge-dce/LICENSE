@@ -1,0 +1,22 @@
+Cambridge Data-Centric Engineering Article (CUP-JNL-DCE) (typage/cambridge-dce) - license
+
+This template contains files from two sources.
+
+  main.tex, refs.bib, pdflogos.sty, DCE_logo_RGB.pdf, CUP_Logo.pdf, orcid_logo.pdf, manifest.json, typage.json, LICENSE
+      Written by 7D24H. CC0-1.0: dedicated to the public domain; documents
+      written from this template need no attribution.
+      https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+  CUP-JNL-DCE.cls, DCE_logo_RGB.EPS, CUP_Logo.eps, orcid_logo.eps
+      The official LaTeX template of the journal, version 0.1, Copyright as stated in
+      the class file, under the LaTeX Project Public License 1.3c or
+      later, as stated in the files, from
+      https://www.cambridge.org/core/journals/data-centric-engineering/information/author-instructions/preparing-your-materials
+      Redistributed unmodified.
+      (the class was named CUP-JNL-DCE.CLS.) The .pdf logos are conversions of
+      the .eps files. The logos are marks of their owners.
+
+The packages the sample loads come from the built-in Tectonic bundle under
+their own licenses. 7D24H is not affiliated with the publisher. Check the
+instructions for authors of your journal at
+https://www.cambridge.org/core/journals/data-centric-engineering for the rules that apply to your submission.
